@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:11:23+09:00",
+ "generated_at": "2026-11-30T14:09:12+09:00",
  "date": "2026-11-30",
  "prev_date": "2026-11-29",
  "window_days": 30,
@@ -7,7 +7,7 @@
   {
    "rank": 1,
    "keyword": "뇌 MRI",
-   "count": 116,
+   "count": 117,
    "prev_rank": 1,
    "delta": 0,
    "state": "same",
@@ -23,6 +23,13 @@
      "date": "2026-11-30",
      "title": "[RSNA 2026] GE헬스케어 자회사 icometrix, 뇌 MRI 분석 'icobrain mr' 신규 기능 2종 FDA 510(k) 제출 — 다발성경화증 상자성 테두리 병변(PRL) 자동 평가와 뇌종양 분할·부피 정량 'icobrain tm' (Yahoo Finance/Business Wire)",
      "url": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-icometrix-aims-advance-130000530.html",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "딥노이드, 병변 위치를 지정하지 않아도 스스로 찾아 분할하는 AI 'DReAM-SAM' IEEE-TMI 게재 — CTA 뇌동맥류 오탐률 64.12%→1.91%, 뇌 MRI 정량 '딥뉴로 브레인세그'에 적용 계획 (파이낸셜뉴스)",
+     "url": "https://www.fnnews.com/news/202611301033030878",
      "section": "경쟁사 동향",
      "importance": "medium"
     },
@@ -179,13 +186,6 @@
      "url": "https://doi.org/10.64898/2026.11.20.26368593",
      "section": "진단·영상 연구",
      "importance": "high"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "[후속] 국회예산정책처 치매사업 평가 세부 수치 — 치매안심센터 선별검사에서 인지저하가 나온 83만1,009명 중 진단검사 수검률 70.4%, 서울 94.5% vs 대구 40.9%, 경도인지장애 등록률 5.1% (연합뉴스)",
-     "url": "https://www.yna.co.kr/view/AKR20261120153500530",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
     }
    ]
   },
@@ -377,7 +377,7 @@
   {
    "rank": 3,
    "keyword": "혈액 바이오마커",
-   "count": 112,
+   "count": 113,
    "prev_rank": 3,
    "delta": 0,
    "state": "same",
@@ -400,6 +400,13 @@
      "date": "2026-11-30",
      "title": "NULISA 혈장 단백체 + 완전 원격 디지털 인지검사(OCTAL) 병용 — 기억클리닉 391명서 질환별 단백 패턴·인지 회복탄력성 마커(PRDX6) 제시 (Molecular Psychiatry)",
      "url": "https://doi.org/10.1038/s41380-026-03958-w",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "다운증후군에서 '뇌 유래(BD)' 혈장 p-tau217은 동반질환 영향을 덜 받는다 — 176명 NULISAseq 비교, 치매 판별력은 총 p-tau217과 대등 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43107664/",
      "section": "진단·영상 연구",
      "importance": "medium"
     },
@@ -548,13 +555,6 @@
      "title": "혈청 도파민이 높을수록 CSF Aβ42/40이 높고 아밀로이드 PET 부담이 낮아 — ADNI 428명 단면분석 (Molecular Neurobiology)",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43069378/",
      "section": "진단·영상 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-24",
-     "title": "FDA, 지멘스 헬시니어스 혈중 신경미세섬유경쇄(NfL) 검사 'Atellica IM NfL' De Novo 허가 — NfL 혈액검사로는 첫 미국 판매 허가, 18~55세 재발완화형 MS 질병활동성 평가 보조 (BioSpace/GlobeNewswire)",
-     "url": "https://www.biospace.com/press-releases/fda-grants-first-marketing-authorization-for-neurofilament-light-chain-blood-test-to-siemens-healthineers-for-use-in-multiple-sclerosis",
-     "section": "규제·인허가·정책",
      "importance": null
     }
    ]
@@ -747,7 +747,7 @@
   {
    "rank": 5,
    "keyword": "급여·수가",
-   "count": 91,
+   "count": 92,
    "prev_rank": 5,
    "delta": 0,
    "state": "same",
@@ -758,6 +758,13 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43101470/",
      "section": "치매 전분야 연구",
      "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "인도 고령자 6만여 명서 실외·실내(취사 연료) 초미세먼지가 인지 저하와 연관 — 1 SD당 인지점수 0.04 감소, 2년 노화에 해당 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43107829/",
+     "section": "치매 전분야 연구",
+     "importance": null
     },
     {
      "date": "2026-11-30",
@@ -919,13 +926,6 @@
      "url": "https://doi.org/10.1016/j.neuroimage.2026.122360",
      "section": "진단·영상 연구",
      "importance": "medium"
-    },
-    {
-     "date": "2026-11-21",
-     "title": "6개국 65세 이상 1만4,428명 — 사회적 노쇠가 심할수록 인지기능이 비선형으로 하락 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43059502/",
-     "section": "치매 전분야 연구",
-     "importance": null
     }
    ]
   },
@@ -1117,7 +1117,7 @@
   {
    "rank": 7,
    "keyword": "p-tau217",
-   "count": 75,
+   "count": 76,
    "prev_rank": 7,
    "delta": 0,
    "state": "same",
@@ -1140,6 +1140,13 @@
      "date": "2026-11-30",
      "title": "NULISA 혈장 단백체 + 완전 원격 디지털 인지검사(OCTAL) 병용 — 기억클리닉 391명서 질환별 단백 패턴·인지 회복탄력성 마커(PRDX6) 제시 (Molecular Psychiatry)",
      "url": "https://doi.org/10.1038/s41380-026-03958-w",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "다운증후군에서 '뇌 유래(BD)' 혈장 p-tau217은 동반질환 영향을 덜 받는다 — 176명 NULISAseq 비교, 치매 판별력은 총 p-tau217과 대등 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43107664/",
      "section": "진단·영상 연구",
      "importance": "medium"
     },
@@ -1288,13 +1295,6 @@
      "title": "[후속] 후지레비오, 혈장 β-아밀로이드1-42 시약 일본 제조판매 승인(11/17) — 11/11 승인 pTau217과 묶어 혈장 pTau217/Aβ42 비율검사 가능해져 (약사일보)",
      "url": "https://www.yakuji.co.jp/entry141937.html",
      "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-21",
-     "title": "[CTAD 2026] Circular Genomics, 혈액 circRNA 34종 서명이 증상 진행 예측에서 혈장 pTau217 앞섰다고 발표 — 5년 진행 예측 AUC 0.870 vs pTau217 0.676·아밀로이드 PET 0.643 (Clinical Lab Products)",
-     "url": "https://clpmag.com/disease-states/dementias-alzheimer/circular-rna-blood-signature-outperforms-ptau217-alzheimers-progression-prediction",
-     "section": "경쟁사 동향",
      "importance": "medium"
     }
    ]
@@ -2042,7 +2042,7 @@
   {
    "rank": 12,
    "keyword": "역학",
-   "count": 46,
+   "count": 47,
    "prev_rank": 12,
    "delta": 0,
    "state": "same",
@@ -2065,6 +2065,13 @@
      "date": "2026-11-30",
      "title": "알츠하이머병 환자 뇌전증 유병률, 대규모 코호트 약 2%·소규모 클리닉 11% — 11개 연구 7만4천명 메타분석 (Journal of Neurology)",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43106589/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-11-30",
+     "title": "인도 고령자 6만여 명서 실외·실내(취사 연료) 초미세먼지가 인지 저하와 연관 — 1 SD당 인지점수 0.04 감소, 2년 노화에 해당 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43107829/",
      "section": "치매 전분야 연구",
      "importance": null
     },
@@ -2214,13 +2221,6 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43026299/",
      "section": "진단·영상 연구",
      "importance": "medium"
-    },
-    {
-     "date": "2026-11-15",
-     "title": "사회적 결정요인과 엑스포솜이 전 세계 뇌 노화·치매를 형성한다 — 단일 지표를 넘는 다차원·생애주기 측정 제안 (Nature Aging)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43020845/",
-     "section": "치매 전분야 연구",
-     "importance": null
     }
    ]
   },
@@ -2597,11 +2597,18 @@
   {
    "rank": 15,
    "keyword": "위험인자",
-   "count": 37,
+   "count": 38,
    "prev_rank": 15,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-11-30",
+     "title": "인도 고령자 6만여 명서 실외·실내(취사 연료) 초미세먼지가 인지 저하와 연관 — 1 SD당 인지점수 0.04 감소, 2년 노화에 해당 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43107829/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
     {
      "date": "2026-11-29",
      "title": "중년기 인지저하, CRP가 아니라 호중구/림프구 비(NLR) 상승과 연관 — PREVENT Dementia 441명 (Alzheimer's & Dementia)",
@@ -2769,20 +2776,13 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43003790/",
      "section": "치매 전분야 연구",
      "importance": null
-    },
-    {
-     "date": "2026-11-10",
-     "title": "보행 장애와 치매 발생의 연관은 비선형이고 나이가 들수록 약해져 — 한국 KLOSCAD 4,822명, POMA 보행 11점 vs 12점 HR 65세 3.13·75세 1.36·85세 0.59 (Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43002715/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 16,
    "keyword": "예방",
-   "count": 34,
+   "count": 35,
    "prev_rank": 16,
    "delta": 0,
    "state": "same",
@@ -2793,6 +2793,13 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43103786/",
      "section": "치매 전분야 연구",
      "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "\"치매 100만명 시대, 보험이 진단 전후로 역할 넓혀야\" — 치매보험 가입률 2022년 11.3%→2024년 17.2%, 환자 1인당 연간 관리비용 약 2,700만원·국가 전체 24조6,000억원 (전자신문)",
+     "url": "https://www.etnews.com/20261130000259",
+     "section": "시장·투자",
+     "importance": null
     },
     {
      "date": "2026-11-27",
@@ -2953,13 +2960,6 @@
      "title": "일본 웹 기반 치매 예방 레지스트리(J-TRC) 6년 — 3년 이상 참여 19.4%, 1년 공백 후 2년 내 복귀 7.2%로 반복 인지검사 해석 주의 (medRxiv 프리프린트)",
      "url": "https://www.medrxiv.org/content/10.64898/2026.11.06.26367280v1",
      "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-08",
-     "title": "노년기 뇌 건강, 식단만으론 부족 — 유럽·미국 전문가 28명 리뷰 '운동·구강·수면·스트레스 함께 봐야', 영양 부족 노인 치매 위험 57%↑ (디멘시아뉴스)",
-     "url": "https://www.dementianews.co.kr/news/articleView.html?idxno=11258",
-     "section": "주요 언론",
      "importance": null
     }
    ]
@@ -4373,11 +4373,84 @@
   },
   {
    "rank": 8,
+   "keyword": "딥노이드",
+   "count": 9,
+   "prev_rank": 9,
+   "delta": 1,
+   "state": "up",
+   "items": [
+    {
+     "date": "2026-11-30",
+     "title": "[RSNA 2026] 한국 42개 기업·기관 참가해 미국·중국에 이어 3위 — 뉴로핏은 FDA 허가 '아쿠아 AD 플러스'를 자체 부스와 래피드AI 부스에서 시연하고, 딥노이드는 연구 8편 포스터 발표 (전자신문)",
+     "url": "https://www.etnews.com/20261127000146",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "딥노이드, 병변 위치를 지정하지 않아도 스스로 찾아 분할하는 AI 'DReAM-SAM' IEEE-TMI 게재 — CTA 뇌동맥류 오탐률 64.12%→1.91%, 뇌 MRI 정량 '딥뉴로 브레인세그'에 적용 계획 (파이낸셜뉴스)",
+     "url": "https://www.fnnews.com/news/202611301033030878",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "딥노이드, RSNA 2026서 연구 8편 발표 — MRA 뇌동맥류 탐지 다기관 외부검증, MRI 기반 영유아 뇌 발달연령 추정, 흉부 X선 AI 예비소견서 (뉴시스)",
+     "url": "https://www.newsis.com/view/NISX20261126_0003884503",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-20",
+     "title": "딥노이드, 복수 세포검사로 위암·대장암 복막 전이를 판별하는 병리 AI 논문 JKMS 게재 — 병리의 판독 정확도 76.5%→91.5%, 판독 시간 절반 (라포르시안)",
+     "url": "https://www.rapportian.com/news/articleView.html?idxno=242673",
+     "section": "경쟁사 동향",
+     "importance": null
+    },
+    {
+     "date": "2026-11-18",
+     "title": "딥노이드, 폴스타헬스케어·21세기영상의학과의원과 흉부 X선 생성형 AI 'M4CXR' 원격판독 고도화 MOU — 전국 1,000여 의료기관 판독망 (파이낸셜뉴스)",
+     "url": "https://www.fnnews.com/news/202611171148475493",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "딥노이드 3Q 누적 매출 21.1억원으로 전년 대비 69% 급감·누적 영업손실 109.4억원(+60%) — 3Q 단독 매출 4.4억원 (DART 분기보고서)",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000863",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-14",
+     "title": "제이엘케이 3Q 누적 매출 14.8억원으로 전년 대비 39% 감소·누적 영업손실 98.2억원으로 확대 — 3Q 단독 매출 5.5억원, 수출은 3,100만원 (DART 분기보고서)",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001518",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-14",
+     "title": "딥노이드, 흉부 CT 생성형 AI 'M4CT' 의료기관 실증 확대 — 퓨리오사AI NPU 'RNGD' 원내 장비 구동, 모델 크기는 지난해의 약 9분의 1 (메디게이트뉴스)",
+     "url": "https://www.medigatenews.com/news/1725214331",
+     "section": "경쟁사 동향",
+     "importance": null
+    },
+    {
+     "date": "2026-11-05",
+     "title": "딥노이드, KoSAIM 2026서 최우수 구연발표상·우수 포스터상 2건 수상",
+     "url": "https://medigatenews.com/news/2460193116",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 9,
    "keyword": "Roche",
    "count": 8,
    "prev_rank": 8,
-   "delta": 0,
-   "state": "same",
+   "delta": 1,
+   "state": "down",
    "items": [
     {
      "date": "2026-11-30",
@@ -4434,72 +4507,6 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/42968340/",
      "section": "진단·영상 연구",
      "importance": "high"
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "keyword": "딥노이드",
-   "count": 8,
-   "prev_rank": 9,
-   "delta": 0,
-   "state": "same",
-   "items": [
-    {
-     "date": "2026-11-30",
-     "title": "[RSNA 2026] 한국 42개 기업·기관 참가해 미국·중국에 이어 3위 — 뉴로핏은 FDA 허가 '아쿠아 AD 플러스'를 자체 부스와 래피드AI 부스에서 시연하고, 딥노이드는 연구 8편 포스터 발표 (전자신문)",
-     "url": "https://www.etnews.com/20261127000146",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "딥노이드, RSNA 2026서 연구 8편 발표 — MRA 뇌동맥류 탐지 다기관 외부검증, MRI 기반 영유아 뇌 발달연령 추정, 흉부 X선 AI 예비소견서 (뉴시스)",
-     "url": "https://www.newsis.com/view/NISX20261126_0003884503",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-20",
-     "title": "딥노이드, 복수 세포검사로 위암·대장암 복막 전이를 판별하는 병리 AI 논문 JKMS 게재 — 병리의 판독 정확도 76.5%→91.5%, 판독 시간 절반 (라포르시안)",
-     "url": "https://www.rapportian.com/news/articleView.html?idxno=242673",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-11-18",
-     "title": "딥노이드, 폴스타헬스케어·21세기영상의학과의원과 흉부 X선 생성형 AI 'M4CXR' 원격판독 고도화 MOU — 전국 1,000여 의료기관 판독망 (파이낸셜뉴스)",
-     "url": "https://www.fnnews.com/news/202611171148475493",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "딥노이드 3Q 누적 매출 21.1억원으로 전년 대비 69% 급감·누적 영업손실 109.4억원(+60%) — 3Q 단독 매출 4.4억원 (DART 분기보고서)",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000863",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-14",
-     "title": "제이엘케이 3Q 누적 매출 14.8억원으로 전년 대비 39% 감소·누적 영업손실 98.2억원으로 확대 — 3Q 단독 매출 5.5억원, 수출은 3,100만원 (DART 분기보고서)",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001518",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-14",
-     "title": "딥노이드, 흉부 CT 생성형 AI 'M4CT' 의료기관 실증 확대 — 퓨리오사AI NPU 'RNGD' 원내 장비 구동, 모델 크기는 지난해의 약 9분의 1 (메디게이트뉴스)",
-     "url": "https://www.medigatenews.com/news/1725214331",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-11-05",
-     "title": "딥노이드, KoSAIM 2026서 최우수 구연발표상·우수 포스터상 2건 수상",
-     "url": "https://medigatenews.com/news/2460193116",
-     "section": "경쟁사 동향",
-     "importance": "medium"
     }
    ]
   },
