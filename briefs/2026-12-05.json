@@ -80,6 +80,54 @@
             "MCI"
           ],
           "importance": "medium"
+        },
+        {
+          "title": "해석 가능한 다중모달 MRI AI로 AD·MCI 진단하고 근거 논문을 인용한 환자별 판독 보고서까지 자동 생성 — 아시아·서구 3개 독립 코호트 2,000여 명 (IEEE Transactions on Medical Imaging)",
+          "summary": "프로토타입 기반 심층 네트워크가 다중모달 MRI 특징과 임상 변수를 함께 학습해 범주형 진단과 연속형 중증도 점수를 낸다. AD 관련 논문 2만7천여 편에서 근거를 검색해 출처가 추적되는 환자별 임상 보고서를 생성하며, 저자들은 기관 간 일반화와 신경과 전문의의 보고서 평가가 양호했다고 밝혔다. 초록에는 AUC 등 정량 성능 수치가 공개되지 않았다.",
+          "source": "IEEE Transactions on Medical Imaging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43138099/",
+          "tags": [
+            "뇌 MRI AI",
+            "설명가능 AI",
+            "판독 보고서 생성"
+          ],
+          "importance": "high"
+        },
+        {
+          "title": "메모리클리닉 99명, CSF 바이오마커와 아밀로이드 PET 시각판독의 일치도 — Aβ42/p-tau181 'AD-CSF Index'가 AUC 0.894로 최고, Aβ42 단독은 0.874 (Journal of Alzheimer's Disease)",
+          "summary": "MCI·치매 환자 99명의 CSF 단일 지표·비율·복합 알고리즘을 아밀로이드 PET 시각판독과 비교했다. CSF Aβ1-42 단독도 AUC 0.874(정확도 82.1%)로 높았지만, 아밀로이드와 타우를 결합한 AD-CSF Index(Aβ1-42/P-tau181)가 AUC 0.894(정확도 84.2%)로 PET와 가장 잘 일치했다.",
+          "source": "Journal of Alzheimer's Disease",
+          "url": "https://doi.org/10.1177/13872877261511876",
+          "tags": [
+            "CSF 바이오마커",
+            "아밀로이드 PET",
+            "진단정확도"
+          ],
+          "importance": "medium"
+        },
+        {
+          "title": "3~79세 2,500명으로 만든 혈장 Aβ42/40·p-tau181·NfL·GFAP 연령별 참조곡선과 백분위 웹도구 공개 — 같은 팀 후속 연구서 80세 이상 건강 '슈퍼시니어' 480명은 AD 병리 저항형 분포 (Alzheimer's & Dementia)",
+          "summary": "캐나다 보건조사(CHMS) 참여자 2,500명 혈장을 Simoa HD-X로 측정한 결과 p-tau181·GFAP는 U자형, NfL은 J자형 궤적을 보였고 Aβ42/40은 나이에 따라 완만히 감소해, 고정 컷오프보다 연령 보정 해석이 필요함을 보였다(웹도구 neurocalc.med.ubc.ca). 같은 UBC 연구팀의 동반 논문에서는 치매·당뇨·심혈관질환·암이 없는 80세 이상 480명의 Aβ42/40이 최상위, p-tau181이 최하위 백분위에 몰렸다.",
+          "source": "Alzheimer's & Dementia",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43133773/",
+          "tags": [
+            "혈액 바이오마커",
+            "참조범위",
+            "p-tau181"
+          ],
+          "importance": "medium"
+        },
+        {
+          "title": "FTD의 미세아교세포 활성은 회백질보다 백질에서 두드러져 — [11C]PK11195 TSPO PET 환자 27명·대조 15명, 백질 23개 영역 중 10곳서 결합 증가, 부검 CD68로 교차확인 (medRxiv 프리프린트)",
+          "summary": "FTD 환자에서 TSPO 결합능 증가는 백질 23개 영역 중 10곳, 회백질 23개 영역 중 1곳에서만 유의했으며(FDR 보정), 백질 결합능이 인지·행동 중증도와 더 강하게 연관됐다. 생전 PET에서 본 회백질-백질 차이는 부검 CD68 염색과 혈액 염증지표에서도 확인됐다.",
+          "source": "medRxiv",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369483v1",
+          "tags": [
+            "TSPO PET",
+            "전두측두엽치매",
+            "신경염증"
+          ],
+          "importance": "medium"
         }
       ]
     },
@@ -232,13 +280,38 @@
             "미국"
           ],
           "importance": "medium"
+        },
+        {
+          "title": "美 NIA, 스마트폰 반복측정 인지평가 도구 개발에 5년 1,600만 달러 — 아인슈타인의대·펜실베이니아주립대·위스콘신대, 치매 관련 초기 인지변화 포착 (BioSpace/PRNewswire)",
+          "summary": "아인슈타인의대가 공동 주관하고 펜실베이니아주립대·위스콘신대가 참여해, 휴대폰으로 짧은 인지검사를 '측정 버스트(measurement bursts)' 방식으로 반복해 치매 관련 초기 인지변화를 잡아내는 도구를 개발한다. 미국 공공 R&D가 디지털 인지선별(Linus Health·Cogstate 등) 영역에 대규모로 투입되는 사례다.",
+          "source": "BioSpace (PRNewswire)",
+          "url": "https://www.biospace.com/press-releases/einstein-researcher-to-co-lead-development-of-smartphone-tools-to-detect-early-cognitive-changes-linked-to-dementia",
+          "tags": [
+            "디지털 인지평가",
+            "NIA",
+            "연구비"
+          ],
+          "importance": "medium"
         }
       ]
     },
     {
       "id": "competitors",
       "title": "경쟁사 동향",
-      "items": []
+      "items": [
+        {
+          "title": "캐나다 ALZAI Health, 일상 혈액검사·진단이력·나이만으로 '전원인 치매' 위험군 선별 모델 공개 — 이스라엘 Clalit 수십만 명 후향 검증, 고위험군서 치매 진단 최대 약 6배 농축 (Stocktitan/Newsfile)",
+          "summary": "TSXV 상장사 ALZAI가 기존 AD 위험 모델을 전원인 치매로 확장했다. 영상 없이 의료기록 데이터만 쓰며, Clalit Health Services 데이터로 후향 교차검증해 고위험군 우선 선별 시 이후 치매 진단이 '최대 약 6배' 농축됐다고 밝혔다. AUC와 상용 계약은 공개되지 않았다.",
+          "source": "Stocktitan (Newsfile)",
+          "url": "https://stocktitan.net/news/ALZIF/alzai-health-corp-expands-ai-platform-with-new-all-cause-dementia-f0t6mey2tu4b.html",
+          "tags": [
+            "ALZAI",
+            "위험예측 AI",
+            "신규 플레이어"
+          ],
+          "importance": "medium"
+        }
+      ]
     },
     {
       "id": "media",
@@ -256,6 +329,18 @@
             "혈액 바이오마커",
             "pTau217",
             "정책"
+          ],
+          "importance": "medium"
+        },
+        {
+          "title": "[후속][CTAD 2026] 반응성 성상세포 억제 항체 '페피네맙', 1상 50명 CSF서 Ast.10 신호 억제 — 초기 AD 250명·72주 2상 2027년 1분기 등록 시작 (Alzforum)",
+          "summary": "Vaccinex의 항세마포린4D 항체 페피네맙은 1상(Signal-AD, 50명, 40mg/kg 월 1회, 48주)에서 CSF 단백체상 반응성 성상세포(Ast.10) 신호를 억제했고, 위약군에서 보인 이 신호와 CSF Aβ42/40·p-tau181 간 약 0.7 상관이 투약군에서는 사라졌다. 2상은 40개 기관, 주평가지표 CDR-SB로 설계됐다. Alzforum CTAD 시리즈 마지막 편이며 LM11A-31 결과(11/24 기게재)도 함께 다뤘다.",
+          "source": "Alzforum",
+          "url": "https://www.alzforum.org/news/conference-coverage/old-drugs-new-tricks-squelching-reactive-astrocytes-pathogenic-tau",
+          "tags": [
+            "CTAD 2026",
+            "성상세포",
+            "치료제"
           ],
           "importance": "medium"
         }
