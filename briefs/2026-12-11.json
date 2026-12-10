@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T09:00:00+09:00",
+  "headline": "미국 Medicare 행정대행사 Wellpoint Federal이 뇌 MRI 자동 정량 AI(NeuroQuant·icobrain·DeepBrain 등)를 '비급여'로 하는 LCD를 최종 확정해 2027-01-24 시행한다 — CGS에 이은 두 번째 확정이며, 국내에선 의료AI 평가유예 첫 정식 평가 결과가 내년으로 밀릴 전망이다",
+  "sections": [
+    {
+      "id": "research",
+      "title": "진단·영상 연구",
+      "items": [
+        {
+          "title": "초기 AD에서 미세아교세포 활성화(TSPO PET)와 미토콘드리아 복합체 I 저하는 같은 영역에서 반비례하지만 퍼지는 양상은 달라 — 미세아교 활성화만 Braak 단계를 따라 확산 (Brain)",
+          "summary": "아밀로이드·타우 양성 초기 AD 환자 66명(CDR 0.5~1)과 젊은·고령 대조군이 [11C]DPA713(활성 미세아교세포)·[18F]BCPP-EF(미토콘드리아 복합체 I) PET를 받았고, 일부는 FDG·타우·아밀로이드 PET와 MRI도 촬영했다. 두 추적자를 모두 촬영한 30명에서 Braak III 영역(특히 외측 측두엽)의 두 신호가 음의 상관을 보였고, 타우·FDG·MRI 변화는 미세아교 활성화처럼 Braak 단계를 따랐지만 미토콘드리아 지표는 그렇지 않았다. 연구진은 초기 AD에서 미토콘드리아 기능이 일정 기간 보상적으로 유지될 수 있다고 해석했다.",
+          "source": "Brain",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162427/",
+          "tags": [
+            "PET",
+            "신경염증",
+            "TSPO",
+            "미토콘드리아",
+            "Braak"
+          ],
+          "importance": "medium"
+        },
+        {
+          "title": "혈장 p-tau217에 성별·나이·MMSE를 더한 위험점수로 MCI→AD 치매 진행 예측 — 이탈리아 Interceptor 코호트 MCI 252명 36개월 추적, 낙관도 보정 AUC 0.818 (Brain Communications)",
+          "summary": "MCI 252명의 혈장 Aβ40·Aβ42·pTau181·pTau217을 Lumipulse G600II로 측정하고 36개월간 AD 치매 진행을 추적했다. pTau217과 pTau217/Aβ42가 가장 좋은 성적을 냈고, pTau217/Aβ42는 여성에서 진행과 더 강하게 연관됐다. pTau217·성별·나이·MMSE를 합친 위험점수는 1단위당 진행 오즈비 2.72, 부트스트랩 낙관도 보정 AUC 0.818이었다(외부 검증은 없음).",
+          "source": "Brain Communications",
+          "url": "https://doi.org/10.1093/braincomms/fcag484",
+          "tags": [
+            "혈액 바이오마커",
+            "p-tau217",
+            "MCI 진행 예측",
+            "Lumipulse"
+          ],
+          "importance": "medium"
+        },
+        {
+          "title": "디지털 인지검사 2종을 MoCA·MMSE와 7만7,621명에서 비교 — 과제형 BCAT는 MCI 검출에서 MoCA·CMMS와 대등, 뇌 용적과도 상관 (npj Digital Medicine)",
+          "summary": "중국 노화 표본 7만7,621명에서 과제형 BCAT와 게임형 DCI를 MoCA·중국판 MMSE(CMMS)와 비교하고, 임상 진단 3,513명과 임상시험 224명에서 외부 검증했다. MCI 검출에서 BCAT는 MoCA·CMMS와 통계적으로 대등했고(pFDR=0.218·0.158), 젊고 고학력인 하위군에서 정확도가 가장 높았다. 뇌 용적과는 CMMS를 뺀 세 도구가 유의한 상관을 보였다.",
+          "source": "npj Digital Medicine",
+          "url": "https://doi.org/10.1038/s41746-026-03518-0",
+          "tags": [
+            "디지털 인지평가",
+            "MCI 선별",
+            "진단정확도"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research_broad",
+      "title": "치매 전분야 연구",
+      "items": [
+        {
+          "title": "혈뇌장벽을 통과하는 디하이드로피리딘 칼슘채널차단제도 치매 예방 효과 없어 — 영국 CPRD 고혈압 환자 155만여 명, HR 1.01 (Hypertension)",
+          "summary": "영국 CPRD에서 50세 이상 고혈압 환자 중 BBB 통과형 DHP 신규 사용자 41만264명과 비통과형 114만5,456명을 657만 인년 추적해 치매 3만4,860건을 확인했다. 주 분석 HR 1.01(95% CI 0.99–1.04), 혈압의 시간가변 교란을 보정한 g-formula HR 0.99(0.91–1.08)로 차이가 없었다. 저자들은 BBB 투과성으로 DHP를 고를 근거는 없다고 결론지었다.",
+          "source": "Hypertension",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43164088/",
+          "tags": [
+            "위험인자",
+            "항고혈압제",
+            "약물역학",
+            "치매예방"
+          ],
+          "importance": "medium"
+        },
+        {
+          "title": "게실질환 등 장 질환 병력이 수년 뒤 알츠하이머병 위험 신호 — 48만4,532명 다중 코호트, 게실질환 HR 3.37 (npj Dementia)",
+          "summary": "여러 국가 종단 코호트 48만4,532명에서 장 질환 진단 이력과 이후 AD 발생을 분석한 결과 게실질환(HR 3.37), 기타 기능성 장질환(HR 2.91), 기타 만성 장질환(HR 2.77) 순으로 위험이 높았고 IBD·IBS·흡수장애도 연관됐다. 지질·지단백 중심 대사 특징 403개가 둘을 잇는 것으로 나타났다. 게실질환과 APOE ε4를 함께 가진 사람의 조발생률은 둘 다 없는 사람의 28.3배였지만 곱셈 상호작용은 유의하지 않았다.",
+          "source": "npj Dementia",
+          "url": "https://doi.org/10.1038/s44400-026-00163-y",
+          "tags": [
+            "위험인자",
+            "장-뇌 축",
+            "역학",
+            "APOE"
+          ],
+          "importance": "medium"
+        },
+        {
+          "title": "치매 발병 후 신경정신증상은 원인질환별로 다르게 전이 — 루이소체는 정신증(RRR 2.91), 전두측두엽변성은 행동탈억제(RRR 1.79) 쪽으로, NACC 2,525명 (Journal of Alzheimer's Disease)",
+          "summary": "NACC에서 추적 중 치매가 새로 발병한 2,525명의 방문 1만251회를 다중상태 모델로 분석했다. 루이소체병은 정신증(RRR 2.91)과 사망(RRR 2.27), 전두측두엽변성은 행동탈억제(RRR 1.79)와 사망(RRR 1.96)으로의 전이와 연관됐고, 발병 시 기능 의존도가 높으면 사망 위험이 컸다(RRR 3.14).",
+          "source": "Journal of Alzheimer's Disease",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158142/",
+          "tags": [
+            "BPSD",
+            "예후",
+            "NACC",
+            "감별진단"
+          ]
+        },
+        {
+          "title": "GLP-1 작용제, 신장질환 동반 2형 당뇨에서 DPP-4 억제제보다 치매 위험 낮아 — 코호트 9편 고찰, 통합 HR 0.82이나 근거 확실성 '매우 낮음' (Diabetes Research and Clinical Practice)",
+          "summary": "CKD·투석·급성 신손상이 동반된 2형 당뇨 환자에서 GLP-1RA·SGLT2i와 치매 위험을 다룬 코호트 9편을 종합했다. 독립 자료원 4개의 탐색적 메타분석에서 GLP-1RA는 DPP-4 억제제 대비 HR 0.82(95% CI 0.72–0.95)였지만 연구 하나만 빼도 유의성이 사라졌고, SGLT2i 추정치는 부정확했다.",
+          "source": "Diabetes Research and Clinical Practice",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160441/",
+          "tags": [
+            "GLP-1",
+            "SGLT2",
+            "당뇨",
+            "메타분석"
+          ]
+        },
+        {
+          "title": "치석·불소치약 사용 빈도 등 구강관리 습관이 15년 치매 위험과 연관 — 핀란드 Health 2000/2011 최대 4,440명 (Journals of Gerontology Series A)",
+          "summary": "핀란드 국가조사 자료로 구강 자기관리·치과 치료 이력과 15년 치매 발생(3,729~4,440명)을 분석했다. 치석이 있으면 HR 1.32~1.71, 불소치약을 드물게 쓰면 HR 1.56(1.00–2.43)으로 위험이 높았고 근관치료 경험은 HR 0.48로 낮았다. 다만 경쟁위험을 보정하면 치석·근관치료의 연관성은 약해졌다.",
+          "source": "Journals of Gerontology Series A",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158335/",
+          "tags": [
+            "위험인자",
+            "구강건강",
+            "코호트"
+          ]
+        },
+        {
+          "title": "경제위기 속 레바논 노인, 심한 식량불안이 낮은 인지기능과 연관 — 60세 이상 2,542명, 전반 인지점수 0.17 SD 낮아 (JAMA Network Open)",
+          "summary": "레바논 노화·건강 연구의 60세 이상 2,542명 중 21.5%가 중등도, 11.8%가 중증 식량불안이었다. 보정 후 중증군은 식량안정군보다 지남력 0.22 SD, 실행기능 0.15 SD, 전반 인지점수 0.17 SD 낮았고 기억·언어 영역 차이는 유의하지 않았다. 단면연구라 인과는 판단할 수 없다.",
+          "source": "JAMA Network Open",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43165177/",
+          "tags": [
+            "사회적 결정요인",
+            "식량불안",
+            "저중소득국"
+          ]
+        },
+        {
+          "title": "이탈리아 재가 AD 환자 1인당 사회적 비용 월 €426~€1,644 — 중증도 따라 4배 가까이 증가, 7개 센터 262명 (Journal of Alzheimer's Disease)",
+          "summary": "이탈리아 7개 센터 재가 AD 환자 262명을 MMSE 중증도별로 나눠 비용을 추정한 결과, 국가보건체계 관점 월 비용은 €195~€304, 사회적 관점은 €426에서 €1,644까지 늘었다. 보호자 월 돌봄시간은 40.6시간에서 320.3시간으로 증가했고 취업 중인 보호자 비율은 55.1%에서 28.8%로 줄었다.",
+          "source": "Journal of Alzheimer's Disease",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158116/",
+          "tags": [
+            "질병비용",
+            "돌봄부담",
+            "보건경제"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulatory",
+      "title": "규제·인허가·정책",
+      "items": [
+        {
+          "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
+          "summary": "Wellpoint Federal(구 NGS)이 최종 LCD L40332 「Automated Detection and Quantification of Brain MRIs」를 공시했다(공시기간 2026-12-10~2027-01-23, 2027-01-24부터 일리노이·미네소타·위스콘신·뉴욕·뉴잉글랜드 관할 적용). 결정문은 뇌 MRI 자동 검출·정량을 'reasonable and necessary'로 보지 않는다며 ARIA 자동 검출의 환자 결과 개선 근거 부족, 정상 뇌용적 표준 참조값 부재, 제품 간 비호환을 근거로 들었고, 청구코드 0865T/0866T와 FDA 허가 제품(NeuroQuant·icobrain aria·VUNO DeepBrain 등)을 명시했다. CGS에 이어 두 번째 MAC의 비급여 확정이며 Palmetto·Noridian 초안은 아직 미확정 — 뇌 MRI 정량 SW의 미국 진출 시 급여 전략을 다시 짜야 할 신호다.",
+          "source": "CMS Medicare Coverage Database (Wellpoint Federal)",
+          "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
+          "tags": [
+            "CMS",
+            "LCD",
+            "Medicare",
+            "뇌MRI정량",
+            "비급여",
+            "NeuroQuant",
+            "미국급여"
+          ],
+          "importance": "high"
+        },
+        {
+          "title": "[후속] 의료AI 평가유예 신의료기술 결과 발표 '내년'으로 밀릴 듯 — NECA 위원회 12월 말 추가 논의, 복지부 '뷰노 딥카스·바이탈케어를 유사기술로 묶어 공통 평가할지 검토' (머니투데이)",
+          "summary": "12/10 브리프의 '이달 중 결과' 전망과 달리, 신의료기술평가위원회가 12월 말에도 추가 논의할 예정이어서 발표는 내년쯤으로 전망된다. 복지부는 입력 생체신호가 다른 두 심정지 예측 AI를 유사기술로 묶어 공통 평가할지, 향후 입력 변수가 다른 AI까지 고려한 평가 방식을 정비 중이라고 밝혔다. 뷰노는 3분기 누적 매출이 전년 대비 35.4% 줄었고 유상증자도 결과 발표 뒤로 미뤘다 — 의료AI 평가유예 첫 정식 평가 기준은 AI 진단 SW 급여 경로의 선례가 된다.",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/thebio/2026/12/10/2026121013582856430",
+          "tags": [
+            "신의료기술평가",
+            "평가유예",
+            "NECA",
+            "의료AI",
+            "뷰노",
+            "후속"
+          ],
+          "importance": "high"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "시장·투자",
+      "items": [
+        {
+          "title": "보이저, 항타우 항체 VY7523 개발 중단 — 1/2상 56명에서 CSF MTBR-tau는 70% 넘게 줄었지만 타우 PET 축적은 늦추지 못해, 주가 약 19% 하락 (BioSpace)",
+          "summary": "초기 AD 환자 56명 시험에서 안전성 1차 평가변수는 충족했고 ARIA·항약물항체도 없었지만, 타우 PET로 본 병적 타우 축적은 늦추지 못해 애널리스트들은 '바이오마커 단절'로 평가했다. 회사는 혈뇌장벽 통과 타우 감소 유전자치료제 VY1706으로 무게를 옮기며(바이오마커 결과 2027년 하반기), CEO는 2027년 1분기 교체된다.",
+          "source": "BioSpace",
+          "url": "https://www.biospace.com/drug-development/voyager-drops-alzheimers-asset-after-failing-to-slow-tau-accumulation-in-early-stage-trial",
+          "tags": [
+            "보이저",
+            "VY7523",
+            "항타우",
+            "타우 PET",
+            "파이프라인 중단"
+          ],
+          "importance": "medium"
+        },
+        {
+          "title": "[후속] 사노피 치매·파킨슨 우선순위 하향의 국내 여파 — 아델·오스코텍이 기술이전한 타우 항체 ADEL-Y01의 후속 임상 불투명 (비즈워치)",
+          "summary": "사노피의 '알츠하이머·파킨슨 전 프로그램 후순위·신규 임상 미개시' 발표로 2025년 12월 최대 10억4,000만달러(선급금 8,000만달러)에 이전된 아세틸화 타우 항체 ADEL-Y01(SAR449548)의 후속 임상이 불투명해졌다. 상장을 준비 중인 아델은 '구체적 언급이 없어 사노피에 확인 중'이라고 밝혔고, 업계는 2022년 에이비엘바이오 ABL301 반환 전례를 거론한다.",
+          "source": "비즈워치",
+          "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/10/0035",
+          "tags": [
+            "사노피",
+            "아델",
+            "오스코텍",
+            "타우",
+            "기술이전",
+            "후속"
+          ],
+          "importance": "medium"
+        },
+        {
+          "title": "[후속] 아리바이오 AR1001 '3상 성공' 발표 3주 — 계열 상장사 주가 37~40% 하락, 단독요법군만 유의한 결과로 FDA 허가 가능할지가 쟁점 (더메디컬)",
+          "summary": "13개국 1,535명 3상에서 기존 증상완화제를 쓰지 않은 단독요법군 604명만 52주 CDR-SB 악화를 31% 늦췄고 전체군에선 유의성을 얻지 못했다. 12/9 종가 기준 아리바이오랩·아리바이오홀딩스 주가는 발표 전보다 37%·40% 낮다. 회사는 '단독요법군 결과만으로 신청 가능한지는 답을 받지 않았다'며 내년 2월까지 FDA 협의 후 하반기 NDA를 계획한다.",
+          "source": "더메디컬",
+          "url": "https://www.themedical.kr/news/articleView.html?idxno=3769",
+          "tags": [
+            "아리바이오",
+            "AR1001",
+            "FDA",
+            "주가",
+            "후속"
+          ]
+        },
+        {
+          "title": "샤페론, 경구 AD 후보 '누세린' 2a상 계획 공개 — 약 240명·52주, 1차 평가변수 아밀로이드 PET 변화량·주요 2차 혈장 p-tau217 (더바이오)",
+          "summary": "12/9 월드 CNS 서밋에서 공개된 계획으로, GPCR19 양성 알로스테릭 조절제 누세린을 먼저 아밀로이드 양성 초기 AD 36명에 4주 투여해 CSF 농도·IL-18을 확인한 뒤 약 240명에 52주 투여해 아밀로이드 PET 변화를 본다. 후속 2b상은 투여군당 약 330명, 78주 CDR-SB가 목표다 — 국내 치료제 임상에서도 아밀로이드 PET·혈장 p-tau217이 핵심 평가지표로 쓰이는 흐름이다.",
+          "source": "더바이오",
+          "url": "https://www.thebionews.net/news/articleView.html?idxno=31226",
+          "tags": [
+            "샤페론",
+            "누세린",
+            "아밀로이드 PET",
+            "p-tau217"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "competitors",
+      "title": "경쟁사 동향",
+      "items": [
+        {
+          "title": "제이엘케이, 의료영상 특화 멀티모달 LLM '주메드(JOOMED)'로 생성형 의료 AI 사업 확대 — 뇌 CT 관류영상 입력 토큰 약 87만→4,500개로 99% 이상 절감 (뉴스핌)",
+          "summary": "제이엘케이는 영상 전체 대신 자체 분석엔진이 추출한 병변 위치·부피·혈관 폐색 여부만 LLM에 넣어 연산 부담을 줄인다고 밝혔다. 7월 인텔과 이기종 GPU 구동을 검증했고, 10월 분석 결과·가이드라인 근거 응답 방식의 LLM 임상 운영 특허를 확보했으며, 유사 환자 비교·예후 연구 지원 플랫폼으로 확장할 계획이다.",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261207000450",
+          "tags": [
+            "제이엘케이",
+            "주메드",
+            "생성형AI",
+            "LLM"
+          ]
+        },
+        {
+          "title": "휴런, 뇌 CT 관류영상 분석 SW 'Heuron CTP' 핵심 특허로 2026 대한민국 발명특허대전 금상 (메디게이트뉴스)",
+          "summary": "휴런이 '뇌 관련 정보로부터 혈관 함수를 추출하는 장치 및 방법' 특허로 금상(과기정통부 장관 겸 부총리상)을 받았다. Heuron CTP의 원천기술로, AI가 주요 혈관 영역을 자동 구분하고 잡음·이상값을 걸러 뇌혈류량 등 지표를 산출해 급성 뇌졸중 판단 속도를 높인다는 설명이다.",
+          "source": "메디게이트뉴스",
+          "url": "https://www.medigatenews.com/news/1889114941",
+          "tags": [
+            "휴런",
+            "Heuron CTP",
+            "특허",
+            "뇌졸중"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "주요 언론",
+      "items": [
+        {
+          "title": "제주도의회, 전국 최초 '치매노인 등 긴급돌봄 지원 조례안' 대표발의 — 보호자 입원·재난 등 돌봄 공백 때 단기보호·방문돌봄·병원 동행 지원 (미디어제주)",
+          "summary": "보호자 부재 시 치매노인을 맡길 일시 돌봄 체계가 없다는 민원을 반영해, 65세 이상 치매 증상자 또는 의료기관 검사로 긴급돌봄 필요가 인정된 사람을 대상으로 했다. 지원계획 수립·실태조사, 단기보호·방문돌봄·병원 동행 서비스, 수행기관 비용 지원, 관계기관 협력체계를 담았다.",
+          "source": "미디어제주",
+          "url": "https://www.mediajeju.com/news/articleView.html?idxno=367862",
+          "tags": [
+            "치매 돌봄",
+            "긴급돌봄",
+            "조례",
+            "지자체"
+          ]
+        }
+      ]
+    }
+  ]
+}
