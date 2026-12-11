@@ -1,17 +1,24 @@
 {
- "generated_at": "2026-12-11T14:06:05+09:00",
- "date": "2026-12-11",
- "prev_date": "2026-12-10",
+ "generated_at": "2026-12-12T08:09:33+09:00",
+ "date": "2026-12-12",
+ "prev_date": "2026-12-11",
  "window_days": 30,
  "topics": [
   {
    "rank": 1,
    "keyword": "혈액 바이오마커",
-   "count": 117,
+   "count": 112,
    "prev_rank": 1,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "UK Biobank 5만2,431명 혈장 단백체로 AD 발병 15년 전 궤적 재구성 — GFAP·NfL은 남녀 공통 예측인자(여성서 더 가파른 상승), 단백체 위험점수+기존 위험인자 결합 AUC 0.908 (npj Aging)",
+     "url": "https://www.nature.com/articles/s41514-026-00593-1",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-11",
      "title": "혈장 p-tau217에 성별·나이·MMSE를 더한 위험점수로 MCI→AD 치매 진행 예측 — 이탈리아 Interceptor 코호트 MCI 252명 36개월 추적, 낙관도 보정 AUC 0.818 (Brain Communications)",
@@ -179,24 +186,24 @@
      "url": "https://tonko.house.gov/news/documentsingle.aspx?DocumentID=4687",
      "section": "시장·투자",
      "importance": "medium"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "캐나다 ALZAI Health, 일상 혈액검사·진단이력·나이만으로 '전원인 치매' 위험군 선별 모델 공개 — 이스라엘 Clalit 수십만 명 후향 검증, 고위험군서 치매 진단 최대 약 6배 농축 (Stocktitan/Newsfile)",
-     "url": "https://stocktitan.net/news/ALZIF/alzai-health-corp-expands-ai-platform-with-new-all-cause-dementia-f0t6mey2tu4b.html",
-     "section": "경쟁사 동향",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 2,
    "keyword": "뇌 MRI",
-   "count": 114,
+   "count": 111,
    "prev_rank": 2,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "원본 T1 MRI에서 3D 해부학 랜드마크 23개를 자동 검출하는 딥러닝 'BrainSignsNET' — 평균 오차 2.30mm, 수작업 대비 6개 방법 중 최소 오차, 코드·가중치 공개 (Neuroinformatics)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43142551/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-11",
      "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
@@ -364,23 +371,201 @@
      "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1492798",
      "section": "규제·인허가·정책",
      "importance": "medium"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "복지부 「제3차 공공보건의료 기본계획(2026~2030)」 의결 — 공공의료 AX 3단계 로드맵: 상용 AI 진료시스템 지원 → '공공의료 AI 고속도로' 플랫폼 → AI 내재화 (보건복지부)",
-     "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492800",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 3,
+   "keyword": "아밀로이드",
+   "count": 108,
+   "prev_rank": 4,
+   "delta": 1,
+   "state": "up",
+   "items": [
+    {
+     "date": "2026-12-12",
+     "title": "ADNI 994명 혈장·CSF 혈관 단백 16종(NULISAseq) — CSF PlGF는 백질고신호(WMH) 부담과, CSF MCP-1·VCAM-1은 WMH 보정 후에도 CDR-SB 악화와 연관 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370073v1",
+     "section": "진단·영상 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-12",
+     "title": "말초 바이러스 감염이 AD 생쥐 뇌의 아밀로이드 판을 줄였다 — LCMV·SARS-CoV-2 감염 5xFAD서 판 감소·일시적 기억 개선, 뇌 내 바이러스 없이 미세아교세포 탐식 프로그램 증가 (PNAS)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43171516/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "'비만 역설'을 부검으로 확인 — 비만은 당뇨 유무와 관계없이 AD 빈도가 낮고 아밀로이드 판·신경섬유매듭이 소폭 적어, 비만+당뇨는 혈관 병리·인지저하가 가산적으로 커 (Journal of Alzheimer's Disease)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43158128/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-12",
+     "title": "[CTAD 2026] 여러 날 반복하는 원격 학습검사(BRANCH)로 초기 AD 신호 포착 — APT Webstudy 2만138명 중 혈장 p-tau217이 높을수록 학습 속도가 느려, 하루 한 번 점수로는 안 잡혀 (Alzforum)",
+     "url": "https://www.alzforum.org/news/conference-coverage/behind-curve-alzheimers-biomarkers-rise-learning-stumbles",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "제이엘케이, 알츠하이머 치료제 '투약 환자 선별·부작용(ARIA) 모니터링' AI 의료영상 국내 특허 등록 — 뇌졸중 중심에서 항아밀로이드 치료 관리 시장으로 확장, 뇌 MRI 정량 SW 'TRACEGENT-AD'와 결합 추진 (한국경제)",
+     "url": "https://www.hankyung.com/article/202612113477i",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "확산 MRI '자유수(free water)'가 AD 동반 뇌아밀로이드혈관병증(CAA)의 후보 지표 — 부검 확진 AD 63명, CAA 동반군은 백질 자유수가 높고 기억 저하 커, APOE4와 병합 판별 AUC 0.74 (Journal of Alzheimer's Disease)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43158149/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "AD 종단 구조 MRI 연구 비판적 고찰 — 위축 정량·진행 모델·예측 연구 모두 임상 전환의 걸림돌은 모델 복잡도가 아닌 근거 품질, 일상진료 전향 평가는 0건 (arXiv 프리프린트)",
+     "url": "https://arxiv.org/abs/2612.09783",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "노화로 켜지는 cGAS-STING 신호가 미세아교세포의 아밀로이드 제거를 막는다 — 고령 생쥐서 STING 억제 시 공간기억 개선·플라크 감소 (Nature)",
+     "url": "https://doi.org/10.1038/s41586-026-11362-1",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "신호 세기를 조정한 CAR-T '4X3', 1회 정맥주사로 정상 생쥐 뇌에 20만 개 이상 정착 — 아밀로이드 표적형은 AD 모델서 플라크 제거·인지 회복 (Cell)",
+     "url": "https://doi.org/10.1016/j.cell.2026.11.019",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "후지레비오, 스웨덴 Alzinova의 혈액 AD 진단기술 전 세계 독점 라이선스를 위한 구속력 없는 주요조건(HoT) 합의 — Aβ 올리고머에 대한 체내 항체를 Lumipulse G에서 측정, 금액은 미정 (Alzinova 공시)",
+     "url": "https://mfn.se/a/alzinova/alzinova-signs-non-binding-heads-of-terms-with-fujirebio-for-potential-global-licensing-of-blood-based-alzheimers-diagnostics",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "파킨슨병에서 α-시누클레인 시딩이 빠르고(TTT) 아밀로이드 양성까지 겹친 아형은 10년간 인지저하가 더 가팔라 — PPMI 931명 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369817v1",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "[후속] 국내 레켐비 레지스트리 JOY-ALZ 49개 기관 1,542명으로 확대 — 기저 MRI 표재성 철침착증 ARIA-E 위험 HR 7.45·미세출혈 1개당 1.69, 실제 투약군은 미세출혈 5개 이상 1.8%로 미투약군(14.9%)보다 적어 '기저 MRI가 치료 결정 좌우' (메디칼업저버)",
+     "url": "https://www.monews.co.kr/news/articleView.html?idxno=415982",
+     "section": "주요 언론",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "MCI 375명 최대 10년 추적, CSF 단백 6,000여 종 중 15개가 '기억 회복탄력성 vs 기억 저하' 궤적과 연관 — 아밀로이드·타우·APOE4 보정 후에도 일부 유지, 4개 독립 코호트 CSF·혈장서 확인 (Nature Aging)",
+     "url": "https://doi.org/10.1038/s43587-026-01267-z",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "인지정상 노인의 '물체 기억 변별' 과제 성적이 신피질 타우(Braak 4 이상)를 반영 — [18F]MK6240 PET 90명, 표준 신경심리검사에 더하면 예측모형 적합도 유의 개선 (Alzheimer's Research & Therapy)",
+     "url": "https://doi.org/10.1186/s13195-026-02277-0",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "브라질 첫 항아밀로이드 실사용 코호트 155명 — ARIA 12.0%(ARIA-E 7.5%)로 허가 임상보다 낮아, 도나네맙 변경 적정 시 ARIA-E 4.3% vs 표준 적정 2/5명, 기저 미세출혈이 유일한 위험인자(OR 5.86) (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369689v1",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "레카네맙 6개월 실사용 81명에서 타우 PET·rs-fMRI 종단 추적 — 아밀로이드·내측측두 타우·혈장 p-tau217 감소, 우측 해마 fALFF 저하·쐐기앞소엽 증가 (Journal of Neurology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43142461/",
+     "section": "진단·영상 연구",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "혈장 코르티솔이 높을수록 2년간 해마 하위영역 위축·기억 저하가 빨라 — ADNI 648명, 1 SD당 부피 1.10~1.26% 추가 감소, 아밀로이드 양성이면 증폭 (Behavioural Brain Research)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43126215/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "반복 발음 과제의 운동성 말소리 음향 특징으로 비치매 고령자의 아밀로이드 양성 판별 — 64명, 음향 단독 모델이 MMSE-KC보다 우수 (Scientific Reports)",
+     "url": "https://www.nature.com/articles/s41598-026-82491-w",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-06",
+     "title": "면역대사물질 이타콘산이 미세아교세포 과증식을 억제하는 '브레이크' — 미세아교세포 Irg1 결손 시 TBI 이력 노령 생쥐에서 AD 유사 병리 악화 (PLOS Biology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43138411/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-06",
+     "title": "[RSNA 2026] 국내 5개 병원 50세 이상 7만2,689명 분석: MRI 가돌리늄 조영제 노출과 치매·파킨슨병 진단 위험 사이에 유의한 연관 없어 — 치매 HR 1.12, 3년 내 3회 이상 투여도 1.16 (Medical Daily)",
+     "url": "https://www.medicaldaily.com/gadolinium-mri-contrast-parkinsons-dementia-risk-study-481971",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "아밀로이드 판보다 먼저 시작되는 신경염증의 방아쇠는 세포외 ATP–P2X7 수용체 — 2개월령 AD 생쥐서 eATP 축적, P2X7R 결손 시 염증·시냅스 가지치기·신경 과흥분 억제 (Science Advances)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43138305/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-05",
+     "title": "미세아교세포에서만 Apoe를 지우자 Apoc1이 늘고 시냅스 아밀로이드 흡수 감소 — APP 녹인 생쥐 10개월령 인지 보존 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43132746/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-04",
+     "title": "타우 PET의 좌우 '비대칭' 표현형, 대칭형보다 MoCA 저하와 타우 축적이 빨라 — 상하이 212명 발견·ADNI 181명 검증, 아밀로이드 비대칭·피질두께와 연동 (European Journal of Nuclear Medicine and Molecular Imaging)",
+     "url": "https://doi.org/10.1007/s00259-026-08318-y",
+     "section": "진단·영상 연구",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "인지정상 고령자 확산 MRI 백질 FA, 아밀로이드·타우 양성이면 나이 따른 감소가 더 가팔라 — BIOCARD 251명 581회 추적, 뇌량·방사관 등 13개 영역 공통 (Imaging Neuroscience)",
+     "url": "https://doi.org/10.1162/imag.a.1515",
+     "section": "진단·영상 연구",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "미치료 초기 파킨슨병 323명, 혈장 p-tau217 높을수록 인지저하 빨라 — 중앙 9년 추적, 1 SD당 인지 진행 위험 HR 2.02 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369396v1",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 4,
    "keyword": "MRI",
-   "count": 112,
+   "count": 104,
    "prev_rank": 3,
-   "delta": 0,
-   "state": "same",
+   "delta": 1,
+   "state": "down",
    "items": [
     {
      "date": "2026-12-11",
@@ -560,191 +745,6 @@
    ]
   },
   {
-   "rank": 4,
-   "keyword": "아밀로이드",
-   "count": 110,
-   "prev_rank": 4,
-   "delta": 0,
-   "state": "same",
-   "items": [
-    {
-     "date": "2026-12-11",
-     "title": "제이엘케이, 알츠하이머 치료제 '투약 환자 선별·부작용(ARIA) 모니터링' AI 의료영상 국내 특허 등록 — 뇌졸중 중심에서 항아밀로이드 치료 관리 시장으로 확장, 뇌 MRI 정량 SW 'TRACEGENT-AD'와 결합 추진 (한국경제)",
-     "url": "https://www.hankyung.com/article/202612113477i",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "확산 MRI '자유수(free water)'가 AD 동반 뇌아밀로이드혈관병증(CAA)의 후보 지표 — 부검 확진 AD 63명, CAA 동반군은 백질 자유수가 높고 기억 저하 커, APOE4와 병합 판별 AUC 0.74 (Journal of Alzheimer's Disease)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43158149/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "AD 종단 구조 MRI 연구 비판적 고찰 — 위축 정량·진행 모델·예측 연구 모두 임상 전환의 걸림돌은 모델 복잡도가 아닌 근거 품질, 일상진료 전향 평가는 0건 (arXiv 프리프린트)",
-     "url": "https://arxiv.org/abs/2612.09783",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "노화로 켜지는 cGAS-STING 신호가 미세아교세포의 아밀로이드 제거를 막는다 — 고령 생쥐서 STING 억제 시 공간기억 개선·플라크 감소 (Nature)",
-     "url": "https://doi.org/10.1038/s41586-026-11362-1",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "신호 세기를 조정한 CAR-T '4X3', 1회 정맥주사로 정상 생쥐 뇌에 20만 개 이상 정착 — 아밀로이드 표적형은 AD 모델서 플라크 제거·인지 회복 (Cell)",
-     "url": "https://doi.org/10.1016/j.cell.2026.11.019",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "후지레비오, 스웨덴 Alzinova의 혈액 AD 진단기술 전 세계 독점 라이선스를 위한 구속력 없는 주요조건(HoT) 합의 — Aβ 올리고머에 대한 체내 항체를 Lumipulse G에서 측정, 금액은 미정 (Alzinova 공시)",
-     "url": "https://mfn.se/a/alzinova/alzinova-signs-non-binding-heads-of-terms-with-fujirebio-for-potential-global-licensing-of-blood-based-alzheimers-diagnostics",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "파킨슨병에서 α-시누클레인 시딩이 빠르고(TTT) 아밀로이드 양성까지 겹친 아형은 10년간 인지저하가 더 가팔라 — PPMI 931명 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369817v1",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "[후속] 국내 레켐비 레지스트리 JOY-ALZ 49개 기관 1,542명으로 확대 — 기저 MRI 표재성 철침착증 ARIA-E 위험 HR 7.45·미세출혈 1개당 1.69, 실제 투약군은 미세출혈 5개 이상 1.8%로 미투약군(14.9%)보다 적어 '기저 MRI가 치료 결정 좌우' (메디칼업저버)",
-     "url": "https://www.monews.co.kr/news/articleView.html?idxno=415982",
-     "section": "주요 언론",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "MCI 375명 최대 10년 추적, CSF 단백 6,000여 종 중 15개가 '기억 회복탄력성 vs 기억 저하' 궤적과 연관 — 아밀로이드·타우·APOE4 보정 후에도 일부 유지, 4개 독립 코호트 CSF·혈장서 확인 (Nature Aging)",
-     "url": "https://doi.org/10.1038/s43587-026-01267-z",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "인지정상 노인의 '물체 기억 변별' 과제 성적이 신피질 타우(Braak 4 이상)를 반영 — [18F]MK6240 PET 90명, 표준 신경심리검사에 더하면 예측모형 적합도 유의 개선 (Alzheimer's Research & Therapy)",
-     "url": "https://doi.org/10.1186/s13195-026-02277-0",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "브라질 첫 항아밀로이드 실사용 코호트 155명 — ARIA 12.0%(ARIA-E 7.5%)로 허가 임상보다 낮아, 도나네맙 변경 적정 시 ARIA-E 4.3% vs 표준 적정 2/5명, 기저 미세출혈이 유일한 위험인자(OR 5.86) (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369689v1",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "레카네맙 6개월 실사용 81명에서 타우 PET·rs-fMRI 종단 추적 — 아밀로이드·내측측두 타우·혈장 p-tau217 감소, 우측 해마 fALFF 저하·쐐기앞소엽 증가 (Journal of Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43142461/",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "혈장 코르티솔이 높을수록 2년간 해마 하위영역 위축·기억 저하가 빨라 — ADNI 648명, 1 SD당 부피 1.10~1.26% 추가 감소, 아밀로이드 양성이면 증폭 (Behavioural Brain Research)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43126215/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "반복 발음 과제의 운동성 말소리 음향 특징으로 비치매 고령자의 아밀로이드 양성 판별 — 64명, 음향 단독 모델이 MMSE-KC보다 우수 (Scientific Reports)",
-     "url": "https://www.nature.com/articles/s41598-026-82491-w",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-06",
-     "title": "면역대사물질 이타콘산이 미세아교세포 과증식을 억제하는 '브레이크' — 미세아교세포 Irg1 결손 시 TBI 이력 노령 생쥐에서 AD 유사 병리 악화 (PLOS Biology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43138411/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-06",
-     "title": "[RSNA 2026] 국내 5개 병원 50세 이상 7만2,689명 분석: MRI 가돌리늄 조영제 노출과 치매·파킨슨병 진단 위험 사이에 유의한 연관 없어 — 치매 HR 1.12, 3년 내 3회 이상 투여도 1.16 (Medical Daily)",
-     "url": "https://www.medicaldaily.com/gadolinium-mri-contrast-parkinsons-dementia-risk-study-481971",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "아밀로이드 판보다 먼저 시작되는 신경염증의 방아쇠는 세포외 ATP–P2X7 수용체 — 2개월령 AD 생쥐서 eATP 축적, P2X7R 결손 시 염증·시냅스 가지치기·신경 과흥분 억제 (Science Advances)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43138305/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-05",
-     "title": "미세아교세포에서만 Apoe를 지우자 Apoc1이 늘고 시냅스 아밀로이드 흡수 감소 — APP 녹인 생쥐 10개월령 인지 보존 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43132746/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-04",
-     "title": "타우 PET의 좌우 '비대칭' 표현형, 대칭형보다 MoCA 저하와 타우 축적이 빨라 — 상하이 212명 발견·ADNI 181명 검증, 아밀로이드 비대칭·피질두께와 연동 (European Journal of Nuclear Medicine and Molecular Imaging)",
-     "url": "https://doi.org/10.1007/s00259-026-08318-y",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "인지정상 고령자 확산 MRI 백질 FA, 아밀로이드·타우 양성이면 나이 따른 감소가 더 가팔라 — BIOCARD 251명 581회 추적, 뇌량·방사관 등 13개 영역 공통 (Imaging Neuroscience)",
-     "url": "https://doi.org/10.1162/imag.a.1515",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "미치료 초기 파킨슨병 323명, 혈장 p-tau217 높을수록 인지저하 빨라 — 중앙 9년 추적, 1 SD당 인지 진행 위험 HR 2.02 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369396v1",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "뇌혈관질환이 동반돼도 CSF·혈장 p-tau217의 아밀로이드 판별력 유지 — 혈장 AUC 0.91(두 코호트), 혼합형 치매 포함 두 코호트 462명 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43132741/",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "항아밀로이드 치료 실사용 153명 ARIA 20.9% — APOE ε4 동형접합 66.7%(보정 OR 30.68), 이형접합 20.4%·비보유 9.1%, 사우스캐롤라이나의대 (Journal of Alzheimer's Disease)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43129880/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "혈장 GFAP가 높을수록 기억 저하·임상 진행이 빨라(HR 1.27) — 사전 계획한 CSF GFAP·sTREM2는 기억 저하와 무관, ADNI 최대 1,254명 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369339v1",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "가족성 AD PSEN1 변이가 VEGFR2 이량체화를 막아 뇌 혈관신생·신경보호를 손상 — 아밀로이드·타우 이상 없이도 인지 저하, 생쥐·환자 뇌 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43113541/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    }
-   ]
-  },
-  {
    "rank": 5,
    "keyword": "급여·수가",
    "count": 92,
@@ -752,6 +752,20 @@
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "일상 임상자료로 인지장애를 찾을 때 단순 선형모델이 AutoML·표형 파운데이션 모델과 대등 — NHANES 60세 이상 3,014명, 균형정확도 TabPFN 0.763·로지스틱 회귀 0.761 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-12",
+     "title": "[CTAD 2026] 원격 디지털 인지검사, AI로 '실전 투입' 문턱 — AI 음성 CDR(vCDR) 박스점수 사람 채점과 98.5% 일치, 10분 스마트폰 말하기 검사 'Storyteller' ADNI4 약 8,000명서 MCI 판별 AUC 0.81 (Alzforum)",
+     "url": "https://www.alzforum.org/news/conference-coverage/poised-prime-time-remote-digital-tests-helped-ai",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-11",
      "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
@@ -912,31 +926,31 @@
      "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/XFMJQN35F5EQLIHLXNU4AJKCEM/",
      "section": "주요 언론",
      "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "미국 AD 치료제 처방 10년 추이 — 레카네맙 메디케어 급여 이후 MGB에서 질환조절치료제 비중 0.4%(2023)→20.7%(2025), 85세 이상 처방률 최저 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369402v1",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "심평원 약평위, 은행엽엑스 급여 재평가 — 알츠하이머형·혈관성 치매 인지기능 개선 적응증은 급여 유지, 간헐성파행증은 선별급여 80%, 뇌경색 재발 억제는 급여 불인정 (메디칼타임즈)",
-     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172325",
-     "section": "규제·인허가·정책",
-     "importance": null
     }
    ]
   },
   {
    "rank": 6,
    "keyword": "아밀로이드 PET",
-   "count": 86,
+   "count": 85,
    "prev_rank": 6,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "증상기 AD에서 아밀로이드 PET 센틸로이드 부담과 일상생활수행능력(ADL)은 무관 — AIBL 134명(MCI 26·AD 치매 108), 보정 후 유의 연관 없어 (Neurobiology of Aging)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43166073/",
+     "section": "진단·영상 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-12",
+     "title": "듀켐바이오 주가 14.9% 급등 — '키순라는 투약 종료 시점도 아밀로이드 PET로 판정' 수요 기대, 국내 아밀로이드 PET 진단제 점유율 96.3% (이데일리)",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01462886645677864&mediaCodeNo=257",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-11",
      "title": "초기 AD에서 미세아교세포 활성화(TSPO PET)와 미토콘드리아 복합체 I 저하는 같은 영역에서 반비례하지만 퍼지는 양상은 달라 — 미세아교 활성화만 Braak 단계를 따라 확산 (Brain)",
@@ -1097,31 +1111,24 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43112192/",
      "section": "진단·영상 연구",
      "importance": "high"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "아밀로이드를 PET·CSF·혈장 Aβ42/40(Luminex)으로 재면 뇌 위축·백질고신호·인지와의 연관이 서로 달라 — ADNI 비교 (GeroScience)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43111736/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "혈장 p-tau217 판정에 쓸 아밀로이드 PET 센틸로이드 기준은 인지 단계별로 달라야 — 인지저하군은 20 CL에서 AUC 0.936~0.962, 인지정상군은 25~30 CL에서 개선, K-ROAD·ADNI 2,359명 (EJNMMI)",
-     "url": "https://doi.org/10.1007/s00259-026-08255-w",
-     "section": "진단·영상 연구",
-     "importance": "high"
     }
    ]
   },
   {
    "rank": 7,
    "keyword": "p-tau217",
-   "count": 81,
+   "count": 77,
    "prev_rank": 7,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "[CTAD 2026] 여러 날 반복하는 원격 학습검사(BRANCH)로 초기 AD 신호 포착 — APT Webstudy 2만138명 중 혈장 p-tau217이 높을수록 학습 속도가 느려, 하루 한 번 점수로는 안 잡혀 (Alzforum)",
+     "url": "https://www.alzforum.org/news/conference-coverage/behind-curve-alzheimers-biomarkers-rise-learning-stumbles",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-11",
      "title": "혈장 p-tau217에 성별·나이·MMSE를 더한 위험점수로 MCI→AD 치매 진행 예측 — 이탈리아 Interceptor 코호트 MCI 252명 36개월 추적, 낙관도 보정 AUC 0.818 (Brain Communications)",
@@ -1289,24 +1296,31 @@
      "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369228v1",
      "section": "진단·영상 연구",
      "importance": "medium"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "피부 생검의 p-타우217이 파킨슨병 인지 단계와 연관 — PD·MSA·대조군 187명, 혈관 신경섬유 p-tau217 탐색적 분석 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43113144/",
-     "section": "진단·영상 연구",
-     "importance": null
     }
    ]
   },
   {
    "rank": 8,
    "keyword": "APOE",
-   "count": 58,
+   "count": 56,
    "prev_rank": 8,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "증상기 AD에서 아밀로이드 PET 센틸로이드 부담과 일상생활수행능력(ADL)은 무관 — AIBL 134명(MCI 26·AD 치매 108), 보정 후 유의 연관 없어 (Neurobiology of Aging)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43166073/",
+     "section": "진단·영상 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-12",
+     "title": "APOE4가 사람 미세아교세포와 그 세포외소포(EV)를 바꿔 신경세포 타우 병리를 키운다 — 동형 iPSC 모델, NF-κB 억제로 EV 화물·타우 병리 완화 (Nature Communications)",
+     "url": "https://doi.org/10.1038/s41467-026-80651-0",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-11",
      "title": "게실질환 등 장 질환 병력이 수년 뒤 알츠하이머병 위험 신호 — 48만4,532명 다중 코호트, 게실질환 HR 3.37 (npj Dementia)",
@@ -1467,27 +1481,13 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43103470/",
      "section": "치매 전분야 연구",
      "importance": null
-    },
-    {
-     "date": "2026-12-01",
-     "title": "5분 전화 인지선별(TICS-M)이 1시간 신경심리 배터리를 대체해 10년 치매 예측 — 시드니 MAS 432명, AUC 0.755 (International Psychogeriatrics)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43103927/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-01",
-     "title": "혈중 DNA 메틸화가 치매 진단 수년 전부터 갈라진다 — AGES-Reykjavik 2,491명·최대 13.4년 추적, 향후 치매 진행군은 기존 치매와 상관 r=0.87 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43113148/",
-     "section": "치매 전분야 연구",
-     "importance": null
     }
    ]
   },
   {
    "rank": 9,
    "keyword": "레켐비",
-   "count": 50,
+   "count": 48,
    "prev_rank": 9,
    "delta": 0,
    "state": "same",
@@ -1671,12 +1671,204 @@
   },
   {
    "rank": 10,
-   "keyword": "타우",
-   "count": 49,
-   "prev_rank": 11,
-   "delta": 1,
+   "keyword": "역학",
+   "count": 48,
+   "prev_rank": 12,
+   "delta": 2,
    "state": "up",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "말초 바이러스 감염이 AD 생쥐 뇌의 아밀로이드 판을 줄였다 — LCMV·SARS-CoV-2 감염 5xFAD서 판 감소·일시적 기억 개선, 뇌 내 바이러스 없이 미세아교세포 탐식 프로그램 증가 (PNAS)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43171516/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "중국 중장년, 고혈압 발병 뒤 인지저하가 빨라진다 — CHARLS 7,703명 중 2,483명 신규 고혈압, 발병 후 전반 인지 연 −0.016 SD·주의/계산 −0.026 SD 가속 (Hypertension Research)",
+     "url": "https://doi.org/10.1038/s41440-026-02895-z",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "게실질환 등 장 질환 병력이 수년 뒤 알츠하이머병 위험 신호 — 48만4,532명 다중 코호트, 게실질환 HR 3.37 (npj Dementia)",
+     "url": "https://doi.org/10.1038/s44400-026-00163-y",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "알츠하이머병 환자의 배우자는 불안장애 위험 1.28배 — 스웨덴 전국 치매 환자 배우자 14만5,289명 대 대조군 130만명 (Social Psychiatry and Psychiatric Epidemiology)",
+     "url": "https://doi.org/10.1007/s00127-026-03266-2",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "치매 진단 직후 6개월에 흑인 환자 입원 중 사망률이 백인보다 1.17%p 높아 — 사우스캐롤라이나 레지스트리 20만5,510명·입원 66만6,529건 (The Gerontologist)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43137453/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "기혼 MCI 참여자가 오히려 인지·기능 악화 궤적이 가장 나빠 — NACC 1만15명 분석, 인지정상군에선 혼인상태별 차이 없음 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369795v1",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "인터넷·이메일을 쓰다 끊은 50세 이상은 이후 인지장애·치매 위험 1.44배 — 미국 HRS 1만4,639명 목표시험 모사, 6년 위험 23.1% vs 16.8% (Frontiers in Aging Neuroscience)",
+     "url": "https://doi.org/10.3389/fnagi.2026.1935470",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "느끼는 외로움이 실제 사회적 고립보다 계속 큰 '사회적 비대칭' 노인, 16년 치매 위험 2.13배 — 영국 ELSA 1,251명 궤적 분석 (Journal of Geriatric Psychiatry and Neurology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43142317/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "우울증이 15년 치매 위험을 높이는 건 남성에서만(HR 2.99), 여성은 유의하지 않아(HR 1.45) — 우울·치매가 겹친 여성에서 사망 위험 최고, 스웨덴 SNAC-K 3,205명 (Epidemiology and Psychiatric Sciences)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43130147/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "만성 부비동염, 14년 추적서 치매 위험 1.69배·허혈성 뇌졸중 1.39배 — UK Biobank 49만9,162명, 부비동 혼탁도는 열공·미세출혈과 연관됐으나 글림프·신경염증 지표와는 무관 (Neurology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43148118/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "지중해식 식단의 혈중 대사 서명(26개 대사물)이 치매 위험 11% 낮춤과 연관 — UK Biobank 9만2,299명 13.3년 추적, 그리스 코호트서 외부검증 (European Journal of Nutrition)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43142415/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-07",
+     "title": "한국 노인 4,600명 8년 추적 — 남성은 목둘레 최상위 사분위에서 치매 위험 77%·AD 위험 81% 낮아, BMI는 무관하고 여성선 연관 없음 (JAMDA)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43142818/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-07",
+     "title": "악력 '좌우 비대칭'도 근력과 별개로 MCI·치매 위험 신호 — 유럽 SHARE 9만여 명, 비대칭 10% 미만이면 MCI·치매 위험비 각 0.88 (GeroScience)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43137878/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-06",
+     "title": "중년 혈압 상승은 인지보다 먼저 백질 고신호(WMH)로 드러나 — 평균 56.8세 556명, 수축기 10mmHg당 로그 WMH β=0.080, 전반 인지와는 무관 (Journal of Alzheimer's Disease)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43129879/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-05",
+     "title": "관상동맥질환 없는 5만7,676명 중 콜레스테롤이 크게 떨어진 사람에서 MCI·치매가 더 많아 — LDL 30mg/dL 넘게 감소 시 OR 1.36, All of Us 분석 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368254v1",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-04",
+     "title": "중년기 PM2.5 성분 노출, 10년 뒤 시각기억 저하와 연관 — 황산염·칼슘·구리·납·바나듐이 주요 기여, 에모리 2,049명 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368983v1",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-04",
+     "title": "9·11 이후 미군 참전용사 11만5,775명 — 폭발 노출·외상성 뇌손상·PTSD·우울·난청이 MCI와 치매 모두와 연관, 밀레니엄 코호트 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43132740/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "네팔판 표준 인지평가 프로토콜(N-HCAP) 개발 — 지역사회 노인 150명 예비 적용, 결측 문항 4%로 인구 기반 연구 실행 가능 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43113569/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-03",
+     "title": "뇌졸중 후 치매 발생률은 20년간 21.5% 줄었지만 '초과 위험'은 그대로 — 캐나다 온타리오 뇌졸중 15만3,415명과 대조군 1:1 매칭 (Neurology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43125586/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "첫 심장·심대사 질환 진단이 치매 위험의 대부분을 좌우 — 영국 CPRD 34만7,436명, 질환이 겹치면 위험은 준가산적, 당뇨는 15년 이상 HR 1.56 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369039v1",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "청력검사(PTA) 시계열로 5~12년 뒤 치매 예측하는 AI 모델 — 3만2,013명, AUROC 0.87 (Scientific Reports)",
+     "url": "https://doi.org/10.1038/s41598-026-81053-4",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "고령 여성 전용 치매 위험예측모델 SHARP-WA 개발·외부검증 — 10년 AUC 0.68, 영국 ELSA 검증선 0.62 (Journal of Alzheimer's Disease)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43101943/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-11-30",
+     "title": "알츠하이머병 환자 뇌전증 유병률, 대규모 코호트 약 2%·소규모 클리닉 11% — 11개 연구 7만4천명 메타분석 (Journal of Neurology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43106589/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-11-30",
+     "title": "인도 고령자 6만여 명서 실외·실내(취사 연료) 초미세먼지가 인지 저하와 연관 — 1 SD당 인지점수 0.04 감소, 2년 노화에 해당 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43107829/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-11-29",
+     "title": "흑인 고령자의 차별 경험·지역 사회취약성, 스트레스 관련 생체지표와 인지노화에 연관 (Alzheimer's & Dementia: DADM)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43105087/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "keyword": "타우",
+   "count": 47,
+   "prev_rank": 10,
+   "delta": 1,
+   "state": "down",
+   "items": [
+    {
+     "date": "2026-12-12",
+     "title": "APOE4가 사람 미세아교세포와 그 세포외소포(EV)를 바꿔 신경세포 타우 병리를 키운다 — 동형 iPSC 모델, NF-κB 억제로 EV 화물·타우 병리 완화 (Nature Communications)",
+     "url": "https://doi.org/10.1038/s41467-026-80651-0",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-11",
      "title": "초기 AD에서 미세아교세포 활성화(TSPO PET)와 미토콘드리아 복합체 I 저하는 같은 영역에서 반비례하지만 퍼지는 양상은 달라 — 미세아교 활성화만 Braak 단계를 따라 확산 (Brain)",
@@ -1844,23 +2036,201 @@
      "url": "https://c2n.com/news-releases/pharmatrophix-aided-by-c2n-diagnostics-finds-that-its-small-molecule-drug-lm11a-31-blocked-the-rise-of-an-alzheimers-disease-tau-pathology-biomarker",
      "section": "경쟁사 동향",
      "importance": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "keyword": "위험인자",
+   "count": 46,
+   "prev_rank": 14,
+   "delta": 2,
+   "state": "up",
+   "items": [
+    {
+     "date": "2026-12-12",
+     "title": "UK Biobank 5만2,431명 혈장 단백체로 AD 발병 15년 전 궤적 재구성 — GFAP·NfL은 남녀 공통 예측인자(여성서 더 가파른 상승), 단백체 위험점수+기존 위험인자 결합 AUC 0.908 (npj Aging)",
+     "url": "https://www.nature.com/articles/s41514-026-00593-1",
+     "section": "진단·영상 연구",
+     "importance": "medium"
     },
     {
-     "date": "2026-11-23",
-     "title": "예테보리 임상검사실, 뇌척수액 뉴로그라닌 ELISA 임상용 검증 — 측정범위 38~1,200 ng/L, 아밀로이드 음성 기준 상한 390 ng/L (Clinical Chemistry and Laboratory Medicine)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43059210/",
+     "date": "2026-12-12",
+     "title": "중국 중장년, 고혈압 발병 뒤 인지저하가 빨라진다 — CHARLS 7,703명 중 2,483명 신규 고혈압, 발병 후 전반 인지 연 −0.016 SD·주의/계산 −0.026 SD 가속 (Hypertension Research)",
+     "url": "https://doi.org/10.1038/s41440-026-02895-z",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "'비만 역설'을 부검으로 확인 — 비만은 당뇨 유무와 관계없이 AD 빈도가 낮고 아밀로이드 판·신경섬유매듭이 소폭 적어, 비만+당뇨는 혈관 병리·인지저하가 가산적으로 커 (Journal of Alzheimer's Disease)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43158128/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-11",
+     "title": "혈뇌장벽을 통과하는 디하이드로피리딘 칼슘채널차단제도 치매 예방 효과 없어 — 영국 CPRD 고혈압 환자 155만여 명, HR 1.01 (Hypertension)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43164088/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "게실질환 등 장 질환 병력이 수년 뒤 알츠하이머병 위험 신호 — 48만4,532명 다중 코호트, 게실질환 HR 3.37 (npj Dementia)",
+     "url": "https://doi.org/10.1038/s44400-026-00163-y",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "치석·불소치약 사용 빈도 등 구강관리 습관이 15년 치매 위험과 연관 — 핀란드 Health 2000/2011 최대 4,440명 (Journals of Gerontology Series A)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43158335/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-10",
+     "title": "말년의 '밤잠 증가'는 루이소체·타우 병리와, '낮잠 증가'는 낮은 AD 병리와 연관 — 부검 533명 하와이-아시아 노화연구 (Sleep)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43158607/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "사하라 이남 아프리카 치매의 67.5%는 14개 교정 가능 위험인자 탓 — 16개국 WHO STEPS 자료, 저학력 15.8%·난청 9.7%·고LDL 7.1% 순, 위험 5~15% 줄이면 2050년 최대 30만5,487명 예방 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43150904/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "[후속] 국내 레켐비 레지스트리 JOY-ALZ 49개 기관 1,542명으로 확대 — 기저 MRI 표재성 철침착증 ARIA-E 위험 HR 7.45·미세출혈 1개당 1.69, 실제 투약군은 미세출혈 5개 이상 1.8%로 미투약군(14.9%)보다 적어 '기저 MRI가 치료 결정 좌우' (메디칼업저버)",
+     "url": "https://www.monews.co.kr/news/articleView.html?idxno=415982",
+     "section": "주요 언론",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "브라질 첫 항아밀로이드 실사용 코호트 155명 — ARIA 12.0%(ARIA-E 7.5%)로 허가 임상보다 낮아, 도나네맙 변경 적정 시 ARIA-E 4.3% vs 표준 적정 2/5명, 기저 미세출혈이 유일한 위험인자(OR 5.86) (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369689v1",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "한국 노인 4,600명 8년 추적 — 남성은 목둘레 최상위 사분위에서 치매 위험 77%·AD 위험 81% 낮아, BMI는 무관하고 여성선 연관 없음 (JAMDA)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43142818/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-07",
+     "title": "악력 '좌우 비대칭'도 근력과 별개로 MCI·치매 위험 신호 — 유럽 SHARE 9만여 명, 비대칭 10% 미만이면 MCI·치매 위험비 각 0.88 (GeroScience)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43137878/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-07",
+     "title": "외로움이 클수록 뇌 백질고신호(WMH) 부피가 커 — 비치매 고령자 110명, 대동맥 경직도와는 무관하고 남성에서 뚜렷 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369605v1",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-05",
+     "title": "AD의 백질고신호(WMH)는 심혈관 위험인자만으로 설명 안 돼 — ADNI 708명, AD 진행 모델이 WMH 부피 분산을 약 2배 더 설명, VEGF 감소가 부분 매개 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43132743/",
      "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "관상동맥질환 없는 5만7,676명 중 콜레스테롤이 크게 떨어진 사람에서 MCI·치매가 더 많아 — LDL 30mg/dL 넘게 감소 시 OR 1.36, All of Us 분석 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368254v1",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-04",
+     "title": "중년기 PM2.5 성분 노출, 10년 뒤 시각기억 저하와 연관 — 황산염·칼슘·구리·납·바나듐이 주요 기여, 에모리 2,049명 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368983v1",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-04",
+     "title": "9·11 이후 미군 참전용사 11만5,775명 — 폭발 노출·외상성 뇌손상·PTSD·우울·난청이 MCI와 치매 모두와 연관, 밀레니엄 코호트 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43132740/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "항아밀로이드 치료 실사용 153명 ARIA 20.9% — APOE ε4 동형접합 66.7%(보정 OR 30.68), 이형접합 20.4%·비보유 9.1%, 사우스캐롤라이나의대 (Journal of Alzheimer's Disease)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43129880/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "레카네맙 실사용 468명 ARIA 전수 분석 — 전체 발생 25.2%(ARIA-H 22.4%·ARIA-E 12.2%), 두 유형 모두 후두엽 우세, 이완기 혈압·혈청 전해질이 ARIA-E의 새 위험인자 (Brain)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43123214/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "APOE ε4 보유 여성은 탄수화물/지방 비가 높을수록 10년 인지저하가 컸다 — 스웨덴 SNAC-K 1,680명, 최대 15년 추적 (American Journal of Clinical Nutrition)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43103470/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-01",
+     "title": "첫 심장·심대사 질환 진단이 치매 위험의 대부분을 좌우 — 영국 CPRD 34만7,436명, 질환이 겹치면 위험은 준가산적, 당뇨는 15년 이상 HR 1.56 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369039v1",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "인도 고령자 6만여 명서 실외·실내(취사 연료) 초미세먼지가 인지 저하와 연관 — 1 SD당 인지점수 0.04 감소, 2년 노화에 해당 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43107829/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-11-29",
+     "title": "중년기 인지저하, CRP가 아니라 호중구/림프구 비(NLR) 상승과 연관 — PREVENT Dementia 441명 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43104829/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-11-28",
+     "title": "소변 2-하이드록시나프탈렌(2-HN) 노출이 노년기 인지저하와 비선형 연관 — NHANES 60세 이상 579명, 미세아교세포 실험서 ADRM1 감소·Apoe 증가 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43099856/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-11-27",
+     "title": "중년의 짧은 수면에 비만이 겹치면 10~23년 뒤 치매 위험 1.5~1.6배 — 짧은 수면 단독은 유의하지 않아, Whitehall II 4,769명·핀란드 공공부문 2만3,215명 (Nature Progress Brain Health)",
+     "url": "https://www.nature.com/articles/s44559-026-00004-w",
+     "section": "치매 전분야 연구",
      "importance": null
     }
    ]
   },
   {
-   "rank": 11,
+   "rank": 13,
    "keyword": "ARIA",
-   "count": 48,
-   "prev_rank": 12,
-   "delta": 1,
-   "state": "up",
+   "count": 43,
+   "prev_rank": 11,
+   "delta": 2,
+   "state": "down",
    "items": [
     {
      "date": "2026-12-11",
@@ -2040,197 +2410,12 @@
    ]
   },
   {
-   "rank": 12,
-   "keyword": "역학",
-   "count": 46,
-   "prev_rank": 10,
-   "delta": 2,
-   "state": "down",
-   "items": [
-    {
-     "date": "2026-12-11",
-     "title": "게실질환 등 장 질환 병력이 수년 뒤 알츠하이머병 위험 신호 — 48만4,532명 다중 코호트, 게실질환 HR 3.37 (npj Dementia)",
-     "url": "https://doi.org/10.1038/s44400-026-00163-y",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "알츠하이머병 환자의 배우자는 불안장애 위험 1.28배 — 스웨덴 전국 치매 환자 배우자 14만5,289명 대 대조군 130만명 (Social Psychiatry and Psychiatric Epidemiology)",
-     "url": "https://doi.org/10.1007/s00127-026-03266-2",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "치매 진단 직후 6개월에 흑인 환자 입원 중 사망률이 백인보다 1.17%p 높아 — 사우스캐롤라이나 레지스트리 20만5,510명·입원 66만6,529건 (The Gerontologist)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43137453/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "기혼 MCI 참여자가 오히려 인지·기능 악화 궤적이 가장 나빠 — NACC 1만15명 분석, 인지정상군에선 혼인상태별 차이 없음 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369795v1",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "인터넷·이메일을 쓰다 끊은 50세 이상은 이후 인지장애·치매 위험 1.44배 — 미국 HRS 1만4,639명 목표시험 모사, 6년 위험 23.1% vs 16.8% (Frontiers in Aging Neuroscience)",
-     "url": "https://doi.org/10.3389/fnagi.2026.1935470",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "느끼는 외로움이 실제 사회적 고립보다 계속 큰 '사회적 비대칭' 노인, 16년 치매 위험 2.13배 — 영국 ELSA 1,251명 궤적 분석 (Journal of Geriatric Psychiatry and Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43142317/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "우울증이 15년 치매 위험을 높이는 건 남성에서만(HR 2.99), 여성은 유의하지 않아(HR 1.45) — 우울·치매가 겹친 여성에서 사망 위험 최고, 스웨덴 SNAC-K 3,205명 (Epidemiology and Psychiatric Sciences)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43130147/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "만성 부비동염, 14년 추적서 치매 위험 1.69배·허혈성 뇌졸중 1.39배 — UK Biobank 49만9,162명, 부비동 혼탁도는 열공·미세출혈과 연관됐으나 글림프·신경염증 지표와는 무관 (Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43148118/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "지중해식 식단의 혈중 대사 서명(26개 대사물)이 치매 위험 11% 낮춤과 연관 — UK Biobank 9만2,299명 13.3년 추적, 그리스 코호트서 외부검증 (European Journal of Nutrition)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43142415/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-07",
-     "title": "한국 노인 4,600명 8년 추적 — 남성은 목둘레 최상위 사분위에서 치매 위험 77%·AD 위험 81% 낮아, BMI는 무관하고 여성선 연관 없음 (JAMDA)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43142818/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-07",
-     "title": "악력 '좌우 비대칭'도 근력과 별개로 MCI·치매 위험 신호 — 유럽 SHARE 9만여 명, 비대칭 10% 미만이면 MCI·치매 위험비 각 0.88 (GeroScience)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43137878/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-06",
-     "title": "중년 혈압 상승은 인지보다 먼저 백질 고신호(WMH)로 드러나 — 평균 56.8세 556명, 수축기 10mmHg당 로그 WMH β=0.080, 전반 인지와는 무관 (Journal of Alzheimer's Disease)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43129879/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-05",
-     "title": "관상동맥질환 없는 5만7,676명 중 콜레스테롤이 크게 떨어진 사람에서 MCI·치매가 더 많아 — LDL 30mg/dL 넘게 감소 시 OR 1.36, All of Us 분석 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368254v1",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-04",
-     "title": "중년기 PM2.5 성분 노출, 10년 뒤 시각기억 저하와 연관 — 황산염·칼슘·구리·납·바나듐이 주요 기여, 에모리 2,049명 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368983v1",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-04",
-     "title": "9·11 이후 미군 참전용사 11만5,775명 — 폭발 노출·외상성 뇌손상·PTSD·우울·난청이 MCI와 치매 모두와 연관, 밀레니엄 코호트 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43132740/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "네팔판 표준 인지평가 프로토콜(N-HCAP) 개발 — 지역사회 노인 150명 예비 적용, 결측 문항 4%로 인구 기반 연구 실행 가능 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43113569/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-03",
-     "title": "뇌졸중 후 치매 발생률은 20년간 21.5% 줄었지만 '초과 위험'은 그대로 — 캐나다 온타리오 뇌졸중 15만3,415명과 대조군 1:1 매칭 (Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43125586/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "첫 심장·심대사 질환 진단이 치매 위험의 대부분을 좌우 — 영국 CPRD 34만7,436명, 질환이 겹치면 위험은 준가산적, 당뇨는 15년 이상 HR 1.56 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369039v1",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "청력검사(PTA) 시계열로 5~12년 뒤 치매 예측하는 AI 모델 — 3만2,013명, AUROC 0.87 (Scientific Reports)",
-     "url": "https://doi.org/10.1038/s41598-026-81053-4",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "고령 여성 전용 치매 위험예측모델 SHARP-WA 개발·외부검증 — 10년 AUC 0.68, 영국 ELSA 검증선 0.62 (Journal of Alzheimer's Disease)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43101943/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-30",
-     "title": "알츠하이머병 환자 뇌전증 유병률, 대규모 코호트 약 2%·소규모 클리닉 11% — 11개 연구 7만4천명 메타분석 (Journal of Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43106589/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-30",
-     "title": "인도 고령자 6만여 명서 실외·실내(취사 연료) 초미세먼지가 인지 저하와 연관 — 1 SD당 인지점수 0.04 감소, 2년 노화에 해당 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43107829/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-29",
-     "title": "흑인 고령자의 차별 경험·지역 사회취약성, 스트레스 관련 생체지표와 인지노화에 연관 (Alzheimer's & Dementia: DADM)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43105087/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-28",
-     "title": "치매 환자는 암 위험이 43% 낮고 암 진단 후 생존은 더 길어 — 오스트리아 전국 건강보험 34만여 명, 진단검사 받은 군에 한정해도 역상관 유지 (Journal of Neurology, Neurosurgery & Psychiatry)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43098721/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "유럽 50세 이상 2만950명 — '사람들 속의 외로움' 유형은 인지장애 발생 OR 1.22, 우울 증상이 연관의 약 절반 설명 (Social Psychiatry and Psychiatric Epidemiology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43097115/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    }
-   ]
-  },
-  {
-   "rank": 13,
+   "rank": 14,
    "keyword": "FDA",
-   "count": 44,
+   "count": 43,
    "prev_rank": 13,
-   "delta": 0,
-   "state": "same",
+   "delta": 1,
+   "state": "down",
    "items": [
     {
      "date": "2026-12-11",
@@ -2410,198 +2595,20 @@
    ]
   },
   {
-   "rank": 14,
-   "keyword": "위험인자",
-   "count": 43,
-   "prev_rank": 14,
-   "delta": 0,
-   "state": "same",
-   "items": [
-    {
-     "date": "2026-12-11",
-     "title": "혈뇌장벽을 통과하는 디하이드로피리딘 칼슘채널차단제도 치매 예방 효과 없어 — 영국 CPRD 고혈압 환자 155만여 명, HR 1.01 (Hypertension)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43164088/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "게실질환 등 장 질환 병력이 수년 뒤 알츠하이머병 위험 신호 — 48만4,532명 다중 코호트, 게실질환 HR 3.37 (npj Dementia)",
-     "url": "https://doi.org/10.1038/s44400-026-00163-y",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "치석·불소치약 사용 빈도 등 구강관리 습관이 15년 치매 위험과 연관 — 핀란드 Health 2000/2011 최대 4,440명 (Journals of Gerontology Series A)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43158335/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-10",
-     "title": "말년의 '밤잠 증가'는 루이소체·타우 병리와, '낮잠 증가'는 낮은 AD 병리와 연관 — 부검 533명 하와이-아시아 노화연구 (Sleep)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43158607/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "사하라 이남 아프리카 치매의 67.5%는 14개 교정 가능 위험인자 탓 — 16개국 WHO STEPS 자료, 저학력 15.8%·난청 9.7%·고LDL 7.1% 순, 위험 5~15% 줄이면 2050년 최대 30만5,487명 예방 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43150904/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "[후속] 국내 레켐비 레지스트리 JOY-ALZ 49개 기관 1,542명으로 확대 — 기저 MRI 표재성 철침착증 ARIA-E 위험 HR 7.45·미세출혈 1개당 1.69, 실제 투약군은 미세출혈 5개 이상 1.8%로 미투약군(14.9%)보다 적어 '기저 MRI가 치료 결정 좌우' (메디칼업저버)",
-     "url": "https://www.monews.co.kr/news/articleView.html?idxno=415982",
-     "section": "주요 언론",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "브라질 첫 항아밀로이드 실사용 코호트 155명 — ARIA 12.0%(ARIA-E 7.5%)로 허가 임상보다 낮아, 도나네맙 변경 적정 시 ARIA-E 4.3% vs 표준 적정 2/5명, 기저 미세출혈이 유일한 위험인자(OR 5.86) (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369689v1",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "한국 노인 4,600명 8년 추적 — 남성은 목둘레 최상위 사분위에서 치매 위험 77%·AD 위험 81% 낮아, BMI는 무관하고 여성선 연관 없음 (JAMDA)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43142818/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-07",
-     "title": "악력 '좌우 비대칭'도 근력과 별개로 MCI·치매 위험 신호 — 유럽 SHARE 9만여 명, 비대칭 10% 미만이면 MCI·치매 위험비 각 0.88 (GeroScience)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43137878/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-07",
-     "title": "외로움이 클수록 뇌 백질고신호(WMH) 부피가 커 — 비치매 고령자 110명, 대동맥 경직도와는 무관하고 남성에서 뚜렷 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369605v1",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-05",
-     "title": "AD의 백질고신호(WMH)는 심혈관 위험인자만으로 설명 안 돼 — ADNI 708명, AD 진행 모델이 WMH 부피 분산을 약 2배 더 설명, VEGF 감소가 부분 매개 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43132743/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "관상동맥질환 없는 5만7,676명 중 콜레스테롤이 크게 떨어진 사람에서 MCI·치매가 더 많아 — LDL 30mg/dL 넘게 감소 시 OR 1.36, All of Us 분석 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368254v1",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-04",
-     "title": "중년기 PM2.5 성분 노출, 10년 뒤 시각기억 저하와 연관 — 황산염·칼슘·구리·납·바나듐이 주요 기여, 에모리 2,049명 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368983v1",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-04",
-     "title": "9·11 이후 미군 참전용사 11만5,775명 — 폭발 노출·외상성 뇌손상·PTSD·우울·난청이 MCI와 치매 모두와 연관, 밀레니엄 코호트 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43132740/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "항아밀로이드 치료 실사용 153명 ARIA 20.9% — APOE ε4 동형접합 66.7%(보정 OR 30.68), 이형접합 20.4%·비보유 9.1%, 사우스캐롤라이나의대 (Journal of Alzheimer's Disease)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43129880/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "레카네맙 실사용 468명 ARIA 전수 분석 — 전체 발생 25.2%(ARIA-H 22.4%·ARIA-E 12.2%), 두 유형 모두 후두엽 우세, 이완기 혈압·혈청 전해질이 ARIA-E의 새 위험인자 (Brain)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43123214/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "APOE ε4 보유 여성은 탄수화물/지방 비가 높을수록 10년 인지저하가 컸다 — 스웨덴 SNAC-K 1,680명, 최대 15년 추적 (American Journal of Clinical Nutrition)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43103470/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-01",
-     "title": "첫 심장·심대사 질환 진단이 치매 위험의 대부분을 좌우 — 영국 CPRD 34만7,436명, 질환이 겹치면 위험은 준가산적, 당뇨는 15년 이상 HR 1.56 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369039v1",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "인도 고령자 6만여 명서 실외·실내(취사 연료) 초미세먼지가 인지 저하와 연관 — 1 SD당 인지점수 0.04 감소, 2년 노화에 해당 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43107829/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-29",
-     "title": "중년기 인지저하, CRP가 아니라 호중구/림프구 비(NLR) 상승과 연관 — PREVENT Dementia 441명 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43104829/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-28",
-     "title": "소변 2-하이드록시나프탈렌(2-HN) 노출이 노년기 인지저하와 비선형 연관 — NHANES 60세 이상 579명, 미세아교세포 실험서 ADRM1 감소·Apoe 증가 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43099856/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-27",
-     "title": "중년의 짧은 수면에 비만이 겹치면 10~23년 뒤 치매 위험 1.5~1.6배 — 짧은 수면 단독은 유의하지 않아, Whitehall II 4,769명·핀란드 공공부문 2만3,215명 (Nature Progress Brain Health)",
-     "url": "https://www.nature.com/articles/s44559-026-00004-w",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-27",
-     "title": "유럽 50세 이상 2만950명 — '사람들 속의 외로움' 유형은 인지장애 발생 OR 1.22, 우울 증상이 연관의 약 절반 설명 (Social Psychiatry and Psychiatric Epidemiology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43097115/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-27",
-     "title": "[RSNA 2026 프리뷰] 중년의 복부 내장지방·나쁜 대사 표현형이 뇌 아밀로이드·타우와 연관 — 인지정상 40~60세 92명 전신 MRI 체성분 분석 (Medical Xpress)",
-     "url": "https://medicalxpress.com/news/2026-11-metabolic-health-body-composition-linked.html",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "[CTAD 2026] 아시아 첫 FINGER형 다영역 생활습관 중재 'SINGER' — 싱가포르 60~80세 1,212명 2년, 구조화 프로그램군이 전반 인지 z점수 0.314 vs 자율군 0.256(p=0.027), 기억력에서 효과 가장 커 (Alzforum)",
-     "url": "https://www.alzforum.org/news/conference-coverage/lifestyle-revamp-lifts-cognitive-test-scores-asia-too",
-     "section": "주요 언론",
-     "importance": null
-    }
-   ]
-  },
-  {
    "rank": 15,
    "keyword": "타우 PET",
-   "count": 38,
+   "count": 35,
    "prev_rank": 15,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "고수라네맙 2상 TANGO의 MK-6240 타우 PET 사후분석 — 357명, 육안판독(91%)·정량 역치(85%) 타우 양성군이 18개월간 타우 축적·임상 악화 더 커, PET 기반 Braak V/VI 단계(54%)가 진행 폭 최대 (Brain Communications)",
+     "url": "https://doi.org/10.1093/braincomms/fcag380",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-11",
      "title": "혈장 p-tau217이 '회색지대'로 나와도 CSF 추가검사는 PET 판정 정확도를 유의하게 높이지 못해 — ADNI 283명, 아밀로이드 NRI 0.01~0.10, 타우 NRI -0.09~0.08 (Alzheimer's Research & Therapy)",
@@ -2769,20 +2776,13 @@
      "url": "https://www.biospace.com/press-releases/biogens-diranersen-demonstrates-increasing-clinical-benefit-at-two-years-in-early-alzheimers-disease",
      "section": "치매 전분야 연구",
      "importance": "medium"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "혈장 eMTBR-tau를 질량분석 대신 면역분석으로 — 부검·타우 PET 4개 코호트 728명서 Braak VI기가 I–II기보다 25~50배 높고, 타우 PET 양성 판별 AUC 0.96~0.99 (JAMA)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43038566/",
-     "section": "진단·영상 연구",
-     "importance": "high"
     }
    ]
   },
   {
    "rank": 16,
    "keyword": "p-tau181",
-   "count": 34,
+   "count": 31,
    "prev_rank": 16,
    "delta": 0,
    "state": "same",
@@ -2967,11 +2967,18 @@
   {
    "rank": 17,
    "keyword": "예방",
-   "count": 30,
+   "count": 29,
    "prev_rank": 17,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "대전 치매안심센터 신규 등록 치매환자의 약 26%는 동네 '치매안심의원' 75곳을 거쳐 연계 — 대전광역치매센터 (메디파나뉴스)",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=423985",
+     "section": "주요 언론",
+     "importance": null
+    },
     {
      "date": "2026-12-11",
      "title": "혈뇌장벽을 통과하는 디하이드로피리딘 칼슘채널차단제도 치매 예방 효과 없어 — 영국 CPRD 고혈압 환자 155만여 명, HR 1.01 (Hypertension)",
@@ -3139,23 +3146,16 @@
      "url": "https://doi.org/10.64898/2026.11.13.26367619",
      "section": "치매 전분야 연구",
      "importance": "medium"
-    },
-    {
-     "date": "2026-11-16",
-     "title": "치매 입원환자 신체억제대 장시간 사용으로 의사 유죄, 대법원 상고 — 154시간 중 124시간 강박 뒤 폐색전증, 1·2심 금고 6개월·집행유예 2년 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3044526",
-     "section": "주요 언론",
-     "importance": null
     }
    ]
   },
   {
    "rank": 18,
    "keyword": "식약처",
-   "count": 29,
-   "prev_rank": 19,
-   "delta": 1,
-   "state": "up",
+   "count": 27,
+   "prev_rank": 18,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-11",
@@ -3337,10 +3337,10 @@
   {
    "rank": 19,
    "keyword": "정책",
-   "count": 28,
-   "prev_rank": 18,
-   "delta": 1,
-   "state": "down",
+   "count": 27,
+   "prev_rank": 19,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-10",
@@ -3523,10 +3523,17 @@
    "rank": 20,
    "keyword": "Centiloid",
    "count": 27,
-   "prev_rank": null,
-   "delta": null,
-   "state": "new",
+   "prev_rank": 20,
+   "delta": 0,
+   "state": "same",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "증상기 AD에서 아밀로이드 PET 센틸로이드 부담과 일상생활수행능력(ADL)은 무관 — AIBL 134명(MCI 26·AD 치매 108), 보정 후 유의 연관 없어 (Neurobiology of Aging)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43166073/",
+     "section": "진단·영상 연구",
+     "importance": null
+    },
     {
      "date": "2026-12-11",
      "title": "혈장 p-tau217이 '회색지대'로 나와도 CSF 추가검사는 PET 판정 정확도를 유의하게 높이지 못해 — ADNI 283명, 아밀로이드 NRI 0.01~0.10, 타우 NRI -0.09~0.08 (Alzheimer's Research & Therapy)",
@@ -3694,13 +3701,6 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43049898/",
      "section": "치매 전분야 연구",
      "importance": "medium"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "실제 진료 IDEAS·ANGI 1,641명 — APOE4/4는 아밀로이드 PET 양성 OR 26.3, 센틸로이드도 유전자형 따라 단계적으로 상승 (Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43038490/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
     }
    ]
   }
@@ -3708,134 +3708,19 @@
  "companies": [
   {
    "rank": 1,
-   "keyword": "뷰노",
-   "count": 16,
-   "prev_rank": 3,
-   "delta": 2,
+   "keyword": "뉴로핏",
+   "count": 17,
+   "prev_rank": 2,
+   "delta": 1,
    "state": "up",
    "items": [
     {
-     "date": "2026-12-11",
-     "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
-     "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "[후속] 의료AI 평가유예 신의료기술 결과 발표 '내년'으로 밀릴 듯 — NECA 위원회 12월 말 추가 논의, 복지부 '뷰노 딥카스·바이탈케어를 유사기술로 묶어 공통 평가할지 검토' (머니투데이)",
-     "url": "https://www.mt.co.kr/thebio/2026/12/10/2026121013582856430",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "국내 AI 의료기기 허가 2023년 64건→지난해 153건으로 2.4배 늘었지만, 주요 의료AI 9개사 중 올해 매출 1,000억원을 넘길 곳은 루닛·씨어스 2곳뿐 — 유진투자증권 '영상진단은 해외매출 비중·보험수가 확보가 관건' (메디파나뉴스)",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=423579",
+     "date": "2026-12-12",
+     "title": "듀켐바이오 주가 14.9% 급등 — '키순라는 투약 종료 시점도 아밀로이드 PET로 판정' 수요 기대, 국내 아밀로이드 PET 진단제 점유율 96.3% (이데일리)",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01462886645677864&mediaCodeNo=257",
      "section": "시장·투자",
      "importance": "medium"
     },
-    {
-     "date": "2026-12-03",
-     "title": "의료AI 기업 61곳, 복지부 '의료 AI 건보 정식등재 방안'에 5대 원칙 공동성명 — 기존 의료기술과 같은 기준의 가치평가, 유지보수·보안 비용 반영한 원가 이상 보상, 병원 AI 도입 비용의 수가 반영 요구 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045100",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "뷰노, 심정지 예측 AI '딥카스' 중국 하이난 보아오 슈퍼병원 현지 검증 착수 — 11/20 궈룬과 3자 LOI, 병원 IRB 심의 중, 내년 상반기 등록 후 본격 검증 (더바이오)",
-     "url": "https://www.thebionews.net/news/articleView.html?idxno=30693",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-11-23",
-     "title": "뷰노, 안저 판독 보조 AI '펀더스 AI' 브라질 ANVISA 허가·현지 유통사 아답트와 독점 판매 계약 — 12가지 소견 표시 (전자신문)",
-     "url": "https://www.etnews.com/20261123000283",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-11-19",
-     "title": "[후속] 뷰노 유상증자, 딥카스 신의료기술평가 결과에 묶여 — 평가 탈락 시 인수단이 계약 해제 가능 조항, 비급여 병상당 하루 7,000원 안팎·180개 병원 6만5,000병상 도입 (조선비즈)",
-     "url": "https://biz.chosun.com/science-chosun/bio/2026/11/19/J6CSMHRIGRDMRPRWPUFRZMD3EQ/",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-18",
-     "title": "[후속] 뷰노, 유상증자 지연으로 12/27 영구CB 금리 스텝업 불가피 — 3회차 237억원 표면금리 0%→4%, 연 이자 약 9.5억원 (더벨)",
-     "url": "https://www.thebell.co.kr/front/newsview.asp?click=F&key=202611160954434200107051",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "뷰노 3Q 누적 매출 178.3억원으로 전년 대비 35% 감소·누적 영업손실 102.9억원으로 확대 — 3Q 단독 매출 56.7억원(-48%), 작년 3Q 흑자에서 적자 전환 (DART 분기보고서)",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001230",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "[후속] 뷰노 '3Q 영업비용 76억원으로 전 분기 대비 26% 감축, 인력 감축 효과는 내년부터' — 누적 매출의 87%(155억원)가 딥카스, 신의료기술평가 결과 대기 (전자신문)",
-     "url": "https://www.etnews.com/20261116000530",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-15",
-     "title": "[후속] 평가유예 AI '바이탈케어' 도입 병원 184곳 전수 서면조사·4곳 현장점검 — 뷰노는 유상증자 일정 '미정' 전환 이유를 '딥카스 신의료기술평가 결과 일정에 맞추려'라고 설명 (데일리메디)",
-     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=942557",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-14",
-     "title": "제이엘케이 3Q 누적 매출 14.8억원으로 전년 대비 39% 감소·누적 영업손실 98.2억원으로 확대 — 3Q 단독 매출 5.5억원, 수출은 3,100만원 (DART 분기보고서)",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001518",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-13",
-     "title": "[후속] 평가유예 의료AI 첫 정식 신의료기술평가, 9개 기업 11건 이번 달 위원회 상정 — 결과는 12월 기업별 통보로 늦춰져 (MTN 머니투데이방송)",
-     "url": "https://news.mtn.co.kr/article/2026111216154519512",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-12",
-     "title": "[후속] 뷰노, 금감원 정정요구에 유상증자 일정 전면 '미정'으로 정정 — 이예하 대표 신주인수권증서 90만1,356주 장외매도 계획도 철회 (DART)",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000261",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-11",
-     "title": "복지부 '공공의료 AI 고속도로' 첫 시범 개통 — 강원대병원·영월의료원 EMR에 AI 에이전트 3종 연동, 연말 8곳→2027년 4월 본사업 최대 35곳→2029년 공공병원 72곳 (메디칼타임즈)",
-     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171769",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-11",
-     "title": "[후속] 금감원, 뷰노 유상증자 증권신고서에 정정신고서 제출 요구 — 신고서 효력 정지로 314억 유증(신주배정기준일 11/16) 일정 재지연 가능 (DART)",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110100012",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    }
-   ]
-  },
-  {
-   "rank": 2,
-   "keyword": "뉴로핏",
-   "count": 16,
-   "prev_rank": 1,
-   "delta": 1,
-   "state": "down",
-   "items": [
     {
      "date": "2026-12-11",
      "title": "제이엘케이, 알츠하이머 치료제 '투약 환자 선별·부작용(ARIA) 모니터링' AI 의료영상 국내 특허 등록 — 뇌졸중 중심에서 항아밀로이드 치료 관리 시장으로 확장, 뇌 MRI 정량 SW 'TRACEGENT-AD'와 결합 추진 (한국경제)",
@@ -3951,12 +3836,120 @@
    ]
   },
   {
-   "rank": 3,
-   "keyword": "Eli Lilly",
-   "count": 15,
-   "prev_rank": 2,
+   "rank": 2,
+   "keyword": "뷰노",
+   "count": 14,
+   "prev_rank": 1,
    "delta": 1,
    "state": "down",
+   "items": [
+    {
+     "date": "2026-12-11",
+     "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
+     "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "[후속] 의료AI 평가유예 신의료기술 결과 발표 '내년'으로 밀릴 듯 — NECA 위원회 12월 말 추가 논의, 복지부 '뷰노 딥카스·바이탈케어를 유사기술로 묶어 공통 평가할지 검토' (머니투데이)",
+     "url": "https://www.mt.co.kr/thebio/2026/12/10/2026121013582856430",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "국내 AI 의료기기 허가 2023년 64건→지난해 153건으로 2.4배 늘었지만, 주요 의료AI 9개사 중 올해 매출 1,000억원을 넘길 곳은 루닛·씨어스 2곳뿐 — 유진투자증권 '영상진단은 해외매출 비중·보험수가 확보가 관건' (메디파나뉴스)",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=423579",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "의료AI 기업 61곳, 복지부 '의료 AI 건보 정식등재 방안'에 5대 원칙 공동성명 — 기존 의료기술과 같은 기준의 가치평가, 유지보수·보안 비용 반영한 원가 이상 보상, 병원 AI 도입 비용의 수가 반영 요구 (청년의사)",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045100",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "뷰노, 심정지 예측 AI '딥카스' 중국 하이난 보아오 슈퍼병원 현지 검증 착수 — 11/20 궈룬과 3자 LOI, 병원 IRB 심의 중, 내년 상반기 등록 후 본격 검증 (더바이오)",
+     "url": "https://www.thebionews.net/news/articleView.html?idxno=30693",
+     "section": "경쟁사 동향",
+     "importance": null
+    },
+    {
+     "date": "2026-11-23",
+     "title": "뷰노, 안저 판독 보조 AI '펀더스 AI' 브라질 ANVISA 허가·현지 유통사 아답트와 독점 판매 계약 — 12가지 소견 표시 (전자신문)",
+     "url": "https://www.etnews.com/20261123000283",
+     "section": "경쟁사 동향",
+     "importance": null
+    },
+    {
+     "date": "2026-11-19",
+     "title": "[후속] 뷰노 유상증자, 딥카스 신의료기술평가 결과에 묶여 — 평가 탈락 시 인수단이 계약 해제 가능 조항, 비급여 병상당 하루 7,000원 안팎·180개 병원 6만5,000병상 도입 (조선비즈)",
+     "url": "https://biz.chosun.com/science-chosun/bio/2026/11/19/J6CSMHRIGRDMRPRWPUFRZMD3EQ/",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-18",
+     "title": "[후속] 뷰노, 유상증자 지연으로 12/27 영구CB 금리 스텝업 불가피 — 3회차 237억원 표면금리 0%→4%, 연 이자 약 9.5억원 (더벨)",
+     "url": "https://www.thebell.co.kr/front/newsview.asp?click=F&key=202611160954434200107051",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "뷰노 3Q 누적 매출 178.3억원으로 전년 대비 35% 감소·누적 영업손실 102.9억원으로 확대 — 3Q 단독 매출 56.7억원(-48%), 작년 3Q 흑자에서 적자 전환 (DART 분기보고서)",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001230",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "[후속] 뷰노 '3Q 영업비용 76억원으로 전 분기 대비 26% 감축, 인력 감축 효과는 내년부터' — 누적 매출의 87%(155억원)가 딥카스, 신의료기술평가 결과 대기 (전자신문)",
+     "url": "https://www.etnews.com/20261116000530",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-15",
+     "title": "[후속] 평가유예 AI '바이탈케어' 도입 병원 184곳 전수 서면조사·4곳 현장점검 — 뷰노는 유상증자 일정 '미정' 전환 이유를 '딥카스 신의료기술평가 결과 일정에 맞추려'라고 설명 (데일리메디)",
+     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=942557",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-14",
+     "title": "제이엘케이 3Q 누적 매출 14.8억원으로 전년 대비 39% 감소·누적 영업손실 98.2억원으로 확대 — 3Q 단독 매출 5.5억원, 수출은 3,100만원 (DART 분기보고서)",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001518",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-13",
+     "title": "[후속] 평가유예 의료AI 첫 정식 신의료기술평가, 9개 기업 11건 이번 달 위원회 상정 — 결과는 12월 기업별 통보로 늦춰져 (MTN 머니투데이방송)",
+     "url": "https://news.mtn.co.kr/article/2026111216154519512",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "[후속] 뷰노, 금감원 정정요구에 유상증자 일정 전면 '미정'으로 정정 — 이예하 대표 신주인수권증서 90만1,356주 장외매도 계획도 철회 (DART)",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000261",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "keyword": "Eli Lilly",
+   "count": 14,
+   "prev_rank": 3,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-09",
@@ -4055,20 +4048,13 @@
      "url": "https://www.ipsos.com/en-us/earlier-answers-earlier-action-public-attitudes-toward-alzheimers-disease-risk-diagnosis-and-care",
      "section": "주요 언론",
      "importance": "medium"
-    },
-    {
-     "date": "2026-11-11",
-     "title": "일라이 릴리 참여, 英 오이스터 테라퓨틱스(구 케스말리아) 6,000만 달러 시리즈 A-2 — 경구·뇌투과 타우 분해제 임상 진입 자금 (BioSpace/Business Wire)",
-     "url": "https://www.biospace.com/press-releases/kesmalea-therapeutics-announces-60-million-series-a-financing-to-advance-next-generation-targeted-protein-degraders-for-alzheimers-and-other-neurodegenerative-diseases-and-rebrands-as-oyster-therapeutics",
-     "section": "시장·투자",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 4,
    "keyword": "Fujirebio",
-   "count": 13,
+   "count": 12,
    "prev_rank": 4,
    "delta": 0,
    "state": "same",
@@ -4156,23 +4142,16 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000157.000042705.html",
      "section": "경쟁사 동향",
      "importance": "high"
-    },
-    {
-     "date": "2026-11-11",
-     "title": "후지레비오(H.U. 그룹) 상반기 임상검사약 매출 324억엔(+10.2%) — 해외 NEURO 매출이 성장 견인, 그룹 연간 순이익 전망 50억→60억엔 상향 (H.U. 그룹 결산단신)",
-     "url": "https://www.release.tdnet.info/inbs/140120261110570570.pdf",
-     "section": "경쟁사 동향",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 5,
    "keyword": "제이엘케이",
-   "count": 12,
-   "prev_rank": 7,
-   "delta": 2,
-   "state": "up",
+   "count": 11,
+   "prev_rank": 5,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-11",
@@ -4250,110 +4229,16 @@
      "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=883000",
      "section": "경쟁사 동향",
      "importance": "medium"
-    },
-    {
-     "date": "2026-11-11",
-     "title": "서울아산병원, 응급 뇌 CT 2,001건 검증 — 제이엘케이 'JLK CTI'·코어라인 'AVIEW NeuroCAD'가 함께 '이상 없음'으로 넘긴 주의 필요 31례 중 16례는 검출 대상(출혈 15·경색 1), 범용 모델 BrainCT-CLIP은 31례 모두 표시 (데일리메디)",
-     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=942364",
-     "section": "경쟁사 동향",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 6,
-   "keyword": "Eisai",
-   "count": 11,
-   "prev_rank": 5,
-   "delta": 1,
-   "state": "down",
-   "items": [
-    {
-     "date": "2026-12-09",
-     "title": "에자이·바이오젠, 독일 공보험(GKV)과 레켐비 급여 가격 합의 — 허가 18개월여 만, 가격은 비공개로 2026년 3월 1일부터 소급 적용; G-BA '추가 이익 미입증' 판정에도 유럽 최대 시장 안정적 급여 확보 (Eisai)",
-     "url": "https://www.eisai.com/news/2026/news202668.html",
-     "section": "시장·투자",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "[후속] 레켐비 급여 신청 뒤 남은 숙제는 '상급종합병원 재편' — 전문진료질병군 비율 70.8% 체제에서 경도인지장애가 경증으로 분류돼 대학병원이 치매 진료·의료진 채용을 줄인다고 치매학회 이사장 지적 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045080",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "[후속] 한국에자이, 레켐비 건보 급여 검토 자료 제출 완료 — 국내 실사용 추적 PET 93명 중 10~12개월째 27.6%가 아밀로이드 음전, 1년 내 음전 확인 후 월 1회 유지요법 전환 사례도 (메디파나뉴스)",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=423113",
-     "section": "시장·투자",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "[후속][CTAD 2026] 레켐비, 36개월에도 초기 CDR-SB 이득의 약 80% 유지 vs 도나네맙은 36개월에 이득 소실 — USC 슈나이더의 '지연 시작' 비교 해설 (Alzforum)",
-     "url": "https://www.alzforum.org/news/conference-coverage/leqembi-slows-progression-alzheimers-patients-lewy-bodies",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-20",
-     "title": "[CTAD 2026] 레켐비 Clarity AD 뇌척수액 하위연구 — 아밀로이드 양성자 20.4%가 α-시누클레인 동반병리, 이 군에서도 18개월 CDR-SB 악화 41% 감소 (에자이 보도자료)",
-     "url": "https://www.prnewswire.com/news-releases/clarity-ad-csf-substudy-findings-on-lecanemab-treatment-and--synuclein-co-pathology-presented-at-ctad-2026-302945650.html",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "[CTAD 2026] 레켐비 미국 실사용 LEADER 3년 데이터 — 560명 중 87.5% 투여 지속, 유지요법 64명은 주 1회 피하주사, 실사용 ARIA-E 6.6%로 임상(12.6%)의 절반 (PR Newswire)",
-     "url": "https://www.prnewswire.com/news-releases/new-three-year-real-world-leqembi-data-presented-at-ctad-2026-302943914.html",
-     "section": "시장·투자",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "[CTAD 2026] 레카네맙 5년 연속투여 351명, ADNI 대비 CDR-SB 차이 −2.05점·중등도 이상 진행 위험 49% 감소 — 저타우군 66%는 5년간 악화 없어 (PR Newswire)",
-     "url": "https://www.prnewswire.com/news-releases/new-five-year-lecanemab-data-from-clarity-ad-study-long-term-extension-presented-at-ctad-2026-302941089.html",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-16",
-     "title": "[후속] 日 레켐비 펜 출시 — 피하주사도 9·13·27회차 투여 전 MRI 필수, 신규 투여 시작군 ARIA-E 19.4%로 정맥주사 3상(12.6%)보다 높아 (디멘시아뉴스)",
-     "url": "https://www.dementianews.co.kr/news/articleView.html?idxno=11270",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-13",
-     "title": "Linus Health·에자이, 무료 뇌건강 자가점검 사이트 'ExploreYourBrainHealth.com' 출시 — 디지털 인지 과제·생활습관 문항 후 맞춤 'Brain Health Report' 제공 (PR Newswire)",
-     "url": "https://www.prnewswire.com/news-releases/eisai-and-linus-health-launch-new-online-resource-to-help-adults-explore-their-brain-health-302937024.html",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-12",
-     "title": "[후속] 日 레켐비 피하주사 펜 11/13 약가 등재 — 피크(10년차) 투여 2만2,000명·판매 555억엔 전망 (약요미)",
-     "url": "https://yakuyomi.jp/industry_news/20261109b/",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-11",
-     "title": "[후속] 에자이 상반기 실적: 美 레켐비 자가주사 'IQLIK' 출시 후 항아밀로이드 신규 처방 점유율 1위, 2027년 1월부터 메디케어 Part D 가입자 약 67% 처방목록 등재 확보 (에자이 실적 자료)",
-     "url": "https://www.release.tdnet.info/inbs/140120261110571274.pdf",
-     "section": "시장·투자",
-     "importance": "medium"
-    }
-   ]
-  },
-  {
-   "rank": 7,
    "keyword": "딥노이드",
    "count": 11,
-   "prev_rank": 6,
+   "prev_rank": 7,
    "delta": 1,
-   "state": "down",
+   "state": "up",
    "items": [
     {
      "date": "2026-12-10",
@@ -4435,9 +4320,89 @@
    ]
   },
   {
+   "rank": 7,
+   "keyword": "Eisai",
+   "count": 10,
+   "prev_rank": 6,
+   "delta": 1,
+   "state": "down",
+   "items": [
+    {
+     "date": "2026-12-09",
+     "title": "에자이·바이오젠, 독일 공보험(GKV)과 레켐비 급여 가격 합의 — 허가 18개월여 만, 가격은 비공개로 2026년 3월 1일부터 소급 적용; G-BA '추가 이익 미입증' 판정에도 유럽 최대 시장 안정적 급여 확보 (Eisai)",
+     "url": "https://www.eisai.com/news/2026/news202668.html",
+     "section": "시장·투자",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "[후속] 레켐비 급여 신청 뒤 남은 숙제는 '상급종합병원 재편' — 전문진료질병군 비율 70.8% 체제에서 경도인지장애가 경증으로 분류돼 대학병원이 치매 진료·의료진 채용을 줄인다고 치매학회 이사장 지적 (청년의사)",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045080",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "[후속] 한국에자이, 레켐비 건보 급여 검토 자료 제출 완료 — 국내 실사용 추적 PET 93명 중 10~12개월째 27.6%가 아밀로이드 음전, 1년 내 음전 확인 후 월 1회 유지요법 전환 사례도 (메디파나뉴스)",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=423113",
+     "section": "시장·투자",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "[후속][CTAD 2026] 레켐비, 36개월에도 초기 CDR-SB 이득의 약 80% 유지 vs 도나네맙은 36개월에 이득 소실 — USC 슈나이더의 '지연 시작' 비교 해설 (Alzforum)",
+     "url": "https://www.alzforum.org/news/conference-coverage/leqembi-slows-progression-alzheimers-patients-lewy-bodies",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-20",
+     "title": "[CTAD 2026] 레켐비 Clarity AD 뇌척수액 하위연구 — 아밀로이드 양성자 20.4%가 α-시누클레인 동반병리, 이 군에서도 18개월 CDR-SB 악화 41% 감소 (에자이 보도자료)",
+     "url": "https://www.prnewswire.com/news-releases/clarity-ad-csf-substudy-findings-on-lecanemab-treatment-and--synuclein-co-pathology-presented-at-ctad-2026-302945650.html",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "[CTAD 2026] 레켐비 미국 실사용 LEADER 3년 데이터 — 560명 중 87.5% 투여 지속, 유지요법 64명은 주 1회 피하주사, 실사용 ARIA-E 6.6%로 임상(12.6%)의 절반 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/new-three-year-real-world-leqembi-data-presented-at-ctad-2026-302943914.html",
+     "section": "시장·투자",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "[CTAD 2026] 레카네맙 5년 연속투여 351명, ADNI 대비 CDR-SB 차이 −2.05점·중등도 이상 진행 위험 49% 감소 — 저타우군 66%는 5년간 악화 없어 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/new-five-year-lecanemab-data-from-clarity-ad-study-long-term-extension-presented-at-ctad-2026-302941089.html",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-16",
+     "title": "[후속] 日 레켐비 펜 출시 — 피하주사도 9·13·27회차 투여 전 MRI 필수, 신규 투여 시작군 ARIA-E 19.4%로 정맥주사 3상(12.6%)보다 높아 (디멘시아뉴스)",
+     "url": "https://www.dementianews.co.kr/news/articleView.html?idxno=11270",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-13",
+     "title": "Linus Health·에자이, 무료 뇌건강 자가점검 사이트 'ExploreYourBrainHealth.com' 출시 — 디지털 인지 과제·생활습관 문항 후 맞춤 'Brain Health Report' 제공 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/eisai-and-linus-health-launch-new-online-resource-to-help-adults-explore-their-brain-health-302937024.html",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-12",
+     "title": "[후속] 日 레켐비 피하주사 펜 11/13 약가 등재 — 피크(10년차) 투여 2만2,000명·판매 555억엔 전망 (약요미)",
+     "url": "https://yakuyomi.jp/industry_news/20261109b/",
+     "section": "시장·투자",
+     "importance": "medium"
+    }
+   ]
+  },
+  {
    "rank": 8,
    "keyword": "Roche",
-   "count": 9,
+   "count": 8,
    "prev_rank": 8,
    "delta": 0,
    "state": "same",
@@ -4497,20 +4462,13 @@
      "url": "https://www.investing.com/news/analyst-ratings/wells-fargo-initiates-alector-stock-with-overweight-on-alzheimers-drug-potential-93CH-5024685",
      "section": "시장·투자",
      "importance": null
-    },
-    {
-     "date": "2026-11-11",
-     "title": "로슈, CTAD 2026에서 경구 NLRP3 억제제 RG6434 2상 'TARBELA-AD' 착수 공개 — 트론티네맙 3상 예방시험 설계와 Elecsys pTau217 1차진료 건강경제 데이터도 발표 (Roche)",
-     "url": "https://www.roche.com/media/releases/med-cor-2026-11-10",
-     "section": "시장·투자",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 9,
    "keyword": "Biogen",
-   "count": 8,
+   "count": 7,
    "prev_rank": 9,
    "delta": 0,
    "state": "same",
@@ -4563,23 +4521,16 @@
      "url": "https://www.dementianews.co.kr/news/articleView.html?idxno=11270",
      "section": "주요 언론",
      "importance": "medium"
-    },
-    {
-     "date": "2026-11-11",
-     "title": "영국 MHRA, 바이오젠·아이오니스 타우 ASO '디라너센'에 이노베이션 패스포트 부여 — ILAP 경로로 심사 150일·HTA 조기 논의, 3상 준비 중 (pharmaphorum)",
-     "url": "https://pharmaphorum.com/news/mhra-grants-innovation-passports-three-novel-drugs",
-     "section": "시장·투자",
-     "importance": null
     }
    ]
   },
   {
    "rank": 10,
    "keyword": "C2N",
-   "count": 7,
-   "prev_rank": 11,
-   "delta": 1,
-   "state": "up",
+   "count": 6,
+   "prev_rank": 10,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-10",
@@ -4622,75 +4573,16 @@
      "url": "https://www.biospace.com/press-releases/c2n-diagnostics-expands-portfolio-of-blood-tests-with-next-generation-brain-amyloid-assay-for-clinical-researchers-studying-alzheimers-disease-and-related-neurological-disorders",
      "section": "경쟁사 동향",
      "importance": null
-    },
-    {
-     "date": "2026-11-11",
-     "title": "C2N 다이애그노스틱스, 日 LSI 메디엔스와 혈액 AD 검사 PrecivityAD2 일본 인허가·상업화 제휴 (BioSpace/C2N 보도자료)",
-     "url": "https://www.biospace.com/press-releases/c2n-diagnostics-and-lsi-medience-partner-to-bring-precivityad2-alzheimers-disease-blood-test-to-japan",
-     "section": "경쟁사 동향",
-     "importance": "high"
     }
    ]
   },
   {
    "rank": 11,
-   "keyword": "Cortechs.ai",
+   "keyword": "Quanterix",
    "count": 6,
    "prev_rank": 12,
    "delta": 1,
    "state": "up",
-   "items": [
-    {
-     "date": "2026-12-11",
-     "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
-     "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "[RSNA 2026] 필립스, 새 MRI '뉴롤로지 스위트'에 Cortechs.ai 'NeuroQuant'를 Smart Reading으로 탑재 — 신경퇴행성 질환·뇌종양 자동 용적 보고서를 '제로 클릭'으로, 스위트는 FDA 510(k) 심사 중 (Philips)",
-     "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-blueseal-xe-ultra-the-industry-s-highest-gradient-performance-helium-free-1-5t-mri",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-26",
-     "title": "[후속] Cortechs.ai, 단일 로그인 클라우드 작업공간 'Cortechs Connect' 공개하고 RSNA 2026서 첫선 — 회사 RSNA 안내상 같은 부스(5107)에서 8월 FDA 510(k) 받은 아밀로이드 PET 정량 'NeuroQuant PET'도 시연 (Cortechs.ai)",
-     "url": "https://www.cortechs.ai/introducing-cortechs-connect/",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-25",
-     "title": "뉴로핏, 美 서틀메디컬과 PET 통합 파트너십 — 아밀로이드 PET 센틸로이드 정량 'SCALE PET'을 SubtleHD(PET) 플랫폼에 통합해 미국 유통 확대, RSNA 2026서 공개 (PR Newswire)",
-     "url": "https://www.prnewswire.com/news-releases/neurophet-and-subtle-medical-partner-to-combine-faster-higher-quality-pet-imaging-with-advanced-quantitative-analysis-302947966.html",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Subtle Medical, MRI 가속·화질개선 AI 'SubtleHD(MR)' 일본 제3자 인증 획득 — 벤더 중립형, 촬영시간 최대 80% 단축 주장 (PR Newswire)",
-     "url": "https://www.prnewswire.com/news-releases/subtle-medical-receives-regulatory-clearance-in-japan-for-subtlehdmr-expanding-global-access-to-faster-higher-quality-mri-302943262.html",
-     "section": "규제·인허가·정책",
-     "importance": null
-    },
-    {
-     "date": "2026-11-11",
-     "title": "Cortechs.ai, Subtle Medical과 제휴해 NeuroQuant를 벤더 중립 MRI 플랫폼에 탑재 — SubtleHD 촬영시간 최대 80% 단축 영상과 부피측정 워크플로 통합, RSNA 2026 공동 참가 (PR Newswire)",
-     "url": "https://www.prnewswire.com/news-releases/cortechsai-and-subtle-medical-partner-to-deliver-faster-mri-with-standardized-quantitative-neuroimaging-302933797.html",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    }
-   ]
-  },
-  {
-   "rank": 12,
-   "keyword": "Quanterix",
-   "count": 6,
-   "prev_rank": 10,
-   "delta": 2,
-   "state": "down",
    "items": [
     {
      "date": "2026-12-09",
@@ -4737,12 +4629,12 @@
    ]
   },
   {
-   "rank": 13,
+   "rank": 12,
    "keyword": "휴런",
    "count": 5,
    "prev_rank": 13,
-   "delta": 0,
-   "state": "same",
+   "delta": 1,
+   "state": "up",
    "items": [
     {
      "date": "2026-12-11",
@@ -4778,6 +4670,51 @@
      "url": "https://dealsite.co.kr/articles/172565",
      "section": "경쟁사 동향",
      "importance": "high"
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "keyword": "Cortechs.ai",
+   "count": 5,
+   "prev_rank": 11,
+   "delta": 2,
+   "state": "down",
+   "items": [
+    {
+     "date": "2026-12-11",
+     "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
+     "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "[RSNA 2026] 필립스, 새 MRI '뉴롤로지 스위트'에 Cortechs.ai 'NeuroQuant'를 Smart Reading으로 탑재 — 신경퇴행성 질환·뇌종양 자동 용적 보고서를 '제로 클릭'으로, 스위트는 FDA 510(k) 심사 중 (Philips)",
+     "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-blueseal-xe-ultra-the-industry-s-highest-gradient-performance-helium-free-1-5t-mri",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-26",
+     "title": "[후속] Cortechs.ai, 단일 로그인 클라우드 작업공간 'Cortechs Connect' 공개하고 RSNA 2026서 첫선 — 회사 RSNA 안내상 같은 부스(5107)에서 8월 FDA 510(k) 받은 아밀로이드 PET 정량 'NeuroQuant PET'도 시연 (Cortechs.ai)",
+     "url": "https://www.cortechs.ai/introducing-cortechs-connect/",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-25",
+     "title": "뉴로핏, 美 서틀메디컬과 PET 통합 파트너십 — 아밀로이드 PET 센틸로이드 정량 'SCALE PET'을 SubtleHD(PET) 플랫폼에 통합해 미국 유통 확대, RSNA 2026서 공개 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/neurophet-and-subtle-medical-partner-to-combine-faster-higher-quality-pet-imaging-with-advanced-quantitative-analysis-302947966.html",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "Subtle Medical, MRI 가속·화질개선 AI 'SubtleHD(MR)' 일본 제3자 인증 획득 — 벤더 중립형, 촬영시간 최대 80% 단축 주장 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/subtle-medical-receives-regulatory-clearance-in-japan-for-subtlehdmr-expanding-global-access-to-faster-higher-quality-mri-302943262.html",
+     "section": "규제·인허가·정책",
+     "importance": null
     }
    ]
   },
