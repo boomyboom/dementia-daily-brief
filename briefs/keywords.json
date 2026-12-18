@@ -1,17 +1,31 @@
 {
- "generated_at": "2026-12-18T14:11:31+09:00",
- "date": "2026-12-18",
- "prev_date": "2026-12-17",
+ "generated_at": "2026-12-19T08:10:32+09:00",
+ "date": "2026-12-19",
+ "prev_date": "2026-12-18",
  "window_days": 30,
  "topics": [
   {
    "rank": 1,
    "keyword": "뇌 MRI",
-   "count": 118,
-   "prev_rank": 3,
-   "delta": 2,
-   "state": "up",
+   "count": 116,
+   "prev_rank": 1,
+   "delta": 0,
+   "state": "same",
    "items": [
+    {
+     "date": "2026-12-19",
+     "title": "구조 MRI AI로 신경퇴행질환 '감별'진단, 3개 질환 이상이면 정확도 65~88%로 떨어져 — 82편 체계적 문헌고찰, 외부 도메인 검증 28%·병리 확진 라벨 18%뿐 (Imaging Neuroscience)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43195527/",
+     "section": "진단·영상 연구",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-19",
+     "title": "보스턴대 'NeuroBridge', 라벨 없는 뇌 MRI 3,100만 장으로 사전학습한 AI로 AD 판별 — ADNI 정확도 약 88%·OASIS 83%, MCI 분류는 기존 최강 모델보다 8%p 이상 향상 (Boston University / Frontiers in AI)",
+     "url": "https://www.bu.edu/photonics/2026/12/17/could-ai-spot-dementia-in-the-brain-using-mri/",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-18",
      "title": "피질두께 유사성 네트워크로 MCI를 3개 신경생물학적 아형으로 분류 — 미만성·측두우세·최소위축형, 아형별 피질 얇아짐 궤적과 AD 전환 위험이 단계적으로 달라 (Human Brain Mapping)",
@@ -172,31 +186,24 @@
      "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370188v1",
      "section": "진단·영상 연구",
      "importance": "high"
-    },
-    {
-     "date": "2026-12-14",
-     "title": "[후속] EU 이사회, MDR·IVDR 개정 협상 입장 채택(12/8) — 대부분 기기의 5년 정기 재인증 폐지, AI 탑재 기기 규정 간소화·사이버보안 최소요건 신설; 유럽의회 본회의 입장 확정 후 3자 협상 (스페인 의약품의료기기청 AEMPS)",
-     "url": "https://www.aemps.gob.es/informa/el-consejo-de-la-ue-respalda-el-texto-de-compromiso-para-simplificar-los-reglamentos-de-productos-sanitarios-e-impulsar-la-competitividad-y-la-innovacion/",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-14",
-     "title": "복지부, 12/24부터 MRI '실시간 의료이용 관리' — 촬영 전 최근 1년 과거 촬영일자·부위·횟수 조회, 촬영 후 정보 제출 의무화(미제출 시 심사조정 가능); CT는 재촬영 급여기준 개선 후 적용 (의학신문)",
-     "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018818",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 2,
    "keyword": "혈액 바이오마커",
-   "count": 113,
+   "count": 110,
    "prev_rank": 2,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-19",
+     "title": "혈장 내 갈렉틴-3 양성 미세아교세포 유래 소포(EV)로 MCI 판별 — AUC 0.851, 성상세포 EV·광산란 지표를 더하면 0.875, 55명 소규모 연구 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370679v1",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-18",
      "title": "혈장 신경퇴행 바이오마커 5종, 성별·신장기능에 따라 달라 — 지역사회 노인 748명, p-tau181·p-tau217은 남성에서 높고 모든 지표가 시스타틴C와 연관, 혈당은 NfL만 관련 (Alzheimer's Research & Therapy)",
@@ -364,23 +371,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43159560/",
      "section": "진단·영상 연구",
      "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "MRI 피질 두께를 혈장 바이오마커에 더하면 인지정상인의 초기 타우 검출이 향상 — 내측두엽 타우 AUC 0.56→0.82, 아밀로이드 검출엔 추가 이득 미미 (AJNR)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43161038/",
-     "section": "진단·영상 연구",
-     "importance": "high"
     }
    ]
   },
   {
    "rank": 3,
    "keyword": "아밀로이드",
-   "count": 113,
-   "prev_rank": 1,
-   "delta": 2,
-   "state": "down",
+   "count": 108,
+   "prev_rank": 3,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-18",
@@ -568,6 +568,13 @@
    "state": "same",
    "items": [
     {
+     "date": "2026-12-19",
+     "title": "[오피니언] 美 영상의학과 의사 'MRI를 AI 챗봇에 올리기 전에' — 판독 대기 탓에 환자들이 소비자용 챗봇을 찾지만 오판·영상 오인 사례 잇따라, 영상 판독은 전문의 감독하의 워크플로 AI로 (STAT)",
+     "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/",
+     "section": "주요 언론",
+     "importance": null
+    },
+    {
      "date": "2026-12-18",
      "title": "美 일리노이주, 알츠하이머 등 바이오마커 검사 결과 차별 금지법 2027-01-01 시행 — JAMA 논평 '생명·장기요양보험 심사는 여전히 허용, PET·MRI 영상정보 보호 여부도 불분명' (메디컬투데이)",
      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632205",
@@ -734,13 +741,6 @@
      "url": "https://doi.org/10.1093/braincomms/fcag483",
      "section": "진단·영상 연구",
      "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "에자이·바이오젠, 독일 공보험(GKV)과 레켐비 급여 가격 합의 — 허가 18개월여 만, 가격은 비공개로 2026년 3월 1일부터 소급 적용; G-BA '추가 이익 미입증' 판정에도 유럽 최대 시장 안정적 급여 확보 (Eisai)",
-     "url": "https://www.eisai.com/news/2026/news202668.html",
-     "section": "시장·투자",
-     "importance": "high"
     }
    ]
   },
@@ -752,6 +752,27 @@
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-19",
+     "title": "제이엘케이, 응급환자 이송·협진 플랫폼 'FASTRO' 개발 완료 — 뇌졸중 AI 솔루션 12종 연계, 조달청 혁신제품 과제(약 10억원)로 2028년 6월까지 유효성 검증·수가 근거 창출 (뉴시스)",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914497",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-19",
+     "title": "[후속] 요양병원협회, 간병급여 시범사업 정부안에 '보이콧 고려' — 본인부담률 20% 확정·120일 체감제 철회 등 6개 요구, 간병관리료 하루 2,193원은 비현실적 (청년의사·의협신문)",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045572",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-19",
+     "title": "[기고] '7년 6개월 독박 돌봄' — 간병살인 228건 분석에서 가해자 73.1%가 60대 이상·75.8%는 혼자 돌봤는데, 정부 긴급돌봄은 최대 72시간 (프레시안, 전용호 인천대 교수)",
+     "url": "https://www.pressian.com/pages/articles/2026121810131909913",
+     "section": "주요 언론",
+     "importance": null
+    },
     {
      "date": "2026-12-18",
      "title": "피질두께 유사성 네트워크로 MCI를 3개 신경생물학적 아형으로 분류 — 미만성·측두우세·최소위축형, 아형별 피질 얇아짐 궤적과 AD 전환 위험이 단계적으로 달라 (Human Brain Mapping)",
@@ -905,34 +926,13 @@
      "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
      "section": "규제·인허가·정책",
      "importance": "high"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "[후속] 의료AI 평가유예 신의료기술 결과 발표 '내년'으로 밀릴 듯 — NECA 위원회 12월 말 추가 논의, 복지부 '뷰노 딥카스·바이탈케어를 유사기술로 묶어 공통 평가할지 검토' (머니투데이)",
-     "url": "https://www.mt.co.kr/thebio/2026/12/10/2026121013582856430",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "경도행동장애(MBI)가 있으면 백질고신호(WMH)가 많고 더 빨리 늘어 — 비치매 359명 종단, 전두엽 우세 WMH군은 이후 MBI 점수 증가 (Alzheimer's Research & Therapy)",
-     "url": "https://doi.org/10.1186/s13195-026-02278-z",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "확산 MRI '자유수(free water)'가 AD 동반 뇌아밀로이드혈관병증(CAA)의 후보 지표 — 부검 확진 AD 63명, CAA 동반군은 백질 자유수가 높고 기억 저하 커, APOE4와 병합 판별 AUC 0.74 (Journal of Alzheimer's Disease)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43158149/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 6,
    "keyword": "아밀로이드 PET",
-   "count": 89,
+   "count": 87,
    "prev_rank": 6,
    "delta": 0,
    "state": "same",
@@ -1117,7 +1117,7 @@
   {
    "rank": 7,
    "keyword": "p-tau217",
-   "count": 76,
+   "count": 72,
    "prev_rank": 7,
    "delta": 0,
    "state": "same",
@@ -1487,11 +1487,32 @@
   {
    "rank": 9,
    "keyword": "역학",
-   "count": 58,
+   "count": 60,
    "prev_rank": 9,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-19",
+     "title": "경도인지장애(MCI) 진단 전에 어떤 병이 먼저 오나 — 스톡홀름 40만3,317명 코호트 내 환자-대조군 연구, 70세 미만은 정신과·혈관 질환, 70세 이상은 고혈압·낙상·부상이 두드러지고 본태성 고혈압은 MCI 오즈 약 3배 (Alzheimer's & Dementia: DADM)",
+     "url": "https://doi.org/10.1002/dad2.70561",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-19",
+     "title": "어린 시절 비만해도 성인기 치매 위험은 거의 그대로 — 덴마크 학교건강기록 30만527명 아동기 BMI 궤적 추적(치매 8,353건), 과체중 궤적 IRR 0.91~1.04로 모두 유의하지 않아, 저체중 남성만 55세에 1.29 (Scandinavian Journal of Public Health)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43207196/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-19",
+     "title": "모로코 50~65세 치매·MCI 첫 인구기반 유병률 — 8개 지역 679명 전화선별+신경과 확진, 연령·성 표준화 치매 1.23%·MCI 13.59% (Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43203473/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
     {
      "date": "2026-12-18",
      "title": "코로나19 감염 후 치매 발생 위험 1.48배 — 24개 연구·400만 명 이상 메타분석, 입원 환자 1.89배·고령층 1.64배 (J Alzheimer's Disease)",
@@ -1645,38 +1666,31 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43142317/",
      "section": "치매 전분야 연구",
      "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "우울증이 15년 치매 위험을 높이는 건 남성에서만(HR 2.99), 여성은 유의하지 않아(HR 1.45) — 우울·치매가 겹친 여성에서 사망 위험 최고, 스웨덴 SNAC-K 3,205명 (Epidemiology and Psychiatric Sciences)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43130147/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "만성 부비동염, 14년 추적서 치매 위험 1.69배·허혈성 뇌졸중 1.39배 — UK Biobank 49만9,162명, 부비동 혼탁도는 열공·미세출혈과 연관됐으나 글림프·신경염증 지표와는 무관 (Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43148118/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "지중해식 식단의 혈중 대사 서명(26개 대사물)이 치매 위험 11% 낮춤과 연관 — UK Biobank 9만2,299명 13.3년 추적, 그리스 코호트서 외부검증 (European Journal of Nutrition)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43142415/",
-     "section": "치매 전분야 연구",
-     "importance": null
     }
    ]
   },
   {
    "rank": 10,
    "keyword": "위험인자",
-   "count": 52,
-   "prev_rank": 11,
-   "delta": 1,
-   "state": "up",
+   "count": 53,
+   "prev_rank": 10,
+   "delta": 0,
+   "state": "same",
    "items": [
+    {
+     "date": "2026-12-19",
+     "title": "경도인지장애(MCI) 진단 전에 어떤 병이 먼저 오나 — 스톡홀름 40만3,317명 코호트 내 환자-대조군 연구, 70세 미만은 정신과·혈관 질환, 70세 이상은 고혈압·낙상·부상이 두드러지고 본태성 고혈압은 MCI 오즈 약 3배 (Alzheimer's & Dementia: DADM)",
+     "url": "https://doi.org/10.1002/dad2.70561",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-19",
+     "title": "어린 시절 비만해도 성인기 치매 위험은 거의 그대로 — 덴마크 학교건강기록 30만527명 아동기 BMI 궤적 추적(치매 8,353건), 과체중 궤적 IRR 0.91~1.04로 모두 유의하지 않아, 저체중 남성만 55세에 1.29 (Scandinavian Journal of Public Health)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43207196/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-18",
      "title": "코로나19 감염 후 치매 발생 위험 1.48배 — 24개 연구·400만 명 이상 메타분석, 입원 환자 1.89배·고령층 1.64배 (J Alzheimer's Disease)",
@@ -1837,30 +1851,16 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43137878/",
      "section": "치매 전분야 연구",
      "importance": null
-    },
-    {
-     "date": "2026-12-07",
-     "title": "외로움이 클수록 뇌 백질고신호(WMH) 부피가 커 — 비치매 고령자 110명, 대동맥 경직도와는 무관하고 남성에서 뚜렷 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369605v1",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-05",
-     "title": "AD의 백질고신호(WMH)는 심혈관 위험인자만으로 설명 안 돼 — ADNI 708명, AD 진행 모델이 WMH 부피 분산을 약 2배 더 설명, VEGF 감소가 부분 매개 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43132743/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 11,
    "keyword": "타우",
-   "count": 48,
-   "prev_rank": 13,
-   "delta": 2,
-   "state": "up",
+   "count": 47,
+   "prev_rank": 11,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-18",
@@ -2042,10 +2042,10 @@
   {
    "rank": 12,
    "keyword": "레켐비",
-   "count": 45,
-   "prev_rank": 10,
-   "delta": 2,
-   "state": "down",
+   "count": 44,
+   "prev_rank": 12,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-17",
@@ -2226,11 +2226,196 @@
   },
   {
    "rank": 13,
-   "keyword": "ARIA",
+   "keyword": "FDA",
    "count": 42,
    "prev_rank": 14,
    "delta": 1,
    "state": "up",
+   "items": [
+    {
+     "date": "2026-12-19",
+     "title": "국내 디지털헬스 시장 매출 9조원 돌파·전년 대비 21%↑(2025년 실적) — 다만 4년 연속 표본 114개사 매출은 28% 역성장, 수출 경험 기업 약 10%; 뷰브레인헬스케어가 도입 병원 10곳→60곳 이상 사례로 소개 (약업신문)",
+     "url": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336804",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "뉴로핏 '아쿠아 AD 플러스' FDA 특별 510(k)(K262831) 12/2 허가 — 1월 최초 허가(K252496) 이후 제품 변경분, PCCP는 미포함·국내 보도 없음 (FDA)",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262831",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "[후속] 아리바이오 AR1001, 연말연시 FDA 첫 공식 의견이 푸싱제약 글로벌 옵션 행사를 가를 전망 — 행사 시 선급금 8,000만 달러 추가 유입, 2027년 하반기 허가 신청 목표 (더벨)",
+     "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141508084160104122",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "휴런, 코스닥 상장예비심사 청구를 2027년 1월로 연기 — 목표 60억원 프리IPO 먼저 마무리, 파킨슨 진단 MRI AI 'IPD'는 2027년 FDA 허가·유럽 MDR 전환 추진 (더벨)",
+     "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612111629135360102065",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "뉴로엑스티, 구조 MRI만으로 타우 병리 단계를 매기는 'NEXT-AIT' 글로벌 임상 준비 — 2027년 FDA 신청 목표, 올해 FDA 허가받은 예후예측 'NEXT-Cue'와 함께 국내 허가도 곧 마무리 예정 (동아일보·IT동아)",
+     "url": "https://www.donga.com/news/It/article/all/20261215/135204825/1",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "치매 불안이 키운 '뇌 건강 보조제' 시장 110억 달러 — NIH DB에 '메모리' 표기 제품 1,100종 이상·5년 새 신제품 2배, 근거는 빈약하고 FDA 단속은 2019년이 마지막 (KFF Health News)",
+     "url": "https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "英 MHRA, AI 의료기기 '사전 변경관리계획(PCCP)' 지침안 의견수렴 — 개별 변경 대신 '허용 변경 범위(envelope)'를 사전 승인, 의견 2027-02-12까지; 12/14엔 美·加·濠 승인 기기 '신뢰(reliance) 경로' 담은 의료기기 규정 개정안 의회 제출 (MHRA)",
+     "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "美 초당파정책센터(BPC), FDA 임상 AI 감독 현대화 권고 10개 — 2023.1~2026.6 AI 허가 977건 중 PCCP 포함은 62건(약 6%), 조건부·기한부 허가와 실사용 성능 데이터 수집 권한 부여 촉구 (Bipartisan Policy Center)",
+     "url": "https://bipartisanpolicy.org/report/modernizing-fda-oversight-of-clinical-ai/",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-14",
+     "title": "[후속] 제이엘케이 주가 이틀 새 급락, 12/14 장중 52주 최저가 2,455원 — 회사 '국내외 주요 사업 차질 없다', 22개 의료기관 임상 실증·일본 공급·미국 판매로 2027년 매출 확대 원년 제시 (뉴시스)",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907655",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
+     "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "[후속] 아리바이오 AR1001 '3상 성공' 발표 3주 — 계열 상장사 주가 37~40% 하락, 단독요법군만 유의한 결과로 FDA 허가 가능할지가 쟁점 (더메디컬)",
+     "url": "https://www.themedical.kr/news/articleView.html?idxno=3769",
+     "section": "시장·투자",
+     "importance": null
+    },
+    {
+     "date": "2026-12-10",
+     "title": "C2N, 치매 원격진료 기업 Isaac Health와 제휴 — 원격 전문의가 FDA 허가 혈액검사 PrecivityAD2를 처방, 기존 기억클리닉 평균 대기 약 18주를 '수일 내' 진료로 단축 목표 (EIN Presswire/C2N·Isaac Health 보도자료)",
+     "url": "https://www.einpresswire.com/article/961312966/c2n-diagnostics-and-isaac-health-expand-alzheimer-s-telehealth-access",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "퀀테릭스, 美 미시시피 검사기관 TruPath Labs와 제휴 — 다중 바이오마커 AD 혈액검사 'LucentAD Complete'를 2027년 1월 1일부터 1차 의료기관·요양시설 등 지역사회 의료현장에 공급 (Business Wire)",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-quanterix-and-trupath-labs-partner-to-bring-blood-based-alzheimers-testing-to-community-healthcare-settings",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "[후속] 타임X AI(구 피플바이오), 유동성 확보 위해 대치동 본사 건물 매각 추진 — 3분기 말 현금 5,300만원·부채비율 328.9%에 계속기업 불확실성 기재, 혈액 AD 검사 '알츠온' FDA 승인은 2년 내 추진 (블로터)",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=680536",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "미국영상의학회(ACR), 세계 첫 '영상의학 기관 AI 인증(ACR AI Accreditation)' 출범 — 2027년 초 10개 시범기관, FDA 허가 AI와 비의료기기 AI 모두 대상, 실사용 성능 상시 모니터링·롤백 절차 요구 (ACR)",
+     "url": "https://www.acr.org/News-and-Publications/Media-Center/2026/first-radiology-facility-ai-accreditation-program",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "[후속] 美 'ASAP Act' 공동발의 상원 60명·하원 246명으로 늘어 — 양당 발의자 5명, 메디케어의 FDA 허가 알츠하이머 혈액검사 보장 법안을 연말 보건 패키지에 넣어 달라고 의회 지도부에 공동 요청 (Rep. Paul Tonko 보도자료)",
+     "url": "https://tonko.house.gov/news/documentsingle.aspx?DocumentID=4687",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "[HIF 2026] 치매학회·복지부·로슈진단 오픈토크 — \"레켐비 연 4,500만~5,000만원에 치료 전후 MRI도 비급여, MRI·상담부터 단계적 급여를\"; 로슈 혈액 pTau217 검사는 국내 '조만간 허가 신청' (조선비즈)",
+     "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/XFMJQN35F5EQLIHLXNU4AJKCEM/",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "미국 AD 치료제 처방 10년 추이 — 레카네맙 메디케어 급여 이후 MGB에서 질환조절치료제 비중 0.4%(2023)→20.7%(2025), 85세 이상 처방률 최저 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369402v1",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "[RSNA 2026] 휴런, 파킨슨 의심 환자는 첫 뇌 MRI로 먼저 거르고 PET는 필요할 때만 — 'IPD' 민감도 92.7%·특이도 81.9%, 2027년 FDA 허가·유럽 MDR 전환 추진 (메디칼타임즈)",
+     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172333",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "복지부 2027년 예산 153조 3,397억원 확정 — 국회 심의에서 의료특화 AI모델 R&D 30억·의료기기 국제인증지원센터 1→2개소(10억)·한국형 ARPA-H 35억 증액 (보건복지부)",
+     "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492776",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "[RSNA 2026] 필립스, 새 MRI '뉴롤로지 스위트'에 Cortechs.ai 'NeuroQuant'를 Smart Reading으로 탑재 — 신경퇴행성 질환·뇌종양 자동 용적 보고서를 '제로 클릭'으로, 스위트는 FDA 510(k) 심사 중 (Philips)",
+     "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-blueseal-xe-ultra-the-industry-s-highest-gradient-performance-helium-free-1-5t-mri",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "로슈진단 인도법인, 혈장 pTau217 단일 바이오마커 검사 'Elecsys pTau217' 인도 전국 출시 — 현지 규제 승인 후 cobas e 402·e 801에서 18분 검사, 릴리와 공동개발 (BioSpectrum India)",
+     "url": "https://www.biospectrumindia.com/news/16/28923/roche-diagnostics-india-launches-elecsys-phospho-tau-217p-plasma-assay-for-alzheimers.html",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "인천 스타트업 엠테크랩, 뇌 MRI 95개 영역 자동 정량 'BrainDS'를 CES 2027에 출품 — 정상 성인 1,833명 기준값과 비교해 치매 조기진단 지원, 연구용 공급 중이며 미국 FDA 인허가 준비 (에이빙)",
+     "url": "https://kr.aving.net/news/articleView.html?idxno=1817562",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "[RSNA 2026] GE헬스케어 자회사 icometrix, 뇌 MRI 분석 'icobrain mr' 신규 기능 2종 FDA 510(k) 제출 — 다발성경화증 상자성 테두리 병변(PRL) 자동 평가와 뇌종양 분할·부피 정량 'icobrain tm' (Yahoo Finance/Business Wire)",
+     "url": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-icometrix-aims-advance-130000530.html",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "[RSNA 2026] 한국 42개 기업·기관 참가해 미국·중국에 이어 3위 — 뉴로핏은 FDA 허가 '아쿠아 AD 플러스'를 자체 부스와 래피드AI 부스에서 시연하고, 딥노이드는 연구 8편 포스터 발표 (전자신문)",
+     "url": "https://www.etnews.com/20261127000146",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "keyword": "ARIA",
+   "count": 39,
+   "prev_rank": 13,
+   "delta": 1,
+   "state": "down",
    "items": [
     {
      "date": "2026-12-18",
@@ -2410,197 +2595,12 @@
    ]
   },
   {
-   "rank": 14,
-   "keyword": "FDA",
-   "count": 42,
-   "prev_rank": 12,
-   "delta": 2,
-   "state": "down",
-   "items": [
-    {
-     "date": "2026-12-18",
-     "title": "뉴로핏 '아쿠아 AD 플러스' FDA 특별 510(k)(K262831) 12/2 허가 — 1월 최초 허가(K252496) 이후 제품 변경분, PCCP는 미포함·국내 보도 없음 (FDA)",
-     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262831",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-17",
-     "title": "[후속] 아리바이오 AR1001, 연말연시 FDA 첫 공식 의견이 푸싱제약 글로벌 옵션 행사를 가를 전망 — 행사 시 선급금 8,000만 달러 추가 유입, 2027년 하반기 허가 신청 목표 (더벨)",
-     "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141508084160104122",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-16",
-     "title": "휴런, 코스닥 상장예비심사 청구를 2027년 1월로 연기 — 목표 60억원 프리IPO 먼저 마무리, 파킨슨 진단 MRI AI 'IPD'는 2027년 FDA 허가·유럽 MDR 전환 추진 (더벨)",
-     "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612111629135360102065",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-16",
-     "title": "뉴로엑스티, 구조 MRI만으로 타우 병리 단계를 매기는 'NEXT-AIT' 글로벌 임상 준비 — 2027년 FDA 신청 목표, 올해 FDA 허가받은 예후예측 'NEXT-Cue'와 함께 국내 허가도 곧 마무리 예정 (동아일보·IT동아)",
-     "url": "https://www.donga.com/news/It/article/all/20261215/135204825/1",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-16",
-     "title": "치매 불안이 키운 '뇌 건강 보조제' 시장 110억 달러 — NIH DB에 '메모리' 표기 제품 1,100종 이상·5년 새 신제품 2배, 근거는 빈약하고 FDA 단속은 2019년이 마지막 (KFF Health News)",
-     "url": "https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "title": "英 MHRA, AI 의료기기 '사전 변경관리계획(PCCP)' 지침안 의견수렴 — 개별 변경 대신 '허용 변경 범위(envelope)'를 사전 승인, 의견 2027-02-12까지; 12/14엔 美·加·濠 승인 기기 '신뢰(reliance) 경로' 담은 의료기기 규정 개정안 의회 제출 (MHRA)",
-     "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "title": "美 초당파정책센터(BPC), FDA 임상 AI 감독 현대화 권고 10개 — 2023.1~2026.6 AI 허가 977건 중 PCCP 포함은 62건(약 6%), 조건부·기한부 허가와 실사용 성능 데이터 수집 권한 부여 촉구 (Bipartisan Policy Center)",
-     "url": "https://bipartisanpolicy.org/report/modernizing-fda-oversight-of-clinical-ai/",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-14",
-     "title": "[후속] 제이엘케이 주가 이틀 새 급락, 12/14 장중 52주 최저가 2,455원 — 회사 '국내외 주요 사업 차질 없다', 22개 의료기관 임상 실증·일본 공급·미국 판매로 2027년 매출 확대 원년 제시 (뉴시스)",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907655",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
-     "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "[후속] 아리바이오 AR1001 '3상 성공' 발표 3주 — 계열 상장사 주가 37~40% 하락, 단독요법군만 유의한 결과로 FDA 허가 가능할지가 쟁점 (더메디컬)",
-     "url": "https://www.themedical.kr/news/articleView.html?idxno=3769",
-     "section": "시장·투자",
-     "importance": null
-    },
-    {
-     "date": "2026-12-10",
-     "title": "C2N, 치매 원격진료 기업 Isaac Health와 제휴 — 원격 전문의가 FDA 허가 혈액검사 PrecivityAD2를 처방, 기존 기억클리닉 평균 대기 약 18주를 '수일 내' 진료로 단축 목표 (EIN Presswire/C2N·Isaac Health 보도자료)",
-     "url": "https://www.einpresswire.com/article/961312966/c2n-diagnostics-and-isaac-health-expand-alzheimer-s-telehealth-access",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "퀀테릭스, 美 미시시피 검사기관 TruPath Labs와 제휴 — 다중 바이오마커 AD 혈액검사 'LucentAD Complete'를 2027년 1월 1일부터 1차 의료기관·요양시설 등 지역사회 의료현장에 공급 (Business Wire)",
-     "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-quanterix-and-trupath-labs-partner-to-bring-blood-based-alzheimers-testing-to-community-healthcare-settings",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "[후속] 타임X AI(구 피플바이오), 유동성 확보 위해 대치동 본사 건물 매각 추진 — 3분기 말 현금 5,300만원·부채비율 328.9%에 계속기업 불확실성 기재, 혈액 AD 검사 '알츠온' FDA 승인은 2년 내 추진 (블로터)",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=680536",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "미국영상의학회(ACR), 세계 첫 '영상의학 기관 AI 인증(ACR AI Accreditation)' 출범 — 2027년 초 10개 시범기관, FDA 허가 AI와 비의료기기 AI 모두 대상, 실사용 성능 상시 모니터링·롤백 절차 요구 (ACR)",
-     "url": "https://www.acr.org/News-and-Publications/Media-Center/2026/first-radiology-facility-ai-accreditation-program",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "[후속] 美 'ASAP Act' 공동발의 상원 60명·하원 246명으로 늘어 — 양당 발의자 5명, 메디케어의 FDA 허가 알츠하이머 혈액검사 보장 법안을 연말 보건 패키지에 넣어 달라고 의회 지도부에 공동 요청 (Rep. Paul Tonko 보도자료)",
-     "url": "https://tonko.house.gov/news/documentsingle.aspx?DocumentID=4687",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "[HIF 2026] 치매학회·복지부·로슈진단 오픈토크 — \"레켐비 연 4,500만~5,000만원에 치료 전후 MRI도 비급여, MRI·상담부터 단계적 급여를\"; 로슈 혈액 pTau217 검사는 국내 '조만간 허가 신청' (조선비즈)",
-     "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/XFMJQN35F5EQLIHLXNU4AJKCEM/",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "미국 AD 치료제 처방 10년 추이 — 레카네맙 메디케어 급여 이후 MGB에서 질환조절치료제 비중 0.4%(2023)→20.7%(2025), 85세 이상 처방률 최저 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369402v1",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "[RSNA 2026] 휴런, 파킨슨 의심 환자는 첫 뇌 MRI로 먼저 거르고 PET는 필요할 때만 — 'IPD' 민감도 92.7%·특이도 81.9%, 2027년 FDA 허가·유럽 MDR 전환 추진 (메디칼타임즈)",
-     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172333",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "복지부 2027년 예산 153조 3,397억원 확정 — 국회 심의에서 의료특화 AI모델 R&D 30억·의료기기 국제인증지원센터 1→2개소(10억)·한국형 ARPA-H 35억 증액 (보건복지부)",
-     "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492776",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "[RSNA 2026] 필립스, 새 MRI '뉴롤로지 스위트'에 Cortechs.ai 'NeuroQuant'를 Smart Reading으로 탑재 — 신경퇴행성 질환·뇌종양 자동 용적 보고서를 '제로 클릭'으로, 스위트는 FDA 510(k) 심사 중 (Philips)",
-     "url": "https://www.philips.com/a-w/about/news/archive/standard/news/press/2026/philips-introduces-blueseal-xe-ultra-the-industry-s-highest-gradient-performance-helium-free-1-5t-mri",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "로슈진단 인도법인, 혈장 pTau217 단일 바이오마커 검사 'Elecsys pTau217' 인도 전국 출시 — 현지 규제 승인 후 cobas e 402·e 801에서 18분 검사, 릴리와 공동개발 (BioSpectrum India)",
-     "url": "https://www.biospectrumindia.com/news/16/28923/roche-diagnostics-india-launches-elecsys-phospho-tau-217p-plasma-assay-for-alzheimers.html",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "인천 스타트업 엠테크랩, 뇌 MRI 95개 영역 자동 정량 'BrainDS'를 CES 2027에 출품 — 정상 성인 1,833명 기준값과 비교해 치매 조기진단 지원, 연구용 공급 중이며 미국 FDA 인허가 준비 (에이빙)",
-     "url": "https://kr.aving.net/news/articleView.html?idxno=1817562",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "[RSNA 2026] GE헬스케어 자회사 icometrix, 뇌 MRI 분석 'icobrain mr' 신규 기능 2종 FDA 510(k) 제출 — 다발성경화증 상자성 테두리 병변(PRL) 자동 평가와 뇌종양 분할·부피 정량 'icobrain tm' (Yahoo Finance/Business Wire)",
-     "url": "https://finance.yahoo.com/healthcare/articles/ge-healthcare-icometrix-aims-advance-130000530.html",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "[RSNA 2026] 한국 42개 기업·기관 참가해 미국·중국에 이어 3위 — 뉴로핏은 FDA 허가 '아쿠아 AD 플러스'를 자체 부스와 래피드AI 부스에서 시연하고, 딥노이드는 연구 8편 포스터 발표 (전자신문)",
-     "url": "https://www.etnews.com/20261127000146",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "Centile Bio, 美 가이싱어와 일상 진료 뇌 MRI 수십만 건을 '인구 기준 정량 지표'로 바꾸는 데이터 자원 구축 — Nature 뇌 차트(MRI 12만 건 이상) 기반 정규모형, 전자의무기록·유전체와 연결 (BioSpace/Business Wire)",
-     "url": "https://www.biospace.com/press-releases/centile-bio-and-geisinger-build-a-population-scale-brain-imaging-resource",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    }
-   ]
-  },
-  {
    "rank": 15,
    "keyword": "p-tau181",
-   "count": 33,
-   "prev_rank": 18,
-   "delta": 3,
-   "state": "up",
+   "count": 31,
+   "prev_rank": 15,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-18",
@@ -2781,185 +2781,185 @@
   },
   {
    "rank": 16,
-   "keyword": "타우 PET",
+   "keyword": "식약처",
    "count": 31,
-   "prev_rank": 15,
-   "delta": 1,
-   "state": "down",
+   "prev_rank": 18,
+   "delta": 2,
+   "state": "up",
    "items": [
     {
-     "date": "2026-12-18",
-     "title": "디지털 시계그리기(DCTclock) '공간추론'만 선택적으로 낮은 인지정상 노인, 아밀로이드 부담이 더 커 — 하버드 노화뇌연구 192명, 대조군 대비 β 0.203 (Alzheimer's & Dementia: DADM)",
-     "url": "https://doi.org/10.1002/dad2.70558",
-     "section": "진단·영상 연구",
+     "date": "2026-12-19",
+     "title": "식약처 평가원, 「의료기기 실사용증거(RWE) 적용 가이드라인」 3차 개정안 의견조회 — RWE 적용범위 확대, 허가받은 범위 내 '사용목적(적응증) 세분화·구체화'에 RWE 인정 예시 9건 추가, 심평원·건보공단·CDM 등 국내 RWD 출처 구체화 (KHIDI 의료기기산업 종합정보시스템)",
+     "url": "https://www.khidi.or.kr/board/view?linkId=48958295&menuId=MENU01502",
+     "section": "규제·인허가·정책",
      "importance": "medium"
     },
     {
-     "date": "2026-12-17",
-     "title": "비전형 AD에서 영역별 타우 PET 양성 기준 — 65개 영역 P95 SUVR 컷오프로 AUROC 0.90 초과, '양성 영역 3개 초과'가 시각판독과 일치 (Journal of Alzheimer's Disease)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43196253/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-16",
-     "title": "타우 PET '공간 확산도(TSE)' 지표로 MK6240·플로르타우시피르 정면 비교 — 682명, MK6240이 더 낮은 아밀로이드(MTL 26 vs 45 CL)에서 타우 검출, 두 추적자 수치는 직접 호환 안 돼 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43189070/",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-16",
-     "title": "전임상 AD 3년 진행 예측, MRI 특징은 보탬 없고 내후각피질 타우 PET만 순위 개선 — A4 아밀로이드 양성 1,059명, 타우 추가 시 C-index 0.714→0.775 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370358v1",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-16",
-     "title": "PSEN1 E280A 변이 보인자는 증상 전부터 이야기 기억을 1~7일에 걸쳐 더 빨리 잊어 — 망각 정도는 내후각 타우 PET와 가장 강하게 연관 (Journal of Alzheimer's Disease)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43191033/",
-     "section": "치매 전분야 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-12-15",
-     "title": "기저 아밀로이드·타우 PET의 공간 패턴만으로 치매 전환 시점을 예측하는 그래프 확산 모델 — ADNI서 지역 Cox 기준과 대등, 재학습 없이 NACC로 전이 (arXiv 프리프린트)",
-     "url": "https://arxiv.org/abs/2612.18360",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-12",
-     "title": "고수라네맙 2상 TANGO의 MK-6240 타우 PET 사후분석 — 357명, 육안판독(91%)·정량 역치(85%) 타우 양성군이 18개월간 타우 축적·임상 악화 더 커, PET 기반 Braak V/VI 단계(54%)가 진행 폭 최대 (Brain Communications)",
-     "url": "https://doi.org/10.1093/braincomms/fcag380",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "혈장 p-tau217이 '회색지대'로 나와도 CSF 추가검사는 PET 판정 정확도를 유의하게 높이지 못해 — ADNI 283명, 아밀로이드 NRI 0.01~0.10, 타우 NRI -0.09~0.08 (Alzheimer's Research & Therapy)",
-     "url": "https://doi.org/10.1186/s13195-026-02270-7",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "보이저, 항타우 항체 VY7523 개발 중단 — 1/2상 56명에서 CSF MTBR-tau는 70% 넘게 줄었지만 타우 PET 축적은 늦추지 못해, 주가 약 19% 하락 (BioSpace)",
-     "url": "https://www.biospace.com/drug-development/voyager-drops-alzheimers-asset-after-failing-to-slow-tau-accumulation-in-early-stage-trial",
+     "date": "2026-12-19",
+     "title": "국내 디지털헬스 시장 매출 9조원 돌파·전년 대비 21%↑(2025년 실적) — 다만 4년 연속 표본 114개사 매출은 28% 역성장, 수출 경험 기업 약 10%; 뷰브레인헬스케어가 도입 병원 10곳→60곳 이상 사례로 소개 (약업신문)",
+     "url": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336804",
      "section": "시장·투자",
      "importance": "medium"
     },
     {
-     "date": "2026-12-11",
-     "title": "[CTAD 2026] 타우 PET 추적자 4종 직접 비교 — 132명에서 MK-6240(Tauklarify)이 가장 낮은 아밀로이드 수준(초기 영역 56.6 센틸로이드)에서 타우 양성, 플로르타우시피르 76.6·PI-2620 85.6·RO948 81.6 (Alzforum)",
-     "url": "https://www.alzforum.org/news/conference-coverage/head-head-tauklarify-flags-tau-first",
+     "date": "2026-12-18",
+     "title": "한국로슈진단 간세포암 위험도 알고리즘 'GAAD' 출시 — 회사 '디지털의료제품법에 따라 국내 처음 허가받은 체외진단 디지털의료기기', 혈액지표 2종+나이·성별로 0~10점 산출(2.57점 초과 양성) (메디칼타임즈)",
+     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172592",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "의료 AI 품질 평가 국제표준 ISO/IEC 25058 개발 진행 — 측정항목 448개(SQuaRE 기반 201개+AI 특화 247개), 의료영상 판독 AI 진단 성능 등 의료 사례 반영; KTL, ISO/IEC JTC 1 SC 42 총회 결과 공유 (라포르시안)",
+     "url": "https://www.rapportian.com/news/articleView.html?idxno=243791",
+     "section": "규제·인허가·정책",
+     "importance": null
+    },
+    {
+     "date": "2026-12-18",
+     "title": "의료기기 변경허가 '네거티브제' 법안 발의 — 안전성·유효성에 영향을 주는 중대 변경만 식약처가 심사하고 나머지는 업체가 자체 평가·기록, 변경허가 처리기간 기술문서 75일·임상자료 163일 (청년의사)",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045595",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "보사연 'AI 중심병원 지정·운영 방안' 보고서 — 의료AI 도입 법적 리스크를 줄이려 복지부·식약처·개보위 '보건의료 AI 법제 사전심사위원회' 신설(30~60일 내 회신, 따르면 행정처분 면책·감경), 공공의료 AI 실증엔 피해보상기금 제안 (데일리메디)",
+     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943679",
+     "section": "규제·인허가·정책",
+     "importance": null
+    },
+    {
+     "date": "2026-12-16",
+     "title": "식약처 평가원, '혁신제품 사전상담 통합포털(With-U HUB)' 12/16 시범운영 — 개발단계별 로드맵·분야·질환별 가이드라인·사전상담 자가진단·해외 규제정보를 한곳에, 2027-01-15까지 의견수렴 후 1월 말 정식운영 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50610",
+     "section": "규제·인허가·정책",
+     "importance": null
+    },
+    {
+     "date": "2026-12-15",
+     "title": "英 MHRA, AI 의료기기 '사전 변경관리계획(PCCP)' 지침안 의견수렴 — 개별 변경 대신 '허용 변경 범위(envelope)'를 사전 승인, 의견 2027-02-12까지; 12/14엔 美·加·濠 승인 기기 '신뢰(reliance) 경로' 담은 의료기기 규정 개정안 의회 제출 (MHRA)",
+     "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "[후속] 한국릴리 '키썬라' 국내 출시 채비 — 지난해 11월 신경과학 사업부(BU) 신설, 5월 PM·10월 서울·경기 병원영업 인력 채용(BU 인력은 한 자릿수), '연내 허가 심사 결과 기대' (더바이오)",
+     "url": "https://www.thebionews.net/news/articleView.html?idxno=31384",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-14",
+     "title": "생보사 치매보험 광고에 '레켐비' 품목명 등장 — 한화생명 '레켐비 처방 1년 새 167건→4,362건' 내세워 판매, 제약업계·제약바이오협회 '전문약 대중광고 금지 위반 소지' vs 식약처 '단순 노출은 광고로 보기 어려워' (소비자가 만드는 신문)",
+     "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770212",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-13",
+     "title": "식약처, 「인공지능(AI)을 활용한 의약품 개발 시 고려사항」 민원인 안내서 제정 — 임상시험 등에 쓰는 AI 산출물을 '모델 영향×결정의 결과'로 위험도 3단계 평가, 제3자 모델도 같은 신뢰성 요건 적용 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16047",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-13",
+     "title": "큐어버스, 글로벌 CRO 노보텍과 경구 Nrf2 활성제 'CV-01' 국내 2상 계약 — 조기 AD 약 140명·48주, 2027년 IND 제출·첫 환자 등록 목표 (와우테일·바이오스펙테이터)",
+     "url": "https://wowtale.net/2026/12/07/269161/",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-13",
+     "title": "안저사진 한 장으로 치매·MCI 위험 선별하는 AI '미리봄' — 디멘필, KTL 검증 AUROC 0.869·민감도 83.3%, 내년 부산대·연세대병원 확증임상 후 품목허가 목표 (이코노미스트)",
+     "url": "https://economist.co.kr/article/view/ecn202612080017",
      "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "식약처, 「체외진단의료기기 허가·신고·심사 등에 관한 규정」 개정·시행 — WHO-PQ 임상적 성능시험자료 국내 허가자료로 인정, 임상자료 미비로 반려된 민원 재신청 시 해당 자료만 신속 검토 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50594",
+     "section": "규제·인허가·정책",
+     "importance": null
+    },
+    {
+     "date": "2026-12-11",
+     "title": "제이엘케이, 알츠하이머 치료제 '투약 환자 선별·부작용(ARIA) 모니터링' AI 의료영상 국내 특허 등록 — 뇌졸중 중심에서 항아밀로이드 치료 관리 시장으로 확장, 뇌 MRI 정량 SW 'TRACEGENT-AD'와 결합 추진 (한국경제)",
+     "url": "https://www.hankyung.com/article/202612113477i",
+     "section": "경쟁사 동향",
      "importance": "medium"
     },
     {
      "date": "2026-12-10",
-     "title": "MRI 피질 두께를 혈장 바이오마커에 더하면 인지정상인의 초기 타우 검출이 향상 — 내측두엽 타우 AUC 0.56→0.82, 아밀로이드 검출엔 추가 이득 미미 (AJNR)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43161038/",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "호주 치매 네트워크(ADNeT) 임상시험 준비 코호트 첫 1,200명 특성 공개 — 전원 MRI·아밀로이드 PET, APOE ε4 보유 52.5%, 24.2%(290명)를 치료제 시험에 의뢰 (Internal Medicine Journal)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43144964/",
-     "section": "진단·영상 연구",
+     "title": "식약처, 2등급 의료기기 '기술문서 심사+인증' 일괄 신청 허용 고시 개정안 행정예고 — 의료기기안전정보원에 인증 신청 시 동시 처리, 의견 12/18까지 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44342",
+     "section": "규제·인허가·정책",
      "importance": "medium"
     },
     {
-     "date": "2026-12-08",
-     "title": "인지정상 노인의 '물체 기억 변별' 과제 성적이 신피질 타우(Braak 4 이상)를 반영 — [18F]MK6240 PET 90명, 표준 신경심리검사에 더하면 예측모형 적합도 유의 개선 (Alzheimer's Research & Therapy)",
-     "url": "https://doi.org/10.1186/s13195-026-02277-0",
-     "section": "진단·영상 연구",
+     "date": "2026-12-10",
+     "title": "「의료기기법 시행규칙」 개정 12/10 시행 — 허가 전 사전검토에 '의료기기 해당 여부·등급분류' 추가, AI로 만든 가짜 의사·약사 추천 광고는 1차 판매정지 15일 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50592",
+     "section": "규제·인허가·정책",
      "importance": "medium"
     },
     {
-     "date": "2026-12-08",
-     "title": "'타우는 뇌 연결망 따라 퍼진다' 가설의 인간 타우 PET 근거 재검토 — 38편 중 종단 26편, 기저 타우·공간 대안 보정한 완전 통제 독립 검증은 없어 '보편적 네트워크 효과' 미확립 (EJNMMI)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43142409/",
-     "section": "진단·영상 연구",
+     "date": "2026-12-10",
+     "title": "식약처, 「식품의약품안전처와 그 소속기관 직제 시행규칙」 개정안 입법예고 — 식약평가원 의료기기심사부 '의료인공지능소프트웨어과' 평가기간을 2027년 12월 31일까지 1년 연장, 의료제품 허가·심사 정원 23→27명, 의견 12/17까지 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44345",
+     "section": "규제·인허가·정책",
      "importance": "medium"
     },
     {
-     "date": "2026-12-07",
-     "title": "레카네맙 6개월 실사용 81명에서 타우 PET·rs-fMRI 종단 추적 — 아밀로이드·내측측두 타우·혈장 p-tau217 감소, 우측 해마 fALFF 저하·쐐기앞소엽 증가 (Journal of Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43142461/",
-     "section": "진단·영상 연구",
-     "importance": "high"
+     "date": "2026-12-10",
+     "title": "[후속] 디지털헬스케어법 12/10 입법공청회 '취소 확정' — 국민의힘이 임신중지약 허가 긴급 현안질의를 상임위 협조 조건으로 내걸어, 올해 마지막 복지위 법안소위도 무산될 가능성 (데일리팜)",
+     "url": "https://www.dailypharm.com/user/news/345547",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
     },
     {
-     "date": "2026-12-05",
-     "title": "다운증후군 AD 연속선의 타우 PET(PI-2620) — 94명, 측두 메타ROI SUVR 기준값이 무증상·유증상 구분 민감도·특이도 모두 80% 이상 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43132739/",
-     "section": "진단·영상 연구",
+     "date": "2026-12-09",
+     "title": "국내 AI 의료기기 허가 2023년 64건→지난해 153건으로 2.4배 늘었지만, 주요 의료AI 9개사 중 올해 매출 1,000억원을 넘길 곳은 루닛·씨어스 2곳뿐 — 유진투자증권 '영상진단은 해외매출 비중·보험수가 확보가 관건' (메디파나뉴스)",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=423579",
+     "section": "시장·투자",
      "importance": "medium"
     },
     {
      "date": "2026-12-04",
-     "title": "타우 PET의 좌우 '비대칭' 표현형, 대칭형보다 MoCA 저하와 타우 축적이 빨라 — 상하이 212명 발견·ADNI 181명 검증, 아밀로이드 비대칭·피질두께와 연동 (European Journal of Nuclear Medicine and Molecular Imaging)",
-     "url": "https://doi.org/10.1007/s00259-026-08318-y",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "플로르타우시피르 타우 PET 시각판독으로 '후기 단계 분포' 환자 선별 — 4가지 판독법 모두 76주 iADRS·CDR-SB 악화가 더 빨라(p<0.001), TRAILBLAZER-ALZ 2 위약군 (NeuroImage: Clinical)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43131596/",
-     "section": "진단·영상 연구",
+     "title": "식약처 2027년 예산 8,850억원 확정 — 'AI 기반 의료기기 허가·심사 보조시스템' 정보화전략계획(ISP) 6억원 신규, 국회 심사에서 '디지털의료제품 글로벌 규제체계 갭분석·국제 가이드라인' 6억원 증액 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50573",
+     "section": "규제·인허가·정책",
      "importance": "medium"
     },
     {
      "date": "2026-12-04",
-     "title": "[후속][CTAD 2026] 바이오젠 항타우 ASO 디라너센 CELIA 2상 세부 — 96주 용량별 CDR-SB 비보정 p값 0.01·0.07·0.06, 세 용량군 합산 시 0.77점 이득(p=0.012)이라는 외부 전문가 분석도 (Alzforum)",
-     "url": "https://www.alzforum.org/news/conference-coverage/more-data-roll-out-biogens-diranersen",
-     "section": "주요 언론",
+     "title": "식약처, 「체외진단의료기기 제조 및 품질관리 기준」 개정안 행정예고 — 혁신의료기기 등 IVD에 GMP 우선심사 신설, KGMP·MDSAP 동시심사 근거 마련, 의견 12/22까지 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44340",
+     "section": "규제·인허가·정책",
      "importance": null
     },
     {
-     "date": "2026-12-03",
-     "title": "혈장 GFAP가 높을수록 기억 저하·임상 진행이 빨라(HR 1.27) — 사전 계획한 CSF GFAP·sTREM2는 기억 저하와 무관, ADNI 최대 1,254명 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369339v1",
-     "section": "진단·영상 연구",
+     "date": "2026-12-02",
+     "title": "식약처, 「의료기기법 시행령」 개정안 입법예고(11/30~2027-01-11) — 명백한 불법 온라인 광고는 판매 화면으로 소비자에 고지, 자료제출 불응 과태료 1차 250만원부터 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50551",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "대웅제약, 경도인지장애 디지털치료기기 '코그테라'와 의약품을 결합한 '디지털융합의약품' 개발 추진 — 식약처장 참석 민관 간담회서 허가·심사 기준 논의 (청년의사)",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045043",
+     "section": "시장·투자",
      "importance": "medium"
     },
     {
      "date": "2026-12-01",
-     "title": "기저전뇌 콜린성 위축을 가장 일관되게 앞당기는 병리는 타우 — MRI 2,968명, CSF p-tau181 1 SD당 연 1.47mm³ 추가 위축, α-시누클레인·TDP-43은 기저 부피와만 연관 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369228v1",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-29",
-     "title": "MRI 청반(LC) 무결성 저하, 전임상 AD에서 기억력 '개인 내 변동성' 증가와 연관 (Alzheimer's & Dementia: DADM)",
-     "url": "https://doi.org/10.1002/dad2.70528",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "타우 PET [18F]MK6240 동적 촬영의 상대 추적자 전달률(R1)을 뇌 관류 지표로 — 116명, R1이 타우 진행 순서를 따라 낮아지고 타우 부담과 음의 상관(|rs| 0.25~0.42), 위축과는 거의 무관 (EJNMMI)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43102606/",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "마이네르트 기저핵(NBM) 위축과 글림프 기능저하(DTI-ALPS)가 상호작용해 내측두엽 타우와 연관 — 아밀로이드·타우 PET/MR 114명, 해마곁이랑 타우가 NBM–MoCA 연관의 27.9% 매개 (EJNMMI)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43102569/",
-     "section": "진단·영상 연구",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "[CTAD 2026] J&J 타우 항체 포스디네맙 2b상 'AuTonomy' 해부 — CSF p-tau217을 90% 낮췄지만 임상 효과 없어, '체액 바이오마커=대리지표' 등식에 경고 (Alzforum)",
-     "url": "https://www.alzforum.org/news/conference-coverage/biomarker-reckoning-why-did-posdinemab-take-down-p-tau-not-ad",
-     "section": "주요 언론",
+     "title": "식약처, 「의료기기 소프트웨어 구성요소 명세서(SBOM) 분석 및 평가 고려사항」 민원인 안내서 제정(안내서-1565-01) — SaMD의 오픈소스·라이브러리 SBOM 작성(SPDX·CycloneDX)과 CVE·VEX 기반 취약점 평가 방법 제시 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16026",
+     "section": "규제·인허가·정책",
      "importance": "medium"
     }
    ]
@@ -2968,9 +2968,9 @@
    "rank": 17,
    "keyword": "Centiloid",
    "count": 31,
-   "prev_rank": 16,
-   "delta": 1,
-   "state": "down",
+   "prev_rank": 17,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-16",
@@ -3151,382 +3151,204 @@
   },
   {
    "rank": 18,
-   "keyword": "식약처",
+   "keyword": "타우 PET",
    "count": 30,
-   "prev_rank": 19,
-   "delta": 1,
-   "state": "up",
-   "items": [
-    {
-     "date": "2026-12-18",
-     "title": "한국로슈진단 간세포암 위험도 알고리즘 'GAAD' 출시 — 회사 '디지털의료제품법에 따라 국내 처음 허가받은 체외진단 디지털의료기기', 혈액지표 2종+나이·성별로 0~10점 산출(2.57점 초과 양성) (메디칼타임즈)",
-     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172592",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-18",
-     "title": "의료 AI 품질 평가 국제표준 ISO/IEC 25058 개발 진행 — 측정항목 448개(SQuaRE 기반 201개+AI 특화 247개), 의료영상 판독 AI 진단 성능 등 의료 사례 반영; KTL, ISO/IEC JTC 1 SC 42 총회 결과 공유 (라포르시안)",
-     "url": "https://www.rapportian.com/news/articleView.html?idxno=243791",
-     "section": "규제·인허가·정책",
-     "importance": null
-    },
-    {
-     "date": "2026-12-18",
-     "title": "의료기기 변경허가 '네거티브제' 법안 발의 — 안전성·유효성에 영향을 주는 중대 변경만 식약처가 심사하고 나머지는 업체가 자체 평가·기록, 변경허가 처리기간 기술문서 75일·임상자료 163일 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045595",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-17",
-     "title": "보사연 'AI 중심병원 지정·운영 방안' 보고서 — 의료AI 도입 법적 리스크를 줄이려 복지부·식약처·개보위 '보건의료 AI 법제 사전심사위원회' 신설(30~60일 내 회신, 따르면 행정처분 면책·감경), 공공의료 AI 실증엔 피해보상기금 제안 (데일리메디)",
-     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943679",
-     "section": "규제·인허가·정책",
-     "importance": null
-    },
-    {
-     "date": "2026-12-16",
-     "title": "식약처 평가원, '혁신제품 사전상담 통합포털(With-U HUB)' 12/16 시범운영 — 개발단계별 로드맵·분야·질환별 가이드라인·사전상담 자가진단·해외 규제정보를 한곳에, 2027-01-15까지 의견수렴 후 1월 말 정식운영 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50610",
-     "section": "규제·인허가·정책",
-     "importance": null
-    },
-    {
-     "date": "2026-12-15",
-     "title": "英 MHRA, AI 의료기기 '사전 변경관리계획(PCCP)' 지침안 의견수렴 — 개별 변경 대신 '허용 변경 범위(envelope)'를 사전 승인, 의견 2027-02-12까지; 12/14엔 美·加·濠 승인 기기 '신뢰(reliance) 경로' 담은 의료기기 규정 개정안 의회 제출 (MHRA)",
-     "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "title": "[후속] 한국릴리 '키썬라' 국내 출시 채비 — 지난해 11월 신경과학 사업부(BU) 신설, 5월 PM·10월 서울·경기 병원영업 인력 채용(BU 인력은 한 자릿수), '연내 허가 심사 결과 기대' (더바이오)",
-     "url": "https://www.thebionews.net/news/articleView.html?idxno=31384",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-14",
-     "title": "생보사 치매보험 광고에 '레켐비' 품목명 등장 — 한화생명 '레켐비 처방 1년 새 167건→4,362건' 내세워 판매, 제약업계·제약바이오협회 '전문약 대중광고 금지 위반 소지' vs 식약처 '단순 노출은 광고로 보기 어려워' (소비자가 만드는 신문)",
-     "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770212",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-13",
-     "title": "식약처, 「인공지능(AI)을 활용한 의약품 개발 시 고려사항」 민원인 안내서 제정 — 임상시험 등에 쓰는 AI 산출물을 '모델 영향×결정의 결과'로 위험도 3단계 평가, 제3자 모델도 같은 신뢰성 요건 적용 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16047",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-13",
-     "title": "큐어버스, 글로벌 CRO 노보텍과 경구 Nrf2 활성제 'CV-01' 국내 2상 계약 — 조기 AD 약 140명·48주, 2027년 IND 제출·첫 환자 등록 목표 (와우테일·바이오스펙테이터)",
-     "url": "https://wowtale.net/2026/12/07/269161/",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-13",
-     "title": "안저사진 한 장으로 치매·MCI 위험 선별하는 AI '미리봄' — 디멘필, KTL 검증 AUROC 0.869·민감도 83.3%, 내년 부산대·연세대병원 확증임상 후 품목허가 목표 (이코노미스트)",
-     "url": "https://economist.co.kr/article/view/ecn202612080017",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-12",
-     "title": "식약처, 「체외진단의료기기 허가·신고·심사 등에 관한 규정」 개정·시행 — WHO-PQ 임상적 성능시험자료 국내 허가자료로 인정, 임상자료 미비로 반려된 민원 재신청 시 해당 자료만 신속 검토 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50594",
-     "section": "규제·인허가·정책",
-     "importance": null
-    },
-    {
-     "date": "2026-12-11",
-     "title": "제이엘케이, 알츠하이머 치료제 '투약 환자 선별·부작용(ARIA) 모니터링' AI 의료영상 국내 특허 등록 — 뇌졸중 중심에서 항아밀로이드 치료 관리 시장으로 확장, 뇌 MRI 정량 SW 'TRACEGENT-AD'와 결합 추진 (한국경제)",
-     "url": "https://www.hankyung.com/article/202612113477i",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "식약처, 2등급 의료기기 '기술문서 심사+인증' 일괄 신청 허용 고시 개정안 행정예고 — 의료기기안전정보원에 인증 신청 시 동시 처리, 의견 12/18까지 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44342",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "「의료기기법 시행규칙」 개정 12/10 시행 — 허가 전 사전검토에 '의료기기 해당 여부·등급분류' 추가, AI로 만든 가짜 의사·약사 추천 광고는 1차 판매정지 15일 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50592",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "식약처, 「식품의약품안전처와 그 소속기관 직제 시행규칙」 개정안 입법예고 — 식약평가원 의료기기심사부 '의료인공지능소프트웨어과' 평가기간을 2027년 12월 31일까지 1년 연장, 의료제품 허가·심사 정원 23→27명, 의견 12/17까지 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44345",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "[후속] 디지털헬스케어법 12/10 입법공청회 '취소 확정' — 국민의힘이 임신중지약 허가 긴급 현안질의를 상임위 협조 조건으로 내걸어, 올해 마지막 복지위 법안소위도 무산될 가능성 (데일리팜)",
-     "url": "https://www.dailypharm.com/user/news/345547",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "국내 AI 의료기기 허가 2023년 64건→지난해 153건으로 2.4배 늘었지만, 주요 의료AI 9개사 중 올해 매출 1,000억원을 넘길 곳은 루닛·씨어스 2곳뿐 — 유진투자증권 '영상진단은 해외매출 비중·보험수가 확보가 관건' (메디파나뉴스)",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=423579",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "식약처 2027년 예산 8,850억원 확정 — 'AI 기반 의료기기 허가·심사 보조시스템' 정보화전략계획(ISP) 6억원 신규, 국회 심사에서 '디지털의료제품 글로벌 규제체계 갭분석·국제 가이드라인' 6억원 증액 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50573",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "식약처, 「체외진단의료기기 제조 및 품질관리 기준」 개정안 행정예고 — 혁신의료기기 등 IVD에 GMP 우선심사 신설, KGMP·MDSAP 동시심사 근거 마련, 의견 12/22까지 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44340",
-     "section": "규제·인허가·정책",
-     "importance": null
-    },
-    {
-     "date": "2026-12-02",
-     "title": "식약처, 「의료기기법 시행령」 개정안 입법예고(11/30~2027-01-11) — 명백한 불법 온라인 광고는 판매 화면으로 소비자에 고지, 자료제출 불응 과태료 1차 250만원부터 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50551",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "대웅제약, 경도인지장애 디지털치료기기 '코그테라'와 의약품을 결합한 '디지털융합의약품' 개발 추진 — 식약처장 참석 민관 간담회서 허가·심사 기준 논의 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045043",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "식약처, 「의료기기 소프트웨어 구성요소 명세서(SBOM) 분석 및 평가 고려사항」 민원인 안내서 제정(안내서-1565-01) — SaMD의 오픈소스·라이브러리 SBOM 작성(SPDX·CycloneDX)과 CVE·VEX 기반 취약점 평가 방법 제시 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16026",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "우즈베키스탄, 식약처를 의료제품 '공식 참조기관'으로 확인 — 식약처 허가 의료기기는 현지 심사 60~120일→15일 이내, 시험검사·제조소 실사 면제 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50553",
-     "section": "규제·인허가·정책",
-     "importance": null
-    },
-    {
-     "date": "2026-11-27",
-     "title": "식약처, 「초기 알츠하이머병 치료제의 임상시험 시 고려사항」 민원인 안내서 제정 — 아밀로이드 PET 센틸로이드 정량·혈액 p-tau217 활용 명시, 항아밀로이드 항체 임상엔 일정 기반 정기 뇌 MRI로 ARIA 감시·병변 정량 권고 (식품의약품안전처)",
-     "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16006",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    }
-   ]
-  },
-  {
-   "rank": 19,
-   "keyword": "정책",
-   "count": 29,
-   "prev_rank": 17,
+   "prev_rank": 16,
    "delta": 2,
    "state": "down",
    "items": [
     {
      "date": "2026-12-18",
-     "title": "과기정통부 'AI기본법 제도개선 방안' 공청회 — 진단 등에 고영향 AI를 쓰는 병원을 '운용자'로 정해 환자 고지·사람의 관리·감독 의무 신설, 개발사와 서비스사는 역할별 의무만, 출시 전 실증 특례 (과학기술정보통신부)",
-     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188116",
-     "section": "규제·인허가·정책",
+     "title": "디지털 시계그리기(DCTclock) '공간추론'만 선택적으로 낮은 인지정상 노인, 아밀로이드 부담이 더 커 — 하버드 노화뇌연구 192명, 대조군 대비 β 0.203 (Alzheimer's & Dementia: DADM)",
+     "url": "https://doi.org/10.1002/dad2.70558",
+     "section": "진단·영상 연구",
      "importance": "medium"
     },
     {
      "date": "2026-12-17",
-     "title": "국가바이오혁신위 2차 전체회의, 바이오 규제개선 16건 의결 — 'AI 기반 혁신의료기술 수가 적용 기준 완화'를 검토 후 추진과제로, 혁신의료기술 임시등재 사용량 보고는 2027년부터 심평원 청구자료로 일원화; 2030년까지 영상 포함 바이오데이터 통합플랫폼 구축 (관계부처 합동)",
-     "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188100",
-     "section": "규제·인허가·정책",
+     "title": "비전형 AD에서 영역별 타우 PET 양성 기준 — 65개 영역 P95 SUVR 컷오프로 AUROC 0.90 초과, '양성 영역 3개 초과'가 시각판독과 일치 (Journal of Alzheimer's Disease)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43196253/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "타우 PET '공간 확산도(TSE)' 지표로 MK6240·플로르타우시피르 정면 비교 — 682명, MK6240이 더 낮은 아밀로이드(MTL 26 vs 45 CL)에서 타우 검출, 두 추적자 수치는 직접 호환 안 돼 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43189070/",
+     "section": "진단·영상 연구",
      "importance": "high"
     },
     {
      "date": "2026-12-16",
-     "title": "복지부, 2026년 보건의료데이터 정책심의위원회 개최 — 위원회 논의 범위를 '의료 AI 정책·제도'까지 확대, AI 기본의료 전략 공유·AI 지역의료 수요예측·재난대응 R&D 보고 (보건복지부)",
-     "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492944",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
+     "title": "전임상 AD 3년 진행 예측, MRI 특징은 보탬 없고 내후각피질 타우 PET만 순위 개선 — A4 아밀로이드 양성 1,059명, 타우 추가 시 C-index 0.714→0.775 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370358v1",
+     "section": "진단·영상 연구",
+     "importance": "high"
     },
     {
      "date": "2026-12-16",
-     "title": "전 복지부 과장 '의료 AI, 행위별 수가 대신 임상 성과 기반 기관 단위 보상으로 갈 것' — 복지부 내부 논의 착수, 내년 중 방안 예상 (의학신문)",
-     "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018977",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-16",
-     "title": "[현장] 서울대 건강·돌봄 AI 심포지엄 — 복지부, 2027년까지 고령자 400가구·시설 2곳 AI 돌봄 실증 후 2028년 확대; 건보연구원 '효과 검증된 기술은 장기요양 급여로 성과 보상해야' (히트뉴스)",
-     "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81729",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "title": "美 초당파정책센터(BPC), FDA 임상 AI 감독 현대화 권고 10개 — 2023.1~2026.6 AI 허가 977건 중 PCCP 포함은 62건(약 6%), 조건부·기한부 허가와 실사용 성능 데이터 수집 권한 부여 촉구 (Bipartisan Policy Center)",
-     "url": "https://bipartisanpolicy.org/report/modernizing-fda-oversight-of-clinical-ai/",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "title": "복지부, 건정심 산하 '의료행위 재평가 및 재분류 추진단' 12/15 출범 — 건보 등재 의료행위 8,551개 사후관리, NECA 의료기술재평가 권고수준에 따라 수가·급여기준 조정·목록 삭제까지 연계; 12월 말부터 재평가·재분류 수요조사 (보건복지부)",
-     "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492923",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-13",
-     "title": "치매 예방을 어린 시절 학교 교육부터 — 뇌 건강 교육을 교과과정에 넣는 것의 과학·윤리·형평성 쟁점 검토 (Lancet Healthy Longevity, Personal View)",
-     "url": "https://doi.org/10.1016/j.lanhl.2026.100957",
+     "title": "PSEN1 E280A 변이 보인자는 증상 전부터 이야기 기억을 1~7일에 걸쳐 더 빨리 잊어 — 망각 정도는 내후각 타우 PET와 가장 강하게 연관 (Journal of Alzheimer's Disease)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43191033/",
      "section": "치매 전분야 연구",
      "importance": null
     },
     {
-     "date": "2026-12-13",
-     "title": "[후속] 복지부, '의료AI 평가 하세월' 보도에 설명자료 — 의료 AI '동일·유사 기술 판단기준' 담은 평가기준 마련하고 신의료기술평가 제도 전반 개선방안도 추진 (보건복지부·정책브리핑)",
-     "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977805",
-     "section": "규제·인허가·정책",
-     "importance": "high"
+     "date": "2026-12-15",
+     "title": "기저 아밀로이드·타우 PET의 공간 패턴만으로 치매 전환 시점을 예측하는 그래프 확산 모델 — ADNI서 지역 Cox 기준과 대등, 재학습 없이 NACC로 전이 (arXiv 프리프린트)",
+     "url": "https://arxiv.org/abs/2612.18360",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "고수라네맙 2상 TANGO의 MK-6240 타우 PET 사후분석 — 357명, 육안판독(91%)·정량 역치(85%) 타우 양성군이 18개월간 타우 축적·임상 악화 더 커, PET 기반 Braak V/VI 단계(54%)가 진행 폭 최대 (Brain Communications)",
+     "url": "https://doi.org/10.1093/braincomms/fcag380",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "혈장 p-tau217이 '회색지대'로 나와도 CSF 추가검사는 PET 판정 정확도를 유의하게 높이지 못해 — ADNI 283명, 아밀로이드 NRI 0.01~0.10, 타우 NRI -0.09~0.08 (Alzheimer's Research & Therapy)",
+     "url": "https://doi.org/10.1186/s13195-026-02270-7",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "보이저, 항타우 항체 VY7523 개발 중단 — 1/2상 56명에서 CSF MTBR-tau는 70% 넘게 줄었지만 타우 PET 축적은 늦추지 못해, 주가 약 19% 하락 (BioSpace)",
+     "url": "https://www.biospace.com/drug-development/voyager-drops-alzheimers-asset-after-failing-to-slow-tau-accumulation-in-early-stage-trial",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "[CTAD 2026] 타우 PET 추적자 4종 직접 비교 — 132명에서 MK-6240(Tauklarify)이 가장 낮은 아밀로이드 수준(초기 영역 56.6 센틸로이드)에서 타우 양성, 플로르타우시피르 76.6·PI-2620 85.6·RO948 81.6 (Alzforum)",
+     "url": "https://www.alzforum.org/news/conference-coverage/head-head-tauklarify-flags-tau-first",
+     "section": "주요 언론",
+     "importance": "medium"
     },
     {
      "date": "2026-12-10",
-     "title": "[후속] 12/8 국회 알츠하이머 진단 토론회 추가 수치 — 치매안심센터 선별검사 528만건 중 인지저하 83.1만명, 후속 정밀검사는 70.4%뿐; 혈액검사 양성 전원 아밀로이드 PET 시 연 2,723억원 추산 (매경헬스)",
-     "url": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81206",
-     "section": "주요 언론",
+     "title": "MRI 피질 두께를 혈장 바이오마커에 더하면 인지정상인의 초기 타우 검출이 향상 — 내측두엽 타우 AUC 0.56→0.82, 아밀로이드 검출엔 추가 이득 미미 (AJNR)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43161038/",
+     "section": "진단·영상 연구",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "호주 치매 네트워크(ADNeT) 임상시험 준비 코호트 첫 1,200명 특성 공개 — 전원 MRI·아밀로이드 PET, APOE ε4 보유 52.5%, 24.2%(290명)를 치료제 시험에 의뢰 (Internal Medicine Journal)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43144964/",
+     "section": "진단·영상 연구",
      "importance": "medium"
     },
     {
      "date": "2026-12-08",
-     "title": "레켐비 국내 도입 2년, 누적 투약 약 6,000명으로 치료 적격 추정 50만~77만명의 1% 수준·투여기관 123곳 — 혈액 바이오마커 100만건 시행 시 치료 적격자 약 5만명 늘어 18개월 투약비 1.2조~1.8조원 증가 추산 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045294",
-     "section": "시장·투자",
+     "title": "인지정상 노인의 '물체 기억 변별' 과제 성적이 신피질 타우(Braak 4 이상)를 반영 — [18F]MK6240 PET 90명, 표준 신경심리검사에 더하면 예측모형 적합도 유의 개선 (Alzheimer's Research & Therapy)",
+     "url": "https://doi.org/10.1186/s13195-026-02277-0",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "'타우는 뇌 연결망 따라 퍼진다' 가설의 인간 타우 PET 근거 재검토 — 38편 중 종단 26편, 기저 타우·공간 대안 보정한 완전 통제 독립 검증은 없어 '보편적 네트워크 효과' 미확립 (EJNMMI)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43142409/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "레카네맙 6개월 실사용 81명에서 타우 PET·rs-fMRI 종단 추적 — 아밀로이드·내측측두 타우·혈장 p-tau217 감소, 우측 해마 fALFF 저하·쐐기앞소엽 증가 (Journal of Neurology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43142461/",
+     "section": "진단·영상 연구",
      "importance": "high"
     },
     {
      "date": "2026-12-05",
-     "title": "복지부 「제3차 공공보건의료 기본계획(2026~2030)」 의결 — 공공의료 AX 3단계 로드맵: 상용 AI 진료시스템 지원 → '공공의료 AI 고속도로' 플랫폼 → AI 내재화 (보건복지부)",
-     "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492800",
-     "section": "규제·인허가·정책",
+     "title": "다운증후군 AD 연속선의 타우 PET(PI-2620) — 94명, 측두 메타ROI SUVR 기준값이 무증상·유증상 구분 민감도·특이도 모두 80% 이상 (Alzheimer's & Dementia)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43132739/",
+     "section": "진단·영상 연구",
      "importance": "medium"
     },
     {
-     "date": "2026-12-05",
-     "title": "[HIF 2026] 치매학회·복지부·로슈진단 오픈토크 — \"레켐비 연 4,500만~5,000만원에 치료 전후 MRI도 비급여, MRI·상담부터 단계적 급여를\"; 로슈 혈액 pTau217 검사는 국내 '조만간 허가 신청' (조선비즈)",
-     "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/XFMJQN35F5EQLIHLXNU4AJKCEM/",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "의료AI 기업 61곳, 복지부 '의료 AI 건보 정식등재 방안'에 5대 원칙 공동성명 — 기존 의료기술과 같은 기준의 가치평가, 유지보수·보안 비용 반영한 원가 이상 보상, 병원 AI 도입 비용의 수가 반영 요구 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045100",
-     "section": "규제·인허가·정책",
+     "date": "2026-12-04",
+     "title": "타우 PET의 좌우 '비대칭' 표현형, 대칭형보다 MoCA 저하와 타우 축적이 빨라 — 상하이 212명 발견·ADNI 181명 검증, 아밀로이드 비대칭·피질두께와 연동 (European Journal of Nuclear Medicine and Molecular Imaging)",
+     "url": "https://doi.org/10.1007/s00259-026-08318-y",
+     "section": "진단·영상 연구",
      "importance": "high"
     },
     {
-     "date": "2026-12-03",
-     "title": "[후속] 치매국가책임제 9년 심층분석 — 치매안심병원은 전국 33곳(민간요양병원 1,206곳 중 2곳), 공립요양병원 치매병동 기능보강 예산 집행률은 2025년 4.5%; 2027년 치매 연계예산 9,069억원 중 70.6%는 노인맞춤돌봄 (디멘시아뉴스)",
-     "url": "https://www.dementianews.co.kr/news/articleView.html?idxno=11299",
+     "date": "2026-12-04",
+     "title": "플로르타우시피르 타우 PET 시각판독으로 '후기 단계 분포' 환자 선별 — 4가지 판독법 모두 76주 iADRS·CDR-SB 악화가 더 빨라(p<0.001), TRAILBLAZER-ALZ 2 위약군 (NeuroImage: Clinical)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43131596/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "[후속][CTAD 2026] 바이오젠 항타우 ASO 디라너센 CELIA 2상 세부 — 96주 용량별 CDR-SB 비보정 p값 0.01·0.07·0.06, 세 용량군 합산 시 0.77점 이득(p=0.012)이라는 외부 전문가 분석도 (Alzforum)",
+     "url": "https://www.alzforum.org/news/conference-coverage/more-data-roll-out-biogens-diranersen",
      "section": "주요 언론",
      "importance": null
     },
     {
-     "date": "2026-12-02",
-     "title": "[후속] 디지털헬스케어법, 12/1 복지위 법안소위에서 정부대안으로 수정의결 — 사망자 의료정보 가명처리 특례 신설, 진단명·질병위험 기반 마케팅과 계열·모자회사 제공 금지, 규제샌드박스 특례는 제외 (약사공론)",
-     "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=549686",
-     "section": "규제·인허가·정책",
-     "importance": "high"
+     "date": "2026-12-03",
+     "title": "혈장 GFAP가 높을수록 기억 저하·임상 진행이 빨라(HR 1.27) — 사전 계획한 CSF GFAP·sTREM2는 기억 저하와 무관, ADNI 최대 1,254명 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369339v1",
+     "section": "진단·영상 연구",
+     "importance": "medium"
     },
     {
      "date": "2026-12-01",
-     "title": "복지부, 의료데이터 중심병원 3기 'AI 검증 지원'으로 전환 — 의료AI 데이터 바우처 8→40개 과제, 실제 진료환경 성능검증 '의료AI 테스트베드' 22개 과제 신설 (보건복지부)",
-     "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492736",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "치매 바이오마커의 전문 진료 현장 도입 장애·촉진요인 스코핑 리뷰 — 3,744편 중 30편 포함, 타당성·접근성 논의는 많지만 실제 진료 흐름 통합 실증연구는 부족 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43099803/",
+     "title": "기저전뇌 콜린성 위축을 가장 일관되게 앞당기는 병리는 타우 — MRI 2,968명, CSF p-tau181 1 SD당 연 1.47mm³ 추가 위축, α-시누클레인·TDP-43은 기저 부피와만 연관 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369228v1",
      "section": "진단·영상 연구",
-     "importance": null
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-29",
+     "title": "MRI 청반(LC) 무결성 저하, 전임상 AD에서 기억력 '개인 내 변동성' 증가와 연관 (Alzheimer's & Dementia: DADM)",
+     "url": "https://doi.org/10.1002/dad2.70528",
+     "section": "진단·영상 연구",
+     "importance": "medium"
     },
     {
      "date": "2026-11-28",
-     "title": "복지부 비급여관리정책협의체, 2027년 비급여 보고항목을 1,723개로 확대 — 추가 대상에 '평가유예 포함 일부 신의료기술', 가격 공개항목은 896개로 (보건복지부)",
-     "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492680",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
+     "title": "타우 PET [18F]MK6240 동적 촬영의 상대 추적자 전달률(R1)을 뇌 관류 지표로 — 116명, R1이 타우 진행 순서를 따라 낮아지고 타우 부담과 음의 상관(|rs| 0.25~0.42), 위축과는 거의 무관 (EJNMMI)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43102606/",
+     "section": "진단·영상 연구",
+     "importance": "high"
     },
     {
-     "date": "2026-11-26",
-     "title": "국회 '보험금청구권신탁' 토론회 — 사망보험금에 한정된 신탁 대상을 치매·장기간병보험금으로 넓히고 계약자 본인을 수익자로 지정하자는 제안, 요양법인 등 전문기관 위탁도 논의 (한국보험신문)",
-     "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94068",
+     "date": "2026-11-28",
+     "title": "마이네르트 기저핵(NBM) 위축과 글림프 기능저하(DTI-ALPS)가 상호작용해 내측두엽 타우와 연관 — 아밀로이드·타우 PET/MR 114명, 해마곁이랑 타우가 NBM–MoCA 연관의 27.9% 매개 (EJNMMI)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43102569/",
+     "section": "진단·영상 연구",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "[CTAD 2026] J&J 타우 항체 포스디네맙 2b상 'AuTonomy' 해부 — CSF p-tau217을 90% 낮췄지만 임상 효과 없어, '체액 바이오마커=대리지표' 등식에 경고 (Alzforum)",
+     "url": "https://www.alzforum.org/news/conference-coverage/biomarker-reckoning-why-did-posdinemab-take-down-p-tau-not-ad",
      "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-25",
-     "title": "보건산업진흥원 'R&D 혁신 오픈포럼' — 의료AI를 8개 기능으로 나누고 위험도·자율성에 따라 국가 R&D 과제에 요구하는 근거 수준을 달리하자는 제안 (데일리메디)",
-     "url": "https://dailymedi.com/news/news_view.php?wr_id=942944",
-     "section": "규제·인허가·정책",
-     "importance": null
-    },
-    {
-     "date": "2026-11-25",
-     "title": "[초고령사회의 민낯] 중증 치매 환자는 신분증을 잃어버리면 재발급 불가 — 본인 의사 확인 요건 탓에 3~6개월 걸리는 후견 심판 안내, 처방전 대리수령도 막혀 (미디어원)",
-     "url": "https://media1.or.kr/2026/11/dementia-id-card-medical-access-korea/",
-     "section": "주요 언론",
-     "importance": null
-    },
-    {
-     "date": "2026-11-24",
-     "title": "[후속] 국회예산정책처 치매사업 평가 세부 수치 — 치매안심센터 선별검사에서 인지저하가 나온 83만1,009명 중 진단검사 수검률 70.4%, 서울 94.5% vs 대구 40.9%, 경도인지장애 등록률 5.1% (연합뉴스)",
-     "url": "https://www.yna.co.kr/view/AKR20261120153500530",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "전남광주 치매 공공후견인 125명 양성했지만 활동은 9명 — 22개 시군 중 19곳 실적 0건, 예산은 집행 (뉴스1)",
-     "url": "https://www.news1.kr/local/gwangju-jeonnam/6363078",
-     "section": "주요 언론",
-     "importance": null
-    },
-    {
-     "date": "2026-11-20",
-     "title": "복지부 보험급여과장 '영상 수가 원가 대비 194% 과보상'…수가 조정 주기 5~10년→2년, 의료기기·치료재료 가치기반 보상 개선안 내년 상반기 — 11월 말~12월 초 '의료행위 재평가·재분류 추진단' 발족 (약업신문)",
-     "url": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=335491",
-     "section": "규제·인허가·정책",
      "importance": "medium"
     }
    ]
   },
   {
-   "rank": 20,
+   "rank": 19,
    "keyword": "예방",
-   "count": 28,
+   "count": 27,
    "prev_rank": 20,
-   "delta": 0,
-   "state": "same",
+   "delta": 1,
+   "state": "up",
    "items": [
+    {
+     "date": "2026-12-19",
+     "title": "英 NIHR 등 4개국, 다국가 치매 임상시험에 2,850만 파운드 제안 — 혈관성·루이소체·전측두엽·조발성 치매 대상 3~5건, 최대 5년, 2027년 1월 공모 (National Health Executive)",
+     "url": "https://www.nationalhealthexecutive.com/articles/nihr-announces-proposed-ps285m-international-dementia-research-initiative",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-18",
      "title": "마음챙김 기반 혈압 감소 프로그램(MB-BP), 치매 위험지수 LIBRA 감소 경향(p=0.098)만 — 201명 RCT 2차 분석, 수축기 혈압·우울·좌식행동은 유의 개선 (J Alzheimer's Disease)",
@@ -3694,12 +3516,190 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43050640/",
      "section": "치매 전분야 연구",
      "importance": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "keyword": "임상시험",
+   "count": 27,
+   "prev_rank": null,
+   "delta": null,
+   "state": "new",
+   "items": [
+    {
+     "date": "2026-12-19",
+     "title": "치매 환자 비약물 수면 중재 메타분석 — 29편, 수면장애척도(SDI) SMD −0.27·입면 후 각성시간 SMD −0.26으로 효과 '작음', 총수면시간·수면효율·돌봄 부담은 유의한 차이 없어 (JAMDA)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43205051/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
     },
     {
-     "date": "2026-11-19",
-     "title": "치매 예방 다영역 중재 RCT 27편 메타분석 — 2만751명, 위험점수 SMD −0.11·인지 복합점수 +0.12로 작지만 유의, 운동·영양·인지훈련·사회참여 4요소 병합 시 더 커 (Alzheimer's & Dementia)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43046606/",
+     "date": "2026-12-19",
+     "title": "식약처 평가원, 「의료기기 실사용증거(RWE) 적용 가이드라인」 3차 개정안 의견조회 — RWE 적용범위 확대, 허가받은 범위 내 '사용목적(적응증) 세분화·구체화'에 RWE 인정 예시 9건 추가, 심평원·건보공단·CDM 등 국내 RWD 출처 구체화 (KHIDI 의료기기산업 종합정보시스템)",
+     "url": "https://www.khidi.or.kr/board/view?linkId=48958295&menuId=MENU01502",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-19",
+     "title": "英 NIHR 등 4개국, 다국가 치매 임상시험에 2,850만 파운드 제안 — 혈관성·루이소체·전측두엽·조발성 치매 대상 3~5건, 최대 5년, 2027년 1월 공모 (National Health Executive)",
+     "url": "https://www.nationalhealthexecutive.com/articles/nihr-announces-proposed-ps285m-international-dementia-research-initiative",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "영국 AstronauTx, 깊은 비렘수면을 늘리는 경구 후보 ATX1225 첫 인체시험 승인(MHRA) — 경도인지장애·초기 AD 겨냥, 2027년 초 첫 투여; 2023년 시리즈A 4,800만 파운드 (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422366/0/en/astronautx-receives-clinical-trial-authorisation-for-first-in-human-phase-1-trial-of-atx1225.html",
+     "section": "시장·투자",
+     "importance": null
+    },
+    {
+     "date": "2026-12-15",
+     "title": "문맹 성인에게 6개월 문해교육을 하자 실행기능이 개선됐지만 일화기억은 대조군과 차이 없어 — 브라질 PROAME 비무작위 대조시험 108명, fMRI 해마 연결성 변화, NfL 변화 없음 (Alzheimer's & Dementia: TRCI)",
+     "url": "https://doi.org/10.1002/trc2.70353",
      "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "헌팅턴병 유전자치료제 AMT-130(ifezuntirgene inilparvovec) 3년 통합분석 — 고용량군 cUHDRS 악화가 외부대조 대비 1.14점 적어(p=0.0033), 3상 RCT 계획 (Lancet Neurology)",
+     "url": "https://doi.org/10.1016/S1474-4422(26)00427-8",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-13",
+     "title": "식약처, 「인공지능(AI)을 활용한 의약품 개발 시 고려사항」 민원인 안내서 제정 — 임상시험 등에 쓰는 AI 산출물을 '모델 영향×결정의 결과'로 위험도 3단계 평가, 제3자 모델도 같은 신뢰성 요건 적용 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16047",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "고수라네맙 2상 TANGO의 MK-6240 타우 PET 사후분석 — 357명, 육안판독(91%)·정량 역치(85%) 타우 양성군이 18개월간 타우 축적·임상 악화 더 커, PET 기반 Braak V/VI 단계(54%)가 진행 폭 최대 (Brain Communications)",
+     "url": "https://doi.org/10.1093/braincomms/fcag380",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "일상 임상자료로 인지장애를 찾을 때 단순 선형모델이 AutoML·표형 파운데이션 모델과 대등 — NHANES 60세 이상 3,014명, 균형정확도 TabPFN 0.763·로지스틱 회귀 0.761 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-11",
+     "title": "디지털 인지검사 2종을 MoCA·MMSE와 7만7,621명에서 비교 — 과제형 BCAT는 MCI 검출에서 MoCA·CMMS와 대등, 뇌 용적과도 상관 (npj Digital Medicine)",
+     "url": "https://doi.org/10.1038/s41746-026-03518-0",
+     "section": "진단·영상 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-10",
+     "title": "[후속] 평가유예 AI '바이탈케어' 정식 신의료기술평가 결과 이달 중 나올 듯 — 평가유예는 3/5 종료, 에이아이트릭스는 NECA 제출 임상보고서(결측치 보정 명시)를 공개하며 '19종 실측' 해석 반박 (메디칼타임즈)",
+     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172490",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "호주 치매 네트워크(ADNeT) 임상시험 준비 코호트 첫 1,200명 특성 공개 — 전원 MRI·아밀로이드 PET, APOE ε4 보유 52.5%, 24.2%(290명)를 치료제 시험에 의뢰 (Internal Medicine Journal)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43144964/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-07",
+     "title": "휴대폰·태블릿 오디오 처리 소프트웨어 업데이트만으로 음성 기반 AD 지표에 '가짜 인지 변화'가 생긴다 — 3개 데이터셋 시뮬레이션, 개별 타이밍 지표가 실제 저하의 12~164%로 왜곡 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369480v1",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-07",
+     "title": "중국에서 과열된 경부 림프관-정맥 문합 '치매 수술', 서울아산병원도 114명 임상 진행 중 — 중국은 300개 넘는 병원이 연 2,000건 이상 하다 일반 진료 금지·임상연구로 제한 (중앙일보)",
+     "url": "https://www.joongang.co.kr/article/25484969",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "플로르타우시피르 타우 PET 시각판독으로 '후기 단계 분포' 환자 선별 — 4가지 판독법 모두 76주 iADRS·CDR-SB 악화가 더 빨라(p<0.001), TRAILBLAZER-ALZ 2 위약군 (NeuroImage: Clinical)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43131596/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "베링거인겔하임·게이츠벤처스 주도 EU 민관 컨소시엄 'TRANSFORM' 출범 — 총 4,080만 유로·5년, 비만·우울증·알츠하이머병의 공통 생물학(보상·동기·충동 조절)을 보는 진단 경계 횡단 바이오마커 발굴 (Pharmaceutical Technology)",
+     "url": "https://www.pharmaceutical-technology.com/news/boehringer-ingelheim-joins-research-consortium-unlocking-disease-links/",
+     "section": "시장·투자",
+     "importance": null
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Nature Medicine '2027년 의학을 바꿀 임상시험 11선'에 도나네맙 전임상 AD 예방시험 TRAILBLAZER-ALZ 3 — 혈액검사로 무증상 대상자를 모집하고 '증상 발현까지 시간'을 평가변수로 쓴 첫 사례로 꼽혀 (Nature Medicine)",
+     "url": "https://www.nature.com/articles/s41591-026-04791-y",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "레카네맙·도나네맙, 미국 약가로는 비용효과 없어 — ICER 각 73만6,400·75만8,000달러/QALY, 기준선 15만 달러의 약 5배 (Journal of Managed Care & Specialty Pharmacy)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43114784/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "독일 DIAN 참여자 40%는 자신의 가족성 AD 돌연변이 여부를 모른다 — 그중 70% 이상은 치료제가 있으면 유전자 검사를 재고 (Alzheimer's Research & Therapy)",
+     "url": "https://doi.org/10.1186/s13195-026-02263-6",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-01",
+     "title": "환자·보호자가 알츠하이머 치료에서 가장 원하는 결과는 '집에서 지내는 시간'과 고통스러운 증상 감소 — 201명 이산선택실험 (JAMA Network Open)",
+     "url": "https://doi.org/10.1001/jamanetworkopen.2026.46358",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-29",
+     "title": "MRI 청반(LC) 무결성 저하, 전임상 AD에서 기억력 '개인 내 변동성' 증가와 연관 (Alzheimer's & Dementia: DADM)",
+     "url": "https://doi.org/10.1002/dad2.70528",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-29",
+     "title": "영국 기억클리닉 의료진의 AD 혈액검사 도입 장벽 — 결과 해석·설명에 대한 자신감 부족 (Alzheimer's & Dementia: DADM)",
+     "url": "https://doi.org/10.1002/dad2.70552",
+     "section": "진단·영상 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-11-27",
+     "title": "식약처, 「초기 알츠하이머병 치료제의 임상시험 시 고려사항」 민원인 안내서 제정 — 아밀로이드 PET 센틸로이드 정량·혈액 p-tau217 활용 명시, 항아밀로이드 항체 임상엔 일정 기반 정기 뇌 MRI로 ARIA 감시·병변 정량 권고 (식품의약품안전처)",
+     "url": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16006",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-26",
+     "title": "부탄테탑 초기 파킨슨병 3상 523명, 1차 평가변수(MDS-UPDRS Part II) 실패 — 사후분석에서 아밀로이드 양성 PD-MCI·경도 치매군 인지 개선 신호 (npj Dementia)",
+     "url": "https://doi.org/10.1038/s44400-026-00148-x",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-23",
+     "title": "예테보리 임상검사실, 뇌척수액 뉴로그라닌 ELISA 임상용 검증 — 측정범위 38~1,200 ng/L, 아밀로이드 음성 기준 상한 390 ng/L (Clinical Chemistry and Laboratory Medicine)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43059210/",
+     "section": "진단·영상 연구",
      "importance": null
     }
    ]
@@ -3952,11 +3952,105 @@
   },
   {
    "rank": 3,
+   "keyword": "제이엘케이",
+   "count": 12,
+   "prev_rank": 4,
+   "delta": 1,
+   "state": "up",
+   "items": [
+    {
+     "date": "2026-12-19",
+     "title": "제이엘케이, 응급환자 이송·협진 플랫폼 'FASTRO' 개발 완료 — 뇌졸중 AI 솔루션 12종 연계, 조달청 혁신제품 과제(약 10억원)로 2028년 6월까지 유효성 검증·수가 근거 창출 (뉴시스)",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914497",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "[후속] 제이엘케이 김동민 대표, 주가 급락 직후 장내매수로 4만1,450주(주당 2,414원, 약 1억원) 취득 — 보통주 지분율 2.41%→2.57% (DART)",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000406",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "[후속] 제이엘케이, 일주일 새 주가 33% 하락에 투자주의종목 지정 — 매도 상위는 기관, 회사는 'KB자산운용 매도 아냐'; 2027년 JLK-DWI 유료 전환·日 C2 수가·美 CPT III 목표 (팜이데일리)",
+     "url": "https://pharm.edaily.co.kr/News/Read?newsId=02646966645679504",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-14",
+     "title": "[후속] 제이엘케이 주가 이틀 새 급락, 12/14 장중 52주 최저가 2,455원 — 회사 '국내외 주요 사업 차질 없다', 22개 의료기관 임상 실증·일본 공급·미국 판매로 2027년 매출 확대 원년 제시 (뉴시스)",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907655",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "제이엘케이, 의료영상 특화 멀티모달 LLM '주메드(JOOMED)'로 생성형 의료 AI 사업 확대 — 뇌 CT 관류영상 입력 토큰 약 87만→4,500개로 99% 이상 절감 (뉴스핌)",
+     "url": "https://www.newspim.com/news/view/20261207000450",
+     "section": "경쟁사 동향",
+     "importance": null
+    },
+    {
+     "date": "2026-12-11",
+     "title": "제이엘케이, 알츠하이머 치료제 '투약 환자 선별·부작용(ARIA) 모니터링' AI 의료영상 국내 특허 등록 — 뇌졸중 중심에서 항아밀로이드 치료 관리 시장으로 확장, 뇌 MRI 정량 SW 'TRACEGENT-AD'와 결합 추진 (한국경제)",
+     "url": "https://www.hankyung.com/article/202612113477i",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "의료AI 기업 61곳, 복지부 '의료 AI 건보 정식등재 방안'에 5대 원칙 공동성명 — 기존 의료기술과 같은 기준의 가치평가, 유지보수·보안 비용 반영한 원가 이상 보상, 병원 AI 도입 비용의 수가 반영 요구 (청년의사)",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045100",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "제이엘케이 김동민 대표, '제27회 소프트웨어 산업인의 날' 은탑산업훈장 수훈 — 뇌졸중 AI 개발·의료 SW 글로벌 경쟁력 강화 공로 (메디게이트뉴스)",
+     "url": "https://medigatenews.com/news/1812165503",
+     "section": "경쟁사 동향",
+     "importance": null
+    },
+    {
+     "date": "2026-12-01",
+     "title": "[후속] NECA '범용 AI 의료기술' 원탁회의 결과 — 의료AI 시범·정식 수가 '내년 중반' 윤곽, 같은 AI라도 기관 성과에 따라 보상 차등이 기본 골격; 혁신의료기술 47건 중 임상연구 진행은 22건뿐 (데일리메디)",
+     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943162",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-29",
+     "title": "제이엘케이, 일본 뇌신경혈관내치료학회(JSNET 2026)서 뇌졸중 AI 세미나 개최 — 학회 의료진 네트워크로 일본 병원 도입 협의 이어가기로 (이데일리)",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03719526645649000&mediaCodeNo=257",
+     "section": "경쟁사 동향",
+     "importance": null
+    },
+    {
+     "date": "2026-11-27",
+     "title": "NECA, 11/30 '범용 AI 시대 의료기술: 가치평가부터 임상 적용까지' 원탁회의 — AI 알고리즘 지속 변화·도입 후 성능관리 반영한 평가체계와 혁신의료기술 근거창출 비용 분담(심평원 참여) 논의, 제이엘케이 전무도 패널로 (한국보건의료연구원)",
+     "url": "https://www.neca.re.kr/lay1/bbs/S1T12C38/F/38/view.do?article_seq=17586",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "제이엘케이 뇌출혈 AI, 혈관재개통 시술 후 출혈량 정량으로 3개월 예후 연관 확인 — 18개 센터 1,490명, 전문의가 '출혈 없음'으로 본 환자 약 8명 중 1명서 미세 신호 검출 (뉴스핌)",
+     "url": "https://www.newspim.com/news/view/20261126000621",
+     "section": "경쟁사 동향",
+     "importance": null
+    }
+   ]
+  },
+  {
+   "rank": 4,
    "keyword": "Fujirebio",
    "count": 11,
    "prev_rank": 3,
-   "delta": 0,
-   "state": "same",
+   "delta": 1,
+   "state": "down",
    "items": [
     {
      "date": "2026-12-18",
@@ -4038,178 +4132,11 @@
    ]
   },
   {
-   "rank": 4,
-   "keyword": "제이엘케이",
-   "count": 11,
-   "prev_rank": 5,
-   "delta": 1,
-   "state": "up",
-   "items": [
-    {
-     "date": "2026-12-17",
-     "title": "[후속] 제이엘케이 김동민 대표, 주가 급락 직후 장내매수로 4만1,450주(주당 2,414원, 약 1억원) 취득 — 보통주 지분율 2.41%→2.57% (DART)",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000406",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-17",
-     "title": "[후속] 제이엘케이, 일주일 새 주가 33% 하락에 투자주의종목 지정 — 매도 상위는 기관, 회사는 'KB자산운용 매도 아냐'; 2027년 JLK-DWI 유료 전환·日 C2 수가·美 CPT III 목표 (팜이데일리)",
-     "url": "https://pharm.edaily.co.kr/News/Read?newsId=02646966645679504",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-14",
-     "title": "[후속] 제이엘케이 주가 이틀 새 급락, 12/14 장중 52주 최저가 2,455원 — 회사 '국내외 주요 사업 차질 없다', 22개 의료기관 임상 실증·일본 공급·미국 판매로 2027년 매출 확대 원년 제시 (뉴시스)",
-     "url": "https://www.newsis.com/view/NISX20261214_0003907655",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "제이엘케이, 의료영상 특화 멀티모달 LLM '주메드(JOOMED)'로 생성형 의료 AI 사업 확대 — 뇌 CT 관류영상 입력 토큰 약 87만→4,500개로 99% 이상 절감 (뉴스핌)",
-     "url": "https://www.newspim.com/news/view/20261207000450",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-12-11",
-     "title": "제이엘케이, 알츠하이머 치료제 '투약 환자 선별·부작용(ARIA) 모니터링' AI 의료영상 국내 특허 등록 — 뇌졸중 중심에서 항아밀로이드 치료 관리 시장으로 확장, 뇌 MRI 정량 SW 'TRACEGENT-AD'와 결합 추진 (한국경제)",
-     "url": "https://www.hankyung.com/article/202612113477i",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "의료AI 기업 61곳, 복지부 '의료 AI 건보 정식등재 방안'에 5대 원칙 공동성명 — 기존 의료기술과 같은 기준의 가치평가, 유지보수·보안 비용 반영한 원가 이상 보상, 병원 AI 도입 비용의 수가 반영 요구 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045100",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "제이엘케이 김동민 대표, '제27회 소프트웨어 산업인의 날' 은탑산업훈장 수훈 — 뇌졸중 AI 개발·의료 SW 글로벌 경쟁력 강화 공로 (메디게이트뉴스)",
-     "url": "https://medigatenews.com/news/1812165503",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-12-01",
-     "title": "[후속] NECA '범용 AI 의료기술' 원탁회의 결과 — 의료AI 시범·정식 수가 '내년 중반' 윤곽, 같은 AI라도 기관 성과에 따라 보상 차등이 기본 골격; 혁신의료기술 47건 중 임상연구 진행은 22건뿐 (데일리메디)",
-     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943162",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-29",
-     "title": "제이엘케이, 일본 뇌신경혈관내치료학회(JSNET 2026)서 뇌졸중 AI 세미나 개최 — 학회 의료진 네트워크로 일본 병원 도입 협의 이어가기로 (이데일리)",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03719526645649000&mediaCodeNo=257",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-11-27",
-     "title": "NECA, 11/30 '범용 AI 시대 의료기술: 가치평가부터 임상 적용까지' 원탁회의 — AI 알고리즘 지속 변화·도입 후 성능관리 반영한 평가체계와 혁신의료기술 근거창출 비용 분담(심평원 참여) 논의, 제이엘케이 전무도 패널로 (한국보건의료연구원)",
-     "url": "https://www.neca.re.kr/lay1/bbs/S1T12C38/F/38/view.do?article_seq=17586",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "제이엘케이 뇌출혈 AI, 혈관재개통 시술 후 출혈량 정량으로 3개월 예후 연관 확인 — 18개 센터 1,490명, 전문의가 '출혈 없음'으로 본 환자 약 8명 중 1명서 미세 신호 검출 (뉴스핌)",
-     "url": "https://www.newspim.com/news/view/20261126000621",
-     "section": "경쟁사 동향",
-     "importance": null
-    }
-   ]
-  },
-  {
    "rank": 5,
-   "keyword": "뷰노",
-   "count": 10,
-   "prev_rank": 4,
-   "delta": 1,
-   "state": "down",
-   "items": [
-    {
-     "date": "2026-12-16",
-     "title": "뷰노, 1년 넘은 매출채권 12억300만원으로 3개월 새 11% 늘어 — 장기 미수는 한 의료기관에 몰려, 회사는 '연내 해소 목표'로 채권관리 담당자 채용 (데일리메디)",
-     "url": "https://dailymedi.com/news/news_view.php?wr_id=943638",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "title": "[후속] 평가유예 끝난 신의료기술 9개 기업 11건 정식평가 결과 '불투명' — 당초 11월 중순 → 12월로 밀린 뒤 통보 시점 미정, 고시된 '사용기준' 해석 논란까지 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045459",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
-     "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "[후속] 의료AI 평가유예 신의료기술 결과 발표 '내년'으로 밀릴 듯 — NECA 위원회 12월 말 추가 논의, 복지부 '뷰노 딥카스·바이탈케어를 유사기술로 묶어 공통 평가할지 검토' (머니투데이)",
-     "url": "https://www.mt.co.kr/thebio/2026/12/10/2026121013582856430",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "국내 AI 의료기기 허가 2023년 64건→지난해 153건으로 2.4배 늘었지만, 주요 의료AI 9개사 중 올해 매출 1,000억원을 넘길 곳은 루닛·씨어스 2곳뿐 — 유진투자증권 '영상진단은 해외매출 비중·보험수가 확보가 관건' (메디파나뉴스)",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=423579",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "의료AI 기업 61곳, 복지부 '의료 AI 건보 정식등재 방안'에 5대 원칙 공동성명 — 기존 의료기술과 같은 기준의 가치평가, 유지보수·보안 비용 반영한 원가 이상 보상, 병원 AI 도입 비용의 수가 반영 요구 (청년의사)",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045100",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-27",
-     "title": "뷰노, 심정지 예측 AI '딥카스' 중국 하이난 보아오 슈퍼병원 현지 검증 착수 — 11/20 궈룬과 3자 LOI, 병원 IRB 심의 중, 내년 상반기 등록 후 본격 검증 (더바이오)",
-     "url": "https://www.thebionews.net/news/articleView.html?idxno=30693",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-11-23",
-     "title": "뷰노, 안저 판독 보조 AI '펀더스 AI' 브라질 ANVISA 허가·현지 유통사 아답트와 독점 판매 계약 — 12가지 소견 표시 (전자신문)",
-     "url": "https://www.etnews.com/20261123000283",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-11-19",
-     "title": "[후속] 뷰노 유상증자, 딥카스 신의료기술평가 결과에 묶여 — 평가 탈락 시 인수단이 계약 해제 가능 조항, 비급여 병상당 하루 7,000원 안팎·180개 병원 6만5,000병상 도입 (조선비즈)",
-     "url": "https://biz.chosun.com/science-chosun/bio/2026/11/19/J6CSMHRIGRDMRPRWPUFRZMD3EQ/",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-18",
-     "title": "[후속] 뷰노, 유상증자 지연으로 12/27 영구CB 금리 스텝업 불가피 — 3회차 237억원 표면금리 0%→4%, 연 이자 약 9.5억원 (더벨)",
-     "url": "https://www.thebell.co.kr/front/newsview.asp?click=F&key=202611160954434200107051",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    }
-   ]
-  },
-  {
-   "rank": 6,
    "keyword": "Roche",
    "count": 10,
-   "prev_rank": 8,
-   "delta": 2,
+   "prev_rank": 6,
+   "delta": 1,
    "state": "up",
    "items": [
     {
@@ -4285,12 +4212,85 @@
    ]
   },
   {
-   "rank": 7,
-   "keyword": "딥노이드",
+   "rank": 6,
+   "keyword": "뷰노",
    "count": 9,
-   "prev_rank": 6,
+   "prev_rank": 5,
    "delta": 1,
    "state": "down",
+   "items": [
+    {
+     "date": "2026-12-16",
+     "title": "뷰노, 1년 넘은 매출채권 12억300만원으로 3개월 새 11% 늘어 — 장기 미수는 한 의료기관에 몰려, 회사는 '연내 해소 목표'로 채권관리 담당자 채용 (데일리메디)",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943638",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "[후속] 평가유예 끝난 신의료기술 9개 기업 11건 정식평가 결과 '불투명' — 당초 11월 중순 → 12월로 밀린 뒤 통보 시점 미정, 고시된 '사용기준' 해석 논란까지 (청년의사)",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045459",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "美 Medicare 행정대행사 Wellpoint Federal, 뇌 MRI 자동 검출·정량 AI '비급여' LCD 최종 확정 — 2027-01-24 시행, 0865T/0866T 대상, NeuroQuant·icobrain·DeepBrain 명시 (CMS Medicare Coverage Database)",
+     "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40332&ver=7",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "[후속] 의료AI 평가유예 신의료기술 결과 발표 '내년'으로 밀릴 듯 — NECA 위원회 12월 말 추가 논의, 복지부 '뷰노 딥카스·바이탈케어를 유사기술로 묶어 공통 평가할지 검토' (머니투데이)",
+     "url": "https://www.mt.co.kr/thebio/2026/12/10/2026121013582856430",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "국내 AI 의료기기 허가 2023년 64건→지난해 153건으로 2.4배 늘었지만, 주요 의료AI 9개사 중 올해 매출 1,000억원을 넘길 곳은 루닛·씨어스 2곳뿐 — 유진투자증권 '영상진단은 해외매출 비중·보험수가 확보가 관건' (메디파나뉴스)",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=423579",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "의료AI 기업 61곳, 복지부 '의료 AI 건보 정식등재 방안'에 5대 원칙 공동성명 — 기존 의료기술과 같은 기준의 가치평가, 유지보수·보안 비용 반영한 원가 이상 보상, 병원 AI 도입 비용의 수가 반영 요구 (청년의사)",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045100",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "뷰노, 심정지 예측 AI '딥카스' 중국 하이난 보아오 슈퍼병원 현지 검증 착수 — 11/20 궈룬과 3자 LOI, 병원 IRB 심의 중, 내년 상반기 등록 후 본격 검증 (더바이오)",
+     "url": "https://www.thebionews.net/news/articleView.html?idxno=30693",
+     "section": "경쟁사 동향",
+     "importance": null
+    },
+    {
+     "date": "2026-11-23",
+     "title": "뷰노, 안저 판독 보조 AI '펀더스 AI' 브라질 ANVISA 허가·현지 유통사 아답트와 독점 판매 계약 — 12가지 소견 표시 (전자신문)",
+     "url": "https://www.etnews.com/20261123000283",
+     "section": "경쟁사 동향",
+     "importance": null
+    },
+    {
+     "date": "2026-11-19",
+     "title": "[후속] 뷰노 유상증자, 딥카스 신의료기술평가 결과에 묶여 — 평가 탈락 시 인수단이 계약 해제 가능 조항, 비급여 병상당 하루 7,000원 안팎·180개 병원 6만5,000병상 도입 (조선비즈)",
+     "url": "https://biz.chosun.com/science-chosun/bio/2026/11/19/J6CSMHRIGRDMRPRWPUFRZMD3EQ/",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "keyword": "딥노이드",
+   "count": 8,
+   "prev_rank": 7,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-16",
@@ -4347,141 +4347,16 @@
      "url": "https://www.rapportian.com/news/articleView.html?idxno=242673",
      "section": "경쟁사 동향",
      "importance": null
-    },
-    {
-     "date": "2026-11-18",
-     "title": "딥노이드, 폴스타헬스케어·21세기영상의학과의원과 흉부 X선 생성형 AI 'M4CXR' 원격판독 고도화 MOU — 전국 1,000여 의료기관 판독망 (파이낸셜뉴스)",
-     "url": "https://www.fnnews.com/news/202611171148475493",
-     "section": "경쟁사 동향",
-     "importance": "medium"
     }
    ]
   },
   {
    "rank": 8,
-   "keyword": "C2N",
-   "count": 7,
-   "prev_rank": 9,
-   "delta": 1,
-   "state": "up",
-   "items": [
-    {
-     "date": "2026-12-17",
-     "title": "질량분석 혈장 %p-tau217·APS2, 부검으로 확인한 AD 신경병리 단계와 비례 — 메이요 부검 57명, Aβ42/40 단독은 단계별 분포 겹쳐 (Neurology)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43197978/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "C2N, 치매 원격진료 기업 Isaac Health와 제휴 — 원격 전문의가 FDA 허가 혈액검사 PrecivityAD2를 처방, 기존 기억클리닉 평균 대기 약 18주를 '수일 내' 진료로 단축 목표 (EIN Presswire/C2N·Isaac Health 보도자료)",
-     "url": "https://www.einpresswire.com/article/961312966/c2n-diagnostics-and-isaac-health-expand-alzheimer-s-telehealth-access",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "혈장 p-tau217 측정법 6종 비교 — 크레아틴키나제(CK)가 측정법마다 p-tau에 다르게 작용, 신장기능·BMI 보정도 플랫폼별 검증 필요 — ADNI 393명 1,179검체 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369435v1",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "C2N, CTAD 2026서 자사 질량분석 eMTBR-tau243으로 파마트로픽스 LM11A-31의 타우 억제 신호 측정 — 26주 2a상 147명, 위약군 연환산 +25.9% vs 400mg 군 -2.1% (C2N 보도자료)",
-     "url": "https://c2n.com/news-releases/pharmatrophix-aided-by-c2n-diagnostics-finds-that-its-small-molecule-drug-lm11a-31-blocked-the-rise-of-an-alzheimers-disease-tau-pathology-biomarker",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-22",
-     "title": "초기 파킨슨병의 혈장 p-tau217·NfL이 높으면 이후 인지·균형 악화 위험 증가 — PPMI SAA 확진 523명, 최장 11년 (medRxiv 프리프린트)",
-     "url": "https://doi.org/10.64898/2026.11.18.26368420",
-     "section": "진단·영상 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-18",
-     "title": "C2N, FDA 허가판 PrecivityAD2 혈액검사 미국 의료진 처방 개시 — 인지 증상이 있는 40세 이상 성인 대상 (C2N 보도자료)",
-     "url": "https://www.c2n.com/news-releases/c2n-diagnostics-fda-cleared-precivityad2-now-available-to-health-care-professionals-to-improve-diagnosis-of-alzheimers-disease-in-symptomatic-patients",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-18",
-     "title": "C2N, 혈장 Aβ 6종(Aβ37~43)을 한 번에 정량하는 연구용 질량분석 검사 'C2N-Aβ-MAA (6x)' 출시 (BioSpace/C2N 보도자료)",
-     "url": "https://www.biospace.com/press-releases/c2n-diagnostics-expands-portfolio-of-blood-tests-with-next-generation-brain-amyloid-assay-for-clinical-researchers-studying-alzheimers-disease-and-related-neurological-disorders",
-     "section": "경쟁사 동향",
-     "importance": null
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "keyword": "Quanterix",
-   "count": 7,
-   "prev_rank": 10,
-   "delta": 1,
-   "state": "up",
-   "items": [
-    {
-     "date": "2026-12-13",
-     "title": "퀀테릭스 이사진 잇단 장내매수 — 캐런 플린 이사 12/7~8 9만8,421주(주당 $2.70~2.83, 약 27만 달러), 11/24 도널리 이사 25만주(@$2.17) (SEC Form 4)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1503274/000155359926000004/0001553599-26-000004-index.htm",
-     "section": "경쟁사 동향",
-     "importance": null
-    },
-    {
-     "date": "2026-12-09",
-     "title": "퀀테릭스, 美 미시시피 검사기관 TruPath Labs와 제휴 — 다중 바이오마커 AD 혈액검사 'LucentAD Complete'를 2027년 1월 1일부터 1차 의료기관·요양시설 등 지역사회 의료현장에 공급 (Business Wire)",
-     "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-quanterix-and-trupath-labs-partner-to-bring-blood-based-alzheimers-testing-to-community-healthcare-settings",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "혈장 p-tau217 측정법 6종 비교 — 크레아틴키나제(CK)가 측정법마다 p-tau에 다르게 작용, 신장기능·BMI 보정도 플랫폼별 검증 필요 — ADNI 393명 1,179검체 (medRxiv 프리프린트)",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369435v1",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-22",
-     "title": "초기 파킨슨병의 혈장 p-tau217·NfL이 높으면 이후 인지·균형 악화 위험 증가 — PPMI SAA 확진 523명, 최장 11년 (medRxiv 프리프린트)",
-     "url": "https://doi.org/10.64898/2026.11.18.26368420",
-     "section": "진단·영상 연구",
-     "importance": null
-    },
-    {
-     "date": "2026-11-19",
-     "title": "퀀테릭스 CEO 에버렛 커닝햄 사임 — 최고상업책임자 짐 구트가 임시 CEO 겸임, 2026년 실적 가이던스는 유지 (Quanterix/SEC 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001503274/000150327426000051/ex991-qtrxx20261118.htm",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "[후속] 퀀테릭스 前 CEO 커닝햄, 사임 직후 GeneDx CEO로 — RSU 1,000만 달러·주가연동 성과보상 1,000만 달러 (MLQ.ai)",
-     "url": "https://mlq.ai/news/genedx-hires-quanterix-ceo-everett-cunningham-to-replace-katherine-stueland-with-20-million-in-stock-awards/",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-18",
-     "title": "퀀터릭스, 美 뉴욕·뉴저지 셔먼 에이브럼스 검사실과 다중 바이오마커 AD 혈액검사 'LucentAD Complete' 독점 공급 제휴 (BioSpace/Business Wire)",
-     "url": "https://www.biospace.com/press-releases/quanterix-expands-access-to-blood-based-alzheimers-testing-in-new-jersey-and-surrounding-area-through-exclusive-partnership-with-sherman-abrams-laboratory",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    }
-   ]
-  },
-  {
-   "rank": 10,
    "keyword": "Eisai",
    "count": 7,
-   "prev_rank": 7,
-   "delta": 3,
-   "state": "down",
+   "prev_rank": 10,
+   "delta": 2,
+   "state": "up",
    "items": [
     {
      "date": "2026-12-17",
@@ -4535,64 +4410,64 @@
    ]
   },
   {
-   "rank": 11,
-   "keyword": "Biogen",
+   "rank": 9,
+   "keyword": "Quanterix",
    "count": 6,
-   "prev_rank": 11,
+   "prev_rank": 9,
    "delta": 0,
    "state": "same",
    "items": [
     {
-     "date": "2026-12-18",
-     "title": "애브비, GAP의 혈액·디지털 AD 바이오마커 비교연구 'Bio-Hermes-002'에 자금 지원 파트너로 합류 — 바이오젠·릴리·로슈·사노피에 이어 다섯 번째 제약사, 진단 파트너는 후지레비오·퀀테릭스(Lucent)·지멘스·Linus Health 등 (GlobeNewswire)",
-     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership.html",
-     "section": "시장·투자",
-     "importance": "medium"
+     "date": "2026-12-13",
+     "title": "퀀테릭스 이사진 잇단 장내매수 — 캐런 플린 이사 12/7~8 9만8,421주(주당 $2.70~2.83, 약 27만 달러), 11/24 도널리 이사 25만주(@$2.17) (SEC Form 4)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1503274/000155359926000004/0001553599-26-000004-index.htm",
+     "section": "경쟁사 동향",
+     "importance": null
     },
     {
      "date": "2026-12-09",
-     "title": "에자이·바이오젠, 독일 공보험(GKV)과 레켐비 급여 가격 합의 — 허가 18개월여 만, 가격은 비공개로 2026년 3월 1일부터 소급 적용; G-BA '추가 이익 미입증' 판정에도 유럽 최대 시장 안정적 급여 확보 (Eisai)",
-     "url": "https://www.eisai.com/news/2026/news202668.html",
-     "section": "시장·투자",
-     "importance": "high"
+     "title": "퀀테릭스, 美 미시시피 검사기관 TruPath Labs와 제휴 — 다중 바이오마커 AD 혈액검사 'LucentAD Complete'를 2027년 1월 1일부터 1차 의료기관·요양시설 등 지역사회 의료현장에 공급 (Business Wire)",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-quanterix-and-trupath-labs-partner-to-bring-blood-based-alzheimers-testing-to-community-healthcare-settings",
+     "section": "경쟁사 동향",
+     "importance": "medium"
     },
     {
      "date": "2026-12-04",
-     "title": "[후속][CTAD 2026] 바이오젠 항타우 ASO 디라너센 CELIA 2상 세부 — 96주 용량별 CDR-SB 비보정 p값 0.01·0.07·0.06, 세 용량군 합산 시 0.77점 이득(p=0.012)이라는 외부 전문가 분석도 (Alzforum)",
-     "url": "https://www.alzforum.org/news/conference-coverage/more-data-roll-out-biogens-diranersen",
-     "section": "주요 언론",
+     "title": "혈장 p-tau217 측정법 6종 비교 — 크레아틴키나제(CK)가 측정법마다 p-tau에 다르게 작용, 신장기능·BMI 보정도 플랫폼별 검증 필요 — ADNI 393명 1,179검체 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369435v1",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-22",
+     "title": "초기 파킨슨병의 혈장 p-tau217·NfL이 높으면 이후 인지·균형 악화 위험 증가 — PPMI SAA 확진 523명, 최장 11년 (medRxiv 프리프린트)",
+     "url": "https://doi.org/10.64898/2026.11.18.26368420",
+     "section": "진단·영상 연구",
      "importance": null
     },
     {
      "date": "2026-11-19",
-     "title": "[CTAD 2026] 레켐비 미국 실사용 LEADER 3년 데이터 — 560명 중 87.5% 투여 지속, 유지요법 64명은 주 1회 피하주사, 실사용 ARIA-E 6.6%로 임상(12.6%)의 절반 (PR Newswire)",
-     "url": "https://www.prnewswire.com/news-releases/new-three-year-real-world-leqembi-data-presented-at-ctad-2026-302943914.html",
-     "section": "시장·투자",
-     "importance": "high"
-    },
-    {
-     "date": "2026-11-18",
-     "title": "[CTAD 2026] 바이오젠 타우 ASO 디라너센, 2년(96주) 시점 CDR-SB 악화 38% 지연(1.09점 차) — 76주 26%에서 효과 확대, 단 대조군은 공개 연장기에 전환된 원래 위약군 (BioSpace/Biogen 보도자료)",
-     "url": "https://www.biospace.com/press-releases/biogens-diranersen-demonstrates-increasing-clinical-benefit-at-two-years-in-early-alzheimers-disease",
-     "section": "치매 전분야 연구",
+     "title": "퀀테릭스 CEO 에버렛 커닝햄 사임 — 최고상업책임자 짐 구트가 임시 CEO 겸임, 2026년 실적 가이던스는 유지 (Quanterix/SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001503274/000150327426000051/ex991-qtrxx20261118.htm",
+     "section": "경쟁사 동향",
      "importance": "medium"
     },
     {
-     "date": "2026-11-18",
-     "title": "바이오젠, 영국 TrimTech와 신경퇴행 질환 단백질 분해제 공동연구 — 선급금·연구 마일스톤 최대 3,200만 달러, 총 최대 4억1,100만 달러 (Contract Pharma)",
-     "url": "https://www.contractpharma.com/breaking-news/biogen-trimtech-partner-on-neurodegenerative-disease-degraders/",
-     "section": "시장·투자",
-     "importance": null
+     "date": "2026-11-19",
+     "title": "[후속] 퀀테릭스 前 CEO 커닝햄, 사임 직후 GeneDx CEO로 — RSU 1,000만 달러·주가연동 성과보상 1,000만 달러 (MLQ.ai)",
+     "url": "https://mlq.ai/news/genedx-hires-quanterix-ceo-everett-cunningham-to-replace-katherine-stueland-with-20-million-in-stock-awards/",
+     "section": "경쟁사 동향",
+     "importance": "medium"
     }
    ]
   },
   {
-   "rank": 12,
+   "rank": 10,
    "keyword": "Cortechs.ai",
    "count": 5,
    "prev_rank": 12,
-   "delta": 0,
-   "state": "same",
+   "delta": 2,
+   "state": "up",
    "items": [
     {
      "date": "2026-12-11",
@@ -4632,12 +4507,57 @@
    ]
   },
   {
-   "rank": 13,
+   "rank": 11,
+   "keyword": "C2N",
+   "count": 5,
+   "prev_rank": 8,
+   "delta": 3,
+   "state": "down",
+   "items": [
+    {
+     "date": "2026-12-17",
+     "title": "질량분석 혈장 %p-tau217·APS2, 부검으로 확인한 AD 신경병리 단계와 비례 — 메이요 부검 57명, Aβ42/40 단독은 단계별 분포 겹쳐 (Neurology)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43197978/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "C2N, 치매 원격진료 기업 Isaac Health와 제휴 — 원격 전문의가 FDA 허가 혈액검사 PrecivityAD2를 처방, 기존 기억클리닉 평균 대기 약 18주를 '수일 내' 진료로 단축 목표 (EIN Presswire/C2N·Isaac Health 보도자료)",
+     "url": "https://www.einpresswire.com/article/961312966/c2n-diagnostics-and-isaac-health-expand-alzheimer-s-telehealth-access",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "혈장 p-tau217 측정법 6종 비교 — 크레아틴키나제(CK)가 측정법마다 p-tau에 다르게 작용, 신장기능·BMI 보정도 플랫폼별 검증 필요 — ADNI 393명 1,179검체 (medRxiv 프리프린트)",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369435v1",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-24",
+     "title": "C2N, CTAD 2026서 자사 질량분석 eMTBR-tau243으로 파마트로픽스 LM11A-31의 타우 억제 신호 측정 — 26주 2a상 147명, 위약군 연환산 +25.9% vs 400mg 군 -2.1% (C2N 보도자료)",
+     "url": "https://c2n.com/news-releases/pharmatrophix-aided-by-c2n-diagnostics-finds-that-its-small-molecule-drug-lm11a-31-blocked-the-rise-of-an-alzheimers-disease-tau-pathology-biomarker",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-22",
+     "title": "초기 파킨슨병의 혈장 p-tau217·NfL이 높으면 이후 인지·균형 악화 위험 증가 — PPMI SAA 확진 523명, 최장 11년 (medRxiv 프리프린트)",
+     "url": "https://doi.org/10.64898/2026.11.18.26368420",
+     "section": "진단·영상 연구",
+     "importance": null
+    }
+   ]
+  },
+  {
+   "rank": 12,
    "keyword": "휴런",
    "count": 5,
    "prev_rank": 13,
-   "delta": 0,
-   "state": "same",
+   "delta": 1,
+   "state": "up",
    "items": [
     {
      "date": "2026-12-16",
@@ -4677,12 +4597,50 @@
    ]
   },
   {
+   "rank": 13,
+   "keyword": "Biogen",
+   "count": 4,
+   "prev_rank": 11,
+   "delta": 2,
+   "state": "down",
+   "items": [
+    {
+     "date": "2026-12-18",
+     "title": "애브비, GAP의 혈액·디지털 AD 바이오마커 비교연구 'Bio-Hermes-002'에 자금 지원 파트너로 합류 — 바이오젠·릴리·로슈·사노피에 이어 다섯 번째 제약사, 진단 파트너는 후지레비오·퀀테릭스(Lucent)·지멘스·Linus Health 등 (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership.html",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "에자이·바이오젠, 독일 공보험(GKV)과 레켐비 급여 가격 합의 — 허가 18개월여 만, 가격은 비공개로 2026년 3월 1일부터 소급 적용; G-BA '추가 이익 미입증' 판정에도 유럽 최대 시장 안정적 급여 확보 (Eisai)",
+     "url": "https://www.eisai.com/news/2026/news202668.html",
+     "section": "시장·투자",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "[후속][CTAD 2026] 바이오젠 항타우 ASO 디라너센 CELIA 2상 세부 — 96주 용량별 CDR-SB 비보정 p값 0.01·0.07·0.06, 세 용량군 합산 시 0.77점 이득(p=0.012)이라는 외부 전문가 분석도 (Alzforum)",
+     "url": "https://www.alzforum.org/news/conference-coverage/more-data-roll-out-biogens-diranersen",
+     "section": "주요 언론",
+     "importance": null
+    },
+    {
+     "date": "2026-11-19",
+     "title": "[CTAD 2026] 레켐비 미국 실사용 LEADER 3년 데이터 — 560명 중 87.5% 투여 지속, 유지요법 64명은 주 1회 피하주사, 실사용 ARIA-E 6.6%로 임상(12.6%)의 절반 (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/new-three-year-real-world-leqembi-data-presented-at-ctad-2026-302943914.html",
+     "section": "시장·투자",
+     "importance": "high"
+    }
+   ]
+  },
+  {
    "rank": 14,
    "keyword": "아이메디신",
    "count": 2,
-   "prev_rank": 15,
-   "delta": 1,
-   "state": "up",
+   "prev_rank": 14,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-15",
@@ -4704,9 +4662,9 @@
    "rank": 15,
    "keyword": "icometrix",
    "count": 2,
-   "prev_rank": 16,
-   "delta": 1,
-   "state": "up",
+   "prev_rank": 15,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-01",
@@ -4728,9 +4686,9 @@
    "rank": 16,
    "keyword": "Linus Health",
    "count": 2,
-   "prev_rank": 14,
-   "delta": 2,
-   "state": "down",
+   "prev_rank": 16,
+   "delta": 0,
+   "state": "same",
    "items": [
     {
      "date": "2026-12-18",
