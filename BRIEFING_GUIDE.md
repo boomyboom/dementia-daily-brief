@@ -65,8 +65,26 @@
 - 뷰노 (VUNO) — VUNO Med DeepBrain
 - 제이엘케이 (JLK)
 - 휴런 (Heuron)
-- 아이메디신 (iMediSync) — EEG 기반
-- 딥노이드 (Deepnoid)
+- 아이메디신 (iMediSync) — EEG 기반, iSyncBrain MCI Classifier
+- 딥노이드 (Deepnoid) — DEEP:NEURO BrainSeg (MRI 뇌 부피)
+- 뉴로엑스티 (NeuroXT) — NEXT-Cue (치매 진행 예측, FDA K261805)
+- 에어스메디컬 (AIRS Medical) — SwiftSight-Brain, Dr.Welly-Brain (MRI 뇌 부피, FDA K251483). 본업 SwiftMR은 화질 개선이라 치매와 무관
+- 뉴블에이아이 (Newble AI / Neuble AI) — BrainCura (CT 뇌 용적, 개발 중), SynCura
+- 브라이토닉스이미징 (Brightonix Imaging) — BTXBrain (PET 정량·센틸로이드)
+- 휴런 제품명: Veuron-Brain, Heuron AD, Heuron Beta Amyloid, Heuron TAU
+- 제이엘케이 제품명: TRACEGENT-AD (국내 ARIA 감시 2등급), ATROSCAN
+- 뷰노 제품명: VUNO Med-DeepBrain, DeepBrain AD
+- 뉴로젠 NeuroAI (MRI로 아밀로이드 양성 예측) — 동명 회사가 많으니 '아밀로이드'와 묶어 검색
+
+**국내 (인지검사·인지훈련 — 자사 SCST·PASCAL 경쟁)**
+- 이모코그 (Emocog) — 코그테라 Cogthera (MCI 디지털치료기기, 혁신의료기술)
+- 로완 (Rowan) — 슈퍼브레인 SuperBrain DEX / H
+- 에이블테라퓨틱스 (Able Therapeutics) — SPICK (음성 기반 인지 선별)
+- 실비아헬스 (Silvia Health) — SILVIA Rx
+- 하이 (HAII) — 알츠가드 Alzguard
+- 넷블루 (Netblue) — CoTras (전산화 인지재활)
+- 기타: 네오펙트(CogMo), 엔서(Alz sniff), 와이브레인, 휴먼아이티솔루션
+- 일반 검색어: 경도인지장애 디지털치료기기, 인지중재치료, 전산화인지재활치료
 
 **글로벌 (뇌영상 정량분석/AD 진단)**
 - icometrix (벨기에) — icobrain
@@ -85,12 +103,14 @@
 **디지털 인지평가**
 - Linus Health, Cogstate, Altoida
 
+식약처 의료기기안심책방을 검색할 때는 업종 필터를 '전체'로 두어야 2025년 이후 디지털의료기기 품목(D번호)이 나온다.
+
 목록에 없어도 치매 진단 분야 신규 플레이어가 눈에 띄면 포함하고, 반복적으로 등장하면 이 목록에 추가·커밋한다.
 
 **경쟁사 수집 시 반드시 두 축을 모두 볼 것** (한쪽만 보면 절반을 놓친다)
 1. **기술·인허가 축**(의료 전문지): 제품 출시, 식약처·FDA 인허가, 신의료기술, 논문·학회 발표, 병원 공급계약
 2. **자본·경영 축**(경제지·공시): **IPO·기술성평가·상장예비심사**, 투자유치·시리즈, M&A, 유상증자, 실적발표, 주관사 선정
-   - 국내 상장사·상장추진 기업(뉴로핏·뷰노·제이엘케이·휴런·아이메디신·딥노이드)은 **분기마다 실적·공시가 나오므로** 경제지 검색을 생략하지 말 것.
+   - 국내 상장사·상장추진 기업(뉴로핏·뷰노·제이엘케이·휴런·아이메디신·딥노이드·에어스메디컬·로완)은 **분기마다 실적·공시가 나오므로** 경제지 검색을 생략하지 말 것.
    - 검색 예: `"휴런" IPO`, `"뉴로핏" 투자유치`, `"제이엘케이" 공시` 등 회사명+자본이벤트 키워드 조합.
 
 ### 6. `media` — 주요 언론 보도
