@@ -3,142 +3,131 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>치매·AD 데일리 브리프</title>
+<title>치매 데일리 브리프</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root {
-    --bg: #f6f7f9;
-    --card: #ffffff;
-    --ink: #1a1d23;
-    --ink-soft: #5a616e;
-    --line: #e4e7ec;
-    --accent: #2f5fde;
-    --accent-soft: #eef2fd;
-    --high: #d93838;
-    --high-bg: #fdeeee;
-    --mid: #b07a10;
-    --mid-bg: #fdf6e6;
+    color-scheme: light;
+    --bg: #f4f4f2; --card: #ffffff; --ink: #1c1d1f; --ink-soft: #5e6166;
+    --line: #e3e3df; --line2: #c9c9c4; --accent: #1b4f9c; --high: #c62f25; --mark: #ffe27a;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    font-family: "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", -apple-system, sans-serif;
-    background: var(--bg); color: var(--ink); line-height: 1.65;
+    font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    background: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.7; letter-spacing: -.005em;
+    word-break: keep-all; overflow-wrap: break-word; -webkit-font-smoothing: antialiased;
   }
-  header {
-    background: var(--card); border-bottom: 1px solid var(--line);
-    padding: 20px 24px; position: sticky; top: 0; z-index: 10;
-  }
-  .header-inner { max-width: 880px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-  h1 { font-size: 20px; font-weight: 700; }
-  h1 .sub { font-size: 13px; font-weight: 400; color: var(--ink-soft); margin-left: 8px; }
-  .date-nav { display: flex; align-items: center; gap: 8px; }
-  .date-nav button {
-    border: 1px solid var(--line); background: var(--card); border-radius: 8px;
-    padding: 6px 12px; font-size: 14px; cursor: pointer; color: var(--ink);
-  }
-  .date-nav button:disabled { opacity: 0.35; cursor: default; }
-  .date-nav select {
-    border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px;
-    font-size: 14px; background: var(--card); color: var(--ink);
-  }
-  .layout { max-width: 1240px; margin: 0 auto; padding: 28px 24px 80px; display: grid; grid-template-columns: 1fr; gap: 28px; }
-  @media (min-width: 1040px) { .layout { grid-template-columns: minmax(0,1fr) 300px; align-items: start; } }
+  button, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  header { background: var(--card); border-bottom: 1px solid var(--line2); position: sticky; top: 0; z-index: 10; }
+  .header-inner { max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
+  h1 { font-size: 21px; font-weight: 700; letter-spacing: -.025em; line-height: 1.4; }
+  h1 .sub { font-size: 14px; font-weight: 400; letter-spacing: 0; color: var(--ink-soft); margin-left: 10px; }
+  .date-nav { display: flex; border: 1px solid var(--line2); border-radius: 4px; overflow: hidden; }
+  .date-nav button, .date-nav select { border: 0; background: var(--card); height: 40px; padding: 0 13px; font-size: 14.5px; border-radius: 0; }
+  .date-nav select { border-left: 1px solid var(--line2); border-right: 1px solid var(--line2); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .date-nav button:hover:not(:disabled) { background: var(--bg); }
+  .date-nav button:disabled { color: #b4b5b3; cursor: default; }
+  .date-nav :focus-visible { outline-offset: -2px; }
+
+  .layout { max-width: 1240px; margin: 0 auto; padding: 26px 24px 64px; display: grid; grid-template-columns: minmax(0,1fr); gap: 24px; }
+  @media (min-width: 1040px) { .layout { grid-template-columns: minmax(0,1fr) 296px; align-items: start; } aside.rank { position: sticky; top: 94px; } }
   main { min-width: 0; }
 
-  /* 키워드 랭킹 패널 */
-  aside.rank { position: sticky; top: 88px; }
-  .rank-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-  .rank-head { padding: 12px 14px 0; }
-  .rank-title { font-size: 14px; font-weight: 700; display: flex; align-items: baseline; gap: 6px; }
-  .rank-title .win { font-size: 11px; font-weight: 500; color: var(--ink-soft); }
-  .rank-tabs { display: flex; gap: 4px; margin-top: 10px; border-bottom: 1px solid var(--line); }
-  .rank-tabs button {
-    flex: 1; border: 0; background: none; padding: 8px 4px; font-size: 13px; cursor: pointer;
-    color: var(--ink-soft); border-bottom: 2px solid transparent; font-family: inherit;
-  }
-  .rank-tabs button.on { color: var(--accent); border-bottom-color: var(--accent); font-weight: 700; }
-  ol.rank-list { list-style: none; margin: 0; padding: 6px 0 10px; }
-  ol.rank-list li { display: flex; align-items: center; gap: 8px; padding: 6px 14px; cursor: pointer; }
-  ol.rank-list li:hover { background: var(--accent-soft); }
-  .rk { width: 18px; text-align: center; font-size: 13px; font-weight: 700; color: var(--ink-soft); }
-  .rk.top { color: var(--accent); }
-  .kw { flex: 1; font-size: 13.5px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .cnt { font-size: 11px; color: var(--ink-soft); }
-  .dl { font-size: 11px; width: 30px; text-align: right; font-weight: 600; }
-  .dl.up { color: #d93838; } .dl.down { color: #2f5fde; }
-  .dl.same { color: #b9bfc9; } .dl.new { color: #b07a10; }
+  .headline { margin-bottom: 26px; font-size: 18.5px; line-height: 1.65; font-weight: 600; letter-spacing: -.02em; }
+  .headline p + p { margin-top: 8px; }
+  .to-rank { display: none; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 0 26px; margin-bottom: 20px; }
+  section > h2 { font-size: 19px; font-weight: 700; letter-spacing: -.025em; padding: 17px 0 13px; color: var(--accent); border-bottom: 2px solid var(--accent); }
+  section > h2 span { font-size: 14px; font-weight: 400; letter-spacing: 0; color: var(--ink-soft); margin-left: 7px; }
+  .item { padding: 19px 0 18px; border-bottom: 1px solid var(--line); }
+  .item:last-child { border-bottom: 0; }
+  .item-title { font-size: 17px; font-weight: 700; line-height: 1.5; letter-spacing: -.02em; }
+  .item-title a { color: inherit; text-decoration: none; }
+  .item-title.key a, .item-title.key { background: linear-gradient(var(--mark), var(--mark)) 0 92% / 100% 42% no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .item-title.key:has(a) { background: none; }
+  .item-title a:hover, .kw-item .t a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .item-sub { font-size: 15.5px; line-height: 1.6; color: var(--ink-soft); font-weight: 500; margin-top: 2px; }
+  .item-summary { font-size: 15.5px; line-height: 1.75; margin-top: 8px; }
+  .item-meta { font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); margin-top: 9px; }
+  .item-meta b { font-weight: 600; color: var(--ink); }
+  .item-meta .high, .kw-item .high { font-weight: 700; color: #fff; background: var(--high); padding: 1px 6px; border-radius: 2px; margin-right: 8px; }
+  .item-meta .medium { font-weight: 700; color: var(--accent); margin-right: 8px; }
+  .tags { margin-left: 12px; }
+  .empty { color: var(--ink-soft); font-size: 15px; padding: 16px 0; }
 
-  /* 키워드 클릭 시 관련 뉴스 */
-  .kw-panel { position: fixed; inset: 0; background: rgba(20,24,32,.42); display: none; z-index: 50; }
+  .rank-card { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 0 18px 8px; }
+  .rank-title { font-size: 16px; font-weight: 700; letter-spacing: -.02em; padding-top: 14px; }
+  .rank-title .win { font-size: 13.5px; font-weight: 400; letter-spacing: 0; color: var(--ink-soft); margin-left: 5px; }
+  .rank-tabs { display: flex; gap: 18px; margin-top: 4px; border-bottom: 1px solid var(--line2); }
+  .rank-tabs button { border: 0; background: none; min-height: 40px; font-size: 14.5px; color: var(--ink-soft); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .rank-tabs button.on { color: var(--accent); border-bottom-color: var(--accent); font-weight: 700; }
+  ol.rank-list { list-style: none; }
+  ol.rank-list li + li { border-top: 1px solid var(--line); }
+  ol.rank-list button { width: 100%; min-height: 40px; border: 0; background: none; text-align: left; display: grid; grid-template-columns: 22px minmax(0,1fr) auto 34px; gap: 6px; align-items: center; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+  ol.rank-list button:hover .kw { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .rk { font-weight: 700; } .rk.top { color: var(--accent); } .kw { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cnt, .dl { font-size: 13px; color: var(--ink-soft); } .dl { text-align: right; }
+  .dl.up, .dl.new { color: var(--high); font-weight: 700; } .dl.down { color: var(--accent); font-weight: 700; }
+
+  .kw-panel { position: fixed; inset: 0; background: rgba(28,29,31,.4); display: none; z-index: 50; }
   .kw-panel.on { display: block; }
-  .kw-box {
-    position: absolute; right: 0; top: 0; bottom: 0; width: min(560px, 100%);
-    background: var(--bg); overflow-y: auto; box-shadow: -8px 0 28px rgba(0,0,0,.16);
+  .kw-box { position: absolute; right: 0; top: 0; bottom: 0; width: min(560px, 100%); background: var(--card); overflow-y: auto; }
+  .kw-hd { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 24px; background: var(--card); border-bottom: 2px solid var(--accent); position: sticky; top: 0; }
+  .kw-hd h3 { font-size: 19px; letter-spacing: -.02em; }
+  .kw-hd .sub2 { font-size: 14px; color: var(--ink-soft); font-weight: 400; letter-spacing: 0; margin-left: 8px; }
+  .kw-hd button { border: 1px solid var(--line2); background: var(--card); border-radius: 4px; height: 40px; padding: 0 14px; font-size: 14.5px; }
+  .kw-box .inner { padding: 0 24px; }
+  .pages { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 18px 24px 36px; font-variant-numeric: tabular-nums; }
+  .pages button { border: 0; background: none; min-width: 38px; height: 40px; padding: 0 8px; font-size: 14.5px; border-radius: 3px; }
+  .pages button:hover:not(:disabled) { background: var(--bg); }
+  .pages button:disabled { color: #b4b5b3; cursor: default; }
+  .pages button[aria-current] { background: var(--accent); color: #fff; font-weight: 700; }
+  .pages span { font-size: 13.5px; color: var(--ink-soft); margin-left: 8px; }
+  .kw-item { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .kw-item .t { font-size: 15.5px; font-weight: 600; line-height: 1.55; }
+  .kw-item .t a { color: inherit; text-decoration: none; }
+  .kw-item .s { font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
+  .kw-item .m { font-size: 13.5px; color: var(--ink-soft); margin-top: 3px; }
+  footer { max-width: 1240px; margin: 0 auto; padding: 0 24px 40px; font-size: 13.5px; color: var(--ink-soft); }
+  #status { padding: 40px 0; color: var(--ink-soft); }
+  @media (max-width: 1039px) { .to-rank { display: inline-block; margin: -10px 0 18px; border: 0; background: none; min-height: 40px; font-size: 15px; font-weight: 600; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; } }
+  @media (max-width: 620px) {
+    .header-inner { padding: 12px 16px; } h1 { font-size: 19px; } h1 .sub { display: none; }
+    .date-nav { width: 100%; } .date-nav select { flex: 1; }
+    header { position: static; }
+    .layout { padding: 20px 16px 48px; } section { padding: 0 16px; } .headline { font-size: 17.5px; } footer { padding: 0 16px 32px; }
   }
-  .kw-box header { position: sticky; top: 0; }
-  .kw-box .inner { padding: 18px 22px 60px; }
-  .kw-hd { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 22px; background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; }
-  .kw-hd h3 { font-size: 17px; }
-  .kw-hd .sub2 { font-size: 12px; color: var(--ink-soft); font-weight: 400; margin-left: 6px; }
-  .kw-hd button { border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 5px 11px; cursor: pointer; font-size: 14px; color: var(--ink); }
-  .kw-item { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
-  .kw-item .t { font-size: 14px; font-weight: 600; line-height: 1.5; }
-  .kw-item .t a { color: var(--ink); text-decoration: none; }
-  .kw-item .t a:hover { color: var(--accent); text-decoration: underline; }
-  .kw-item .m { display: flex; gap: 6px; align-items: center; margin-top: 7px; flex-wrap: wrap; }
-  .headline {
-    background: var(--accent-soft); border: 1px solid #d6e0f8; border-radius: 12px;
-    padding: 18px 20px; margin-bottom: 28px; font-size: 16px; font-weight: 600; color: #233a78;
-  }
-  section { margin-bottom: 36px; }
-  section > h2 {
-    font-size: 17px; font-weight: 700; padding-bottom: 8px; margin-bottom: 14px;
-    border-bottom: 2px solid var(--ink);
-  }
-  .item {
-    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-    padding: 16px 18px; margin-bottom: 12px;
-  }
-  .item-title { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
-  .item-title a { color: var(--ink); text-decoration: none; }
-  .item-title a:hover { color: var(--accent); text-decoration: underline; }
-  .item-summary { font-size: 14px; color: #333a45; margin-bottom: 10px; }
-  .item-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .badge { font-size: 12px; border-radius: 6px; padding: 2px 8px; font-weight: 600; }
-  .badge.source { background: #f0f1f4; color: var(--ink-soft); font-weight: 500; }
-  .badge.tag { background: var(--accent-soft); color: var(--accent); }
-  .badge.high { background: var(--high-bg); color: var(--high); }
-  .badge.medium { background: var(--mid-bg); color: var(--mid); }
-  .empty { color: var(--ink-soft); font-size: 14px; padding: 8px 2px; }
-  footer { max-width: 880px; margin: 0 auto; padding: 0 24px 40px; font-size: 12px; color: var(--ink-soft); }
-  #status { text-align: center; padding: 60px 0; color: var(--ink-soft); }
 </style>
 </head>
 <body>
 <header>
   <div class="header-inner">
-    <h1>🧠 치매·AD 데일리 브리프<span class="sub">알츠하이머·진단 SW 시장 동향</span></h1>
+    <h1>치매 데일리 브리프<span class="sub">알츠하이머병과 진단 소프트웨어 시장 동향</span></h1>
     <div class="date-nav">
-      <button id="prev" title="이전 날짜">◀</button>
-      <select id="dateSelect"></select>
-      <button id="next" title="다음 날짜">▶</button>
+      <button id="prev">이전</button>
+      <select id="dateSelect" aria-label="날짜 고르기"></select>
+      <button id="next">다음</button>
     </div>
   </div>
 </header>
 <div class="layout">
   <main>
-    <div id="status">브리핑을 불러오는 중…</div>
+    <div id="status">브리핑을 불러오는 중입니다.</div>
     <div id="content" style="display:none">
       <div class="headline" id="headline"></div>
+      <button type="button" class="to-rank" id="toRank">키워드 순위 보기</button>
       <div id="sections"></div>
     </div>
   </main>
   <aside class="rank" id="rankPane" style="display:none">
     <div class="rank-card">
       <div class="rank-head">
-        <div class="rank-title">🔥 키워드 랭킹 <span class="win" id="rankWin"></span></div>
+        <div class="rank-title">키워드 순위 <span class="win" id="rankWin"></span></div>
         <div class="rank-tabs">
-          <button id="tabTopic" class="on">키워드</button>
-          <button id="tabCompany">기업</button>
+          <button id="tabTopic" class="on" aria-pressed="true">키워드</button>
+          <button id="tabCompany" aria-pressed="false">기업</button>
         </div>
       </div>
       <ol class="rank-list" id="rankList"></ol>
@@ -147,17 +136,18 @@
 </div>
 
 <div class="kw-panel" id="kwPanel">
-  <div class="kw-box">
+  <div class="kw-box" role="dialog" aria-modal="true" aria-labelledby="kwTitle">
     <div class="kw-hd">
       <h3 id="kwTitle"></h3>
-      <button id="kwClose">✕ 닫기</button>
+      <button id="kwClose">닫기</button>
     </div>
     <div class="inner" id="kwItems"></div>
+    <nav class="pages" id="kwPages" aria-label="쪽 번호"></nav>
   </div>
 </div>
 
 <footer>
-  매일 오전 8시·오후 2시(KST) 자동 갱신 · AI가 수집·요약한 내용이므로 중요 의사결정 전 원문 확인 필요
+  빨간 중요는 치매 영상 진단과 바로 이어지는 소식, 파란 주목은 알아 둘 만한 소식입니다. 키워드 순위는 제목과 꼬리말에 그 낱말이 나온 기사 수입니다.<br>매일 오전 8시와 오후 2시에 새로 고칩니다. AI가 모으고 요약한 내용이므로, 중요한 결정을 하기 전에는 원문을 확인하세요.
 </footer>
 <script>
 const SECTION_ORDER = ["research", "research_broad", "regulatory", "market", "competitors", "media"];
@@ -179,6 +169,20 @@ function esc(s) {
   return String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
 }
 
+// 화면에 가운뎃점을 쓰지 않는다
+const SECTION_NAME = { "진단·영상 연구": "진단과 영상 연구", "규제·인허가·정책": "규제와 인허가, 정책", "시장·투자": "시장과 투자", "치매 전분야 연구": "그 밖의 치매 연구" };
+const plain = s => String(s ?? "").replace(/\s*·\s*/g, ", ");
+const secName = t => SECTION_NAME[t] || plain(t);
+
+// 제목 "본제목 — 설명 (매체)"를 나눈다. 괄호 속 매체(프리프린트 표시 포함)는 아래 줄에 나온다
+function splitTitle(it) {
+  let t = it.title.trim(), label = it.source || "";
+  const p = t.lastIndexOf(" (");
+  if (p > 0 && t.endsWith(")")) { label = t.slice(p + 2, -1); t = t.slice(0, p); }
+  const i = t.indexOf(" — ");
+  return i < 0 ? [t, "", label] : [t.slice(0, i), t.slice(i + 3), label];
+}
+
 async function render() {
   const date = dates[current];
   document.getElementById("dateSelect").value = date;
@@ -188,7 +192,7 @@ async function render() {
   const res = await fetch(`briefs/${date}.json`, { cache: "no-store" });
   const brief = await res.json();
 
-  document.getElementById("headline").textContent = brief.headline || "";
+  document.getElementById("headline").innerHTML = (brief.headline || "").split(" — ").map(s => `<p>${esc(s)}</p>`).join("");
 
   const ordered = SECTION_ORDER
     .map(id => brief.sections.find(s => s.id === id))
@@ -197,23 +201,22 @@ async function render() {
 
   document.getElementById("sections").innerHTML = ordered.map(sec => `
     <section>
-      <h2>${esc(sec.title)}</h2>
-      ${sec.items.length === 0 ? '<div class="empty">오늘은 해당 분야의 주요 소식이 없습니다.</div>' :
-        sec.items.map(it => `
+      <h2>${esc(secName(sec.title))}<span>${sec.items.length}건</span></h2>
+      ${sec.items.length === 0 ? '<div class="empty">이날은 이 분야 소식이 없습니다.</div>' :
+        sec.items.map(it => {
+          const [title, sub, label] = splitTitle(it);
+          return `
         <div class="item">
-          <div class="item-title">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>` : esc(it.title)}</div>
+          <h3 class="item-title${it.importance === "high" ? " key" : ""}">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(title)}</a>` : esc(title)}</h3>
+          ${sub ? `<div class="item-sub">${esc(sub)}</div>` : ""}
           <div class="item-summary">${esc(it.summary)}</div>
-          <div class="item-meta">
-            ${it.importance === "high" ? '<span class="badge high">중요</span>' : ""}
-            ${it.importance === "medium" ? '<span class="badge medium">주목</span>' : ""}
-            ${it.source ? `<span class="badge source">${esc(it.source)}</span>` : ""}
-            ${(it.tags || []).map(t => `<span class="badge tag">${esc(t)}</span>`).join("")}
-          </div>
-        </div>`).join("")}
+          <div class="item-meta">${it.importance === "high" ? '<span class="high">중요</span>' : ""}${it.importance === "medium" ? '<span class="medium">주목</span>' : ""}<b>${esc(plain(label))}</b><span class="tags">${(it.tags || []).map(t => esc(plain(t))).join(", ")}</span></div>
+        </div>`; }).join("")}
     </section>`).join("");
 
   document.getElementById("status").style.display = "none";
   document.getElementById("content").style.display = "block";
+  scrollTo(0, 0);
 }
 
 loadManifest().then(render).catch(e => {
@@ -226,7 +229,7 @@ let KW = null, kwTab = "topics";
 function deltaBadge(k) {
   if (k.state === "up")   return `<span class="dl up">▲${k.delta}</span>`;
   if (k.state === "down") return `<span class="dl down">▼${k.delta}</span>`;
-  if (k.state === "new")  return `<span class="dl new">NEW</span>`;
+  if (k.state === "new")  return `<span class="dl new">신규</span>`;
   return `<span class="dl same">–</span>`;
 }
 
@@ -234,49 +237,84 @@ function renderRank() {
   if (!KW) return;
   const rows = (KW[kwTab] || []).slice(0, 10);
   document.getElementById("rankList").innerHTML = rows.map(k => `
-    <li data-kw="${esc(k.keyword)}">
-      <span class="rk ${k.rank <= 3 ? "top" : ""}">${k.rank}</span>
-      <span class="kw">${esc(k.keyword)}</span>
-      <span class="cnt">${k.count}</span>
+    <li><button type="button" data-kw="${esc(k.keyword)}">
+      <span class="rk${k.rank <= 3 ? " top" : ""}">${k.rank}</span>
+      <span class="kw">${esc(plain(k.keyword))}</span>
+      <span class="cnt">${k.count}건</span>
       ${deltaBadge(k)}
-    </li>`).join("");
-  document.querySelectorAll("#rankList li").forEach(li => {
+    </button></li>`).join("");
+  document.querySelectorAll("#rankList button").forEach(li => {
     li.onclick = () => openKeyword(li.dataset.kw);
   });
+}
+
+// 관련 기사는 10건씩 쪽 번호로 넘긴다
+const PER_PAGE = 10;
+let kwList = [], kwPage = 1;
+
+function showKwPage(n) {
+  const last = Math.max(1, Math.ceil(kwList.length / PER_PAGE));
+  kwPage = Math.min(Math.max(n, 1), last);
+  document.getElementById("kwItems").innerHTML = kwList.slice((kwPage - 1) * PER_PAGE, kwPage * PER_PAGE).map(it => { const [title, sub, label] = splitTitle(it); return `
+    <div class="kw-item">
+      <div class="t">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(title)}</a>` : esc(title)}</div>
+      ${sub ? `<div class="s">${esc(sub)}</div>` : ""}
+      <div class="m">${it.importance === "high" ? '<span class="high">중요</span>' : ""}${esc(it.date)}<span class="tags">${esc(plain(label))}</span></div>
+    </div>`; }).join("") || '<div class="empty">관련 기사가 없습니다.</div>';
+  const from = Math.max(1, Math.min(kwPage - 2, last - 4)), to = Math.min(last, from + 4);
+  const btn = (p, label, off) => `<button type="button" data-p="${p}"${off ? " disabled" : ""}${label === p ? ` aria-label="${p}쪽"` : ""}${label === kwPage ? ' aria-current="page"' : ""}>${label}</button>`;
+  let nums = "";
+  for (let p = from; p <= to; p++) nums += btn(p, p);
+  document.getElementById("kwPages").innerHTML = last < 2 ? "" : btn(kwPage - 1, "이전", kwPage === 1) + nums + btn(kwPage + 1, "다음", kwPage === last) + `<span>전체 ${last}쪽</span>`;
+  document.querySelector(".kw-box").scrollTop = 0;
 }
 
 function openKeyword(name) {
   const k = (KW.topics || []).concat(KW.companies || []).find(x => x.keyword === name);
   if (!k) return;
   document.getElementById("kwTitle").innerHTML =
-    `${esc(k.keyword)}<span class="sub2">최근 ${KW.window_days}일 · ${k.count}건</span>`;
-  document.getElementById("kwItems").innerHTML = k.items.map(it => `
-    <div class="kw-item">
-      <div class="t">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>` : esc(it.title)}</div>
-      <div class="m">
-        <span class="badge source">${esc(it.date)}</span>
-        <span class="badge tag">${esc(it.section)}</span>
-        ${it.importance === "high" ? '<span class="badge high">중요</span>' : ""}
-      </div>
-    </div>`).join("") || '<div class="empty">관련 기사가 없습니다.</div>';
+    `${esc(plain(k.keyword))}<span class="sub2">최근 ${KW.window_days}일 동안 ${k.count}건</span>`;
+  kwList = k.items;
+  showKwPage(1);
+  kwFrom = document.activeElement;
   document.getElementById("kwPanel").classList.add("on");
+  document.body.style.overflow = "hidden";
+  document.getElementById("kwClose").focus();
 }
 
-function closeKeyword() { document.getElementById("kwPanel").classList.remove("on"); }
+let kwFrom = null;
+function closeKeyword() {
+  if (!document.getElementById("kwPanel").classList.contains("on")) return;
+  document.getElementById("kwPanel").classList.remove("on");
+  document.body.style.overflow = "";
+  if (kwFrom) kwFrom.focus();
+}
+// 창이 열려 있는 동안 탭 키가 뒤 화면으로 빠지지 않게 한다
+document.getElementById("kwPanel").addEventListener("keydown", e => {
+  if (e.key !== "Tab") return;
+  const f = [...document.querySelectorAll("#kwPanel a, #kwPanel button:not(:disabled)")], a = f[0], z = f[f.length - 1];
+  if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+  else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+});
+document.getElementById("toRank").onclick = () => document.getElementById("rankPane").scrollIntoView();
 document.getElementById("kwClose").onclick = closeKeyword;
+document.getElementById("kwPages").onclick = e => { const b = e.target.closest("button"); if (!b) return; showKwPage(+b.dataset.p); document.querySelector("#kwPages [aria-current]").focus(); };
 document.getElementById("kwPanel").onclick = e => { if (e.target.id === "kwPanel") closeKeyword(); };
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeKeyword(); });
 
+const pressed = () => { for (const [i, t] of [["tabTopic", "topics"], ["tabCompany", "companies"]]) document.getElementById(i).setAttribute("aria-pressed", kwTab === t); };
 document.getElementById("tabTopic").onclick = () => {
   kwTab = "topics";
   document.getElementById("tabTopic").classList.add("on");
   document.getElementById("tabCompany").classList.remove("on");
+  pressed();
   renderRank();
 };
 document.getElementById("tabCompany").onclick = () => {
   kwTab = "companies";
   document.getElementById("tabCompany").classList.add("on");
   document.getElementById("tabTopic").classList.remove("on");
+  pressed();
   renderRank();
 };
 
@@ -284,7 +322,7 @@ fetch("briefs/keywords.json", { cache: "no-store" })
   .then(r => r.ok ? r.json() : Promise.reject())
   .then(d => {
     KW = d;
-    document.getElementById("rankWin").textContent = `최근 ${d.window_days}일`;
+    document.getElementById("rankWin").textContent = `최근 ${d.window_days}일, 화살표는 어제와 비교`;
     document.getElementById("rankPane").style.display = "block";
     renderRank();
   })

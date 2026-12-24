@@ -3,8 +3,8 @@
 
 출력: briefs/keywords.json
 - 태그를 기본 신호로 쓰되, 표기 흔들림(혈액바이오마커/혈액 바이오마커, 뇌MRI/뇌 MRI)을 정규화한다.
-- 태그에 없더라도 회사명·핵심 용어는 제목/요약에서 별칭으로 탐지한다.
-- 전일 순위와 비교해 delta(상승/하락/신규)를 계산한다. 같은 날 재실행 시 기준일은 유지된다.
+- 태그에 없더라도 회사명·핵심 용어는 제목에서 별칭으로 탐지한다(요약은 세지 않는다).
+- 어제 순위도 같은 방식으로 다시 세어 delta(상승/하락/신규)를 계산한다. 건수가 같으면 같은 순위다.
 """
 import json
 import glob
@@ -18,7 +18,7 @@ BRIEFS = os.path.join(REPO, "briefs")
 OUT = os.path.join(BRIEFS, "keywords.json")
 WINDOW_DAYS = 30
 TOP_N = 20          # 저장 개수(화면은 10위까지 표시)
-MAX_ITEMS = 25      # 키워드당 첨부할 기사 수
+MAX_ITEMS = 10000      # 키워드당 첨부할 기사 수
 
 # 표준명 → 별칭들. 태그·제목·요약에서 별칭이 잡히면 표준명으로 집계한다.
 # (대소문자 무시, 공백 유무 무시)
@@ -31,8 +31,7 @@ ALIASES = {
     "혈액 바이오마커": ["혈액바이오마커", "혈액 바이오마커", "혈장바이오마커", "혈장 바이오마커", "혈액검사"],
     "아밀로이드 PET": ["아밀로이드pet", "아밀로이드 pet"],
     "타우 PET": ["타우pet", "타우 pet"],
-    "뇌 MRI": ["뇌mri", "뇌 mri", "구조mri", "구조 mri", "정량mri", "정량 mri"],
-    "MRI": ["mri"],
+    "MRI": ["mri", "뇌mri", "뇌 mri", "구조mri", "구조 mri", "정량mri", "정량 mri"],
     "PET": ["pet"],
     "ARIA": ["aria", "아밀로이드 관련 영상 이상"],
     "Centiloid": ["centiloid", "센틸로이드"],
@@ -42,7 +41,7 @@ ALIASES = {
     # AI·방법론
     "딥러닝": ["딥러닝", "deep learning", "심층학습"],
     "머신러닝": ["머신러닝", "machine learning"],
-    "AI 진단": ["ai진단", "ai 진단", "인공지능 진단", "cad"],
+    "AI 진단": ["ai진단", "ai 진단", "인공지능 진단"],
     "조기진단": ["조기진단", "조기 진단", "조기발견"],
     "감별진단": ["감별진단", "감별 진단"],
     # 치료제
@@ -93,8 +92,7 @@ COMPANIES = {
 }
 
 SUPPRESS = {
-    "뇌 MRI": ["MRI"],
-    "아밀로이드 PET": ["아밀로이드", "PET"],
+    "아밀로이드 PET": ["PET"],
     "타우 PET": ["타우", "PET"],
     "p-tau217": ["타우"],
     "p-tau181": ["타우"],
@@ -127,7 +125,7 @@ def _build_patterns():
         for a in [canon] + alist:
             core = _flex(a)
             if re.search(r"[가-힣]", a):
-                subs.append(core)                      # 한글은 경계 개념이 없음
+                subs.append(("(?<![동체혈])" if a == "역학" else "") + core)  # 한글은 경계 개념이 없음
             else:
                 subs.append(rf"(?<![A-Za-z0-9]){core}(?![A-Za-z0-9])")
         pats[canon] = re.compile("|".join(subs), re.IGNORECASE)
@@ -141,25 +139,21 @@ def today_kst():
     return datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
 
 
-def recent_files():
-    cutoff = (datetime.strptime(today_kst(), "%Y-%m-%d").date()
-              - timedelta(days=WINDOW_DAYS)).isoformat()
-    out = []
-    for f in sorted(glob.glob(os.path.join(BRIEFS, "2*.json"))):
-        name = os.path.basename(f)[:-5]
-        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", name) and name >= cutoff:
-            out.append((name, f))
-    return out
+def recent_files(end):
+    """end 날짜를 포함해 꼭 WINDOW_DAYS일치"""
+    start = (end - timedelta(days=WINDOW_DAYS - 1)).isoformat()
+    return [(n, f) for f in sorted(glob.glob(os.path.join(BRIEFS, "2*.json")))
+            for n in [os.path.basename(f)[:-5]] if start <= n <= end.isoformat()]
 
 
 def keywords_of(item):
-    """항목에서 표준 키워드 집합 추출: 태그(정확일치) + 제목·요약(정규식 탐지) → 포괄어 억제."""
+    """항목에서 표준 키워드 집합 추출: 태그(정확일치) + 제목(정규식 탐지) → 포괄어 억제."""
     found = set()
     for t in item.get("tags", []):
         c = ALIAS_MAP.get(norm(t))
         if c:
             found.add(c)
-    text = f"{item.get('title', '')} {item.get('summary', '')}"
+    text = f"{item.get('title', '')} {' / '.join(item.get('tags', []))}"  # 요약의 시사점 문장은 세지 않는다
     for canon, pat in PATTERNS.items():
         if pat.search(text):
             found.add(canon)
@@ -169,64 +163,44 @@ def keywords_of(item):
     return found
 
 
-def main():
-    counts = Counter()
+def collect(end):
     items_by_kw = defaultdict(list)
-
-    for date, path in recent_files():
+    for date, path in recent_files(end):
         try:
             b = json.load(open(path, encoding="utf-8"))
-        except Exception:
+        except Exception as e:          # 하루치가 깨져도 나머지는 센다
+            print(f"[keywords] {date} 읽기 실패, 건너뜀: {e}")
             continue
         for sec in b.get("sections", []):
             for it in sec.get("items", []):
                 for kw in keywords_of(it):
-                    counts[kw] += 1
-                    items_by_kw[kw].append({
-                        "date": date,
-                        "title": it.get("title", ""),
-                        "url": it.get("url", ""),
-                        "section": sec.get("title", ""),
-                        "importance": it.get("importance"),
-                    })
+                    items_by_kw[kw].append({"date": date, "title": it.get("title", ""), "source": it.get("source", ""),
+                                            "url": it.get("url", ""), "section": sec.get("title", ""), "importance": it.get("importance")})
+    return items_by_kw
 
-    # 이전 순위 불러오기 (같은 날 재실행이면 기준일 유지)
-    prev_ranks, prev_date = {}, None
-    if os.path.exists(OUT):
-        try:
-            old = json.load(open(OUT, encoding="utf-8"))
-            old_all = old.get("topics", []) + old.get("companies", [])
-            if old.get("date") == today_kst():
-                prev_ranks = {k["keyword"]: k.get("prev_rank") for k in old_all}
-                prev_date = old.get("prev_date")
-            else:
-                prev_ranks = {k["keyword"]: k["rank"] for k in old_all}
-                prev_date = old.get("date")
-        except Exception:
-            pass
 
-    def rank_group(pairs):
+def ranks(items, company):
+    """건수가 같으면 같은 순위"""
+    pairs = sorted(((k, len(v)) for k, v in items.items() if (k in COMPANIES) == company), key=lambda x: (-x[1], x[0]))
+    return [(1 + sum(m > n for _, m in pairs), k, n) for k, n in pairs]
+
+
+def main():
+    today = datetime.strptime(today_kst(), "%Y-%m-%d").date()
+    prev_date = (today - timedelta(days=1)).isoformat()
+    now, old = collect(today), collect(today - timedelta(days=1))   # 어제도 같은 방식으로 다시 센다
+
+    def group(company):
+        prev = {k: r for r, k, _ in ranks(old, company)}
         out = []
-        for i, (kw, n) in enumerate(pairs, start=1):
-            pr = prev_ranks.get(kw)
-            if pr is None:
-                delta, state = None, "new"
-            elif pr > i:
-                delta, state = pr - i, "up"
-            elif pr < i:
-                delta, state = i - pr, "down"
-            else:
-                delta, state = 0, "same"
-            out.append({
-                "rank": i, "keyword": kw, "count": n,
-                "prev_rank": pr, "delta": delta, "state": state,
-                "items": sorted(items_by_kw[kw], key=lambda x: x["date"], reverse=True)[:MAX_ITEMS],
-            })
+        for r, kw, n in ranks(now, company)[:TOP_N]:
+            pr = prev.get(kw)
+            state = "new" if pr is None else "up" if pr > r else "down" if pr < r else "same"
+            out.append({"rank": r, "keyword": kw, "count": n, "prev_rank": pr, "delta": None if pr is None else abs(pr - r), "state": state,
+                        "items": sorted(now[kw], key=lambda x: x["date"], reverse=True)[:MAX_ITEMS]})
         return out
 
-    ordered = counts.most_common()
-    topics = rank_group([(k, n) for k, n in ordered if k not in COMPANIES][:TOP_N])
-    companies = rank_group([(k, n) for k, n in ordered if k in COMPANIES][:TOP_N])
+    topics, companies = group(False), group(True)
 
     out = {
         "generated_at": datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="seconds"),
