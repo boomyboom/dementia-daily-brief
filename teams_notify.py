@@ -12,7 +12,7 @@ Slack과 다른 점 (형식 변환이 필요한 부분):
 - 링크: Slack의 <url|텍스트> 가 아니라 마크다운 [텍스트](url)
 - 이스케이프: Slack은 &,<,> 를 치환해야 했지만 Teams는 불필요
 """
-import json, os, sys, urllib.request
+import json, os, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
 
 REPO = os.path.dirname(os.path.abspath(__file__))
@@ -30,6 +30,31 @@ def webhook():
         return u
     p = os.path.join(REPO, ".teams_webhook")
     return open(p).read().strip() if os.path.exists(p) else ""
+
+
+def site_buttons():
+    """사내 페이지가 열리면 '전체 브리핑 보기'는 사내로, '밖에서 보기'는 공개 사이트로 보낸다.
+
+    사내 주소는 git에 올리지 않는 .internal_site_url 파일에 한 줄로 둔다.
+    파일이 없거나 그 주소가 안 열리면 공개 사이트 버튼 하나만 보낸다."""
+    public = {"type": "Action.OpenUrl", "title": "전체 브리핑 보기", "url": SITE_URL}
+    p = os.path.join(REPO, ".internal_site_url")
+    inside = open(p, encoding="utf-8").read().strip() if os.path.exists(p) else ""
+    if not inside:
+        return [public]
+    for i in range(3):                     # 와이파이가 잠깐 끊길 수 있어 세 번까지 본다
+        try:
+            with urllib.request.urlopen(inside, timeout=4) as r:
+                if r.status == 200:
+                    return [{"type": "Action.OpenUrl", "title": "전체 브리핑 보기", "url": inside},
+                            {**public, "title": "밖에서 보기"}]
+        except Exception as e:
+            err = e
+        else:
+            err = f"HTTP {r.status}"
+        time.sleep(2)
+    print(f"[teams] 사내 페이지가 안 열려 공개 사이트 버튼만 보냄: {err}", file=sys.stderr)
+    return [public]
 
 
 def today_kst():
@@ -98,7 +123,7 @@ def build_card(date, brief, sections, new_count, is_update, pending, omitted):
             "content": {
                 "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
                 "type": "AdaptiveCard", "version": "1.4", "body": body,
-                "actions": [{"type": "Action.OpenUrl", "title": "전체 브리핑 보기", "url": SITE_URL}],
+                "actions": site_buttons(),
             },
         }],
     }
