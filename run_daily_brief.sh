@@ -45,6 +45,8 @@ AFTER_REV="$(git rev-parse HEAD 2>/dev/null)"
 CLAUDE_ELAPSED=$(( $(date +%s) - CLAUDE_START ))
 if [ "$BEFORE_REV" != "$AFTER_REV" ]; then
   echo "----- 변경 감지 -----" >> "$LOG"
+  # (0) 이 컴퓨터에만 있는 후속 작업(.after_brief.sh). Teams 알림의 링크가 새 브리프를 보여 주도록 먼저 돌린다
+  [ -x "$REPO/.after_brief.sh" ] && "$REPO/.after_brief.sh" >> "$LOG" 2>&1
   # (1) Teams 요약 발송 (평일만 — 스킵 로직은 스크립트 내부)
   python3 "$REPO/teams_notify.py" >> "$LOG" 2>&1
   # (2) Obsidian vault에 연구논문 적재 (주말·공휴일 포함 매일)
