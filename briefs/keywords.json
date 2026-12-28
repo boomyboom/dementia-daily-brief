@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:13:05+09:00",
+ "generated_at": "2026-12-28T14:11:27+09:00",
  "date": "2026-12-28",
  "prev_date": "2026-12-27",
  "window_days": 30,
@@ -7,11 +7,19 @@
   {
    "rank": 1,
    "keyword": "MRI",
-   "count": 143,
+   "count": 144,
    "prev_rank": 1,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-28",
+     "title": "에자이·바이오젠, 레켐비 피하주사 자가투여형(SC-AI)을 중국에서 치료 시작(initiation)용으로 출시 — 주 1회 500mg 재택 투여, 중국 조기 AD 환자 1,700만 명 추산 (Eisai)",
+     "source": "Eisai 보도자료",
+     "url": "https://www.eisai.com/news/2026/news202673.html",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-27",
      "title": "적은 학습 예산에서 3D 해마 분할 성능 높이기 — 참조 마스크의 기하 정보를 보조 손실로 쓰자 Dice가 상대적으로 +1.2~22%(처음부터 학습), MedSAM3 미세조정은 +4.6~7% 올라 (arXiv 프리프린트)",
@@ -1161,7 +1169,7 @@
   {
    "rank": 2,
    "keyword": "아밀로이드",
-   "count": 98,
+   "count": 99,
    "prev_rank": 2,
    "delta": 0,
    "state": "same",
@@ -1173,6 +1181,14 @@
      "url": "https://pubmed.ncbi.nlm.nih.gov/43242115/",
      "section": "진단·영상 연구",
      "importance": "medium"
+    },
+    {
+     "date": "2026-12-28",
+     "title": "혈소판·혈장 수혈 이력이 있으면 뇌아밀로이드혈관병증(CAA) 진단 오즈↑ — CAA 환자 4,497명 환자-대조 연구, 알츠하이머 대조 대비 혈소판 OR 2.37·혈장 OR 1.87이지만 다른 원인 뇌출혈과는 차이 없어 (Journal of the Neurological Sciences)",
+     "source": "Journal of the Neurological Sciences",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242924/",
+     "section": "치매 전분야 연구",
+     "importance": null
     },
     {
      "date": "2026-12-28",
@@ -4889,11 +4905,19 @@
   {
    "rank": 10,
    "keyword": "레켐비",
-   "count": 31,
+   "count": 32,
    "prev_rank": 10,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-28",
+     "title": "에자이·바이오젠, 레켐비 피하주사 자가투여형(SC-AI)을 중국에서 치료 시작(initiation)용으로 출시 — 주 1회 500mg 재택 투여, 중국 조기 AD 환자 1,700만 명 추산 (Eisai)",
+     "source": "Eisai 보도자료",
+     "url": "https://www.eisai.com/news/2026/news202673.html",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
     {
      "date": "2026-12-28",
      "title": "대만 식약당국, 항아밀로이드 항체 투약 중 사망 2건 인과관계 조사 — 이상반응 의심 보고 키썬라 49건·레켐비 16건, 사망은 모두 키썬라 (Taipei Times)",
@@ -5614,6 +5638,216 @@
   },
   {
    "rank": 13,
+   "keyword": "ARIA",
+   "count": 25,
+   "prev_rank": 14,
+   "delta": 1,
+   "state": "up",
+   "items": [
+    {
+     "date": "2026-12-28",
+     "title": "에자이·바이오젠, 레켐비 피하주사 자가투여형(SC-AI)을 중국에서 치료 시작(initiation)용으로 출시 — 주 1회 500mg 재택 투여, 중국 조기 AD 환자 1,700만 명 추산 (Eisai)",
+     "source": "Eisai 보도자료",
+     "url": "https://www.eisai.com/news/2026/news202673.html",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-28",
+     "title": "대만 식약당국, 항아밀로이드 항체 투약 중 사망 2건 인과관계 조사 — 이상반응 의심 보고 키썬라 49건·레켐비 16건, 사망은 모두 키썬라 (Taipei Times)",
+     "source": "Taipei Times (CNA)",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870210",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-24",
+     "title": "릴리 '키썬라'(도나네맙) 12/23 식약처 허가, 국내 항아밀로이드 항체 2종 시대 — 4주 1회 투여·PET로 아밀로이드 감소 확인 시 투약 종료 가능, 뇌부종(ARIA-E) 24.0% vs 레켐비 12.6% (한국경제)",
+     "source": "한국경제",
+     "url": "https://www.hankyung.com/article/202612239095i",
+     "section": "규제·인허가·정책",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-24",
+     "title": "[후속] 한국릴리, '키썬라' 허가 내용 공개 — 이르면 2027년 1분기 출시 목표, 350→700→1,050→1,400mg 단계 증량·최대 투여 18개월, 76주에 24.1센틸로이드 미만 도달 82.8% (메디파나뉴스)",
+     "source": "메디파나뉴스",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=425049",
+     "section": "규제·인허가·정책",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "CRISPR로 내인성 쥐 APP에 Dutch/Iowa·Swedish 돌연변이를 넣은 뇌아밀로이드혈관병증(CAA) 쥐 모델 'CRAβDI' — 과발현 없이 모세혈관·소동맥 CAA와 미세출혈 재현 (Alzheimer's & Dementia: TRCI)",
+     "source": "Alzheimer's & Dementia: TRCI",
+     "url": "https://doi.org/10.1002/trc2.70363",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-21",
+     "title": "[후속] 레켐비 처방 병원의 뇌 MRI 비급여 비용 평균 약 74만원 — 흥국화재, ARIA 감시 MRI 검사비를 1회 50만원씩 최대 3회 주는 특약으로 배타적사용권 6개월 획득 (라온뉴스)",
+     "source": "라온뉴스",
+     "url": "https://www.raonnews.com/news/article.html?no=63637",
+     "section": "시장·투자",
+     "importance": null
+    },
+    {
+     "date": "2026-12-20",
+     "title": "레켐비·키순라가 연 AD 진단시장 분석 — 美 혈액검사 처방 18개월 새 10만명당 27건→180건(6.5배)인데 후속 아밀로이드 PET 약 5%·신규 항아밀로이드 투여 63명, 'ARIA 감시로 MRI 역할은 유지' (메디파나뉴스)",
+     "source": "메디파나뉴스",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=424606",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-20",
+     "title": "美 AHA/ASA '2026 자발성 뇌내출혈(ICH) 관리 지침' 발표 — 항아밀로이드 AD 치료제 복용 중 뇌출혈 땐 '혈액 검출용 특수 MRI' 권고 신설, 2022년판 대체 (Stroke/AHA 뉴스룸·Radiology Business)",
+     "source": "American Heart Association Newsroom / Radiology Business",
+     "url": "https://newsroom.heart.org/news/new-stroke-guideline-calls-for-faster-diagnosis-coordinated-treatment-of-bleeding-strokes",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "뉴로핏 '아쿠아 AD 플러스' FDA 특별 510(k)(K262831) 12/2 허가 — 1월 최초 허가(K252496) 이후 제품 변경분, PCCP는 미포함·국내 보도 없음 (FDA)",
+     "source": "FDA 510(k) Database",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262831",
+     "section": "경쟁사 동향",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "출혈이 엽·심부에 섞인 환자에서 CAA를 MRI로 가려내는 잠정 기준 — 부검 대조 38명, 피질 표재성 혈철소침착(cSS) AUC 0.77·엽/심부 미세출혈 비 ≥4 AUC 0.75 (Neurology)",
+     "source": "Neurology",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43186200/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "항아밀로이드 항체 1회 정맥주사가 APOE4 생쥐에서만 하루 만에 혈관 아밀로이드(CAA)를 늘리고 미세출혈 250% 증가 — ARIA 동물모델 (Journal of Clinical Investigation)",
+     "source": "Journal of Clinical Investigation",
+     "url": "https://doi.org/10.1172/JCI203517",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-15",
+     "title": "[후속] 한국릴리 '키썬라' 국내 출시 채비 — 지난해 11월 신경과학 사업부(BU) 신설, 5월 PM·10월 서울·경기 병원영업 인력 채용(BU 인력은 한 자릿수), '연내 허가 심사 결과 기대' (더바이오)",
+     "source": "더바이오",
+     "url": "https://www.thebionews.net/news/articleView.html?idxno=31384",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "제이엘케이, 알츠하이머 치료제 '투약 환자 선별·부작용(ARIA) 모니터링' AI 의료영상 국내 특허 등록 — 뇌졸중 중심에서 항아밀로이드 치료 관리 시장으로 확장, 뇌 MRI 정량 SW 'TRACEGENT-AD'와 결합 추진 (한국경제)",
+     "source": "한국경제",
+     "url": "https://www.hankyung.com/article/202612113477i",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "[후속] 국내 레켐비 레지스트리 JOY-ALZ 49개 기관 1,542명으로 확대 — 기저 MRI 표재성 철침착증 ARIA-E 위험 HR 7.45·미세출혈 1개당 1.69, 실제 투약군은 미세출혈 5개 이상 1.8%로 미투약군(14.9%)보다 적어 '기저 MRI가 치료 결정 좌우' (메디칼업저버)",
+     "source": "메디칼업저버",
+     "url": "https://www.monews.co.kr/news/articleView.html?idxno=415982",
+     "section": "주요 언론",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "브라질 첫 항아밀로이드 실사용 코호트 155명 — ARIA 12.0%(ARIA-E 7.5%)로 허가 임상보다 낮아, 도나네맙 변경 적정 시 ARIA-E 4.3% vs 표준 적정 2/5명, 기저 미세출혈이 유일한 위험인자(OR 5.86) (medRxiv 프리프린트)",
+     "source": "medRxiv",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369689v1",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "[HIF 2026] 치매학회·복지부·로슈진단 오픈토크 — \"레켐비 연 4,500만~5,000만원에 치료 전후 MRI도 비급여, MRI·상담부터 단계적 급여를\"; 로슈 혈액 pTau217 검사는 국내 '조만간 허가 신청' (조선비즈)",
+     "source": "조선비즈",
+     "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/XFMJQN35F5EQLIHLXNU4AJKCEM/",
+     "section": "주요 언론",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "항아밀로이드 치료 실사용 153명 ARIA 20.9% — APOE ε4 동형접합 66.7%(보정 OR 30.68), 이형접합 20.4%·비보유 9.1%, 사우스캐롤라이나의대 (Journal of Alzheimer's Disease)",
+     "source": "Journal of Alzheimer's Disease",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43129880/",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "레카네맙 실사용 468명 ARIA 전수 분석 — 전체 발생 25.2%(ARIA-H 22.4%·ARIA-E 12.2%), 두 유형 모두 후두엽 우세, 이완기 혈압·혈청 전해질이 ARIA-E의 새 위험인자 (Brain)",
+     "source": "Brain",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43123214/",
+     "section": "진단·영상 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "[후속] 레켐비 급여 신청 뒤 남은 숙제는 '상급종합병원 재편' — 전문진료질병군 비율 70.8% 체제에서 경도인지장애가 경증으로 분류돼 대학병원이 치매 진료·의료진 채용을 줄인다고 치매학회 이사장 지적 (청년의사)",
+     "source": "청년의사",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045080",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "자발성 CAA 관련 염증(CAA-ri)은 항아밀로이드 항체 ARIA의 '자연 모델' — 뇌생검 84례, CD8+ T세포 혈관 염증·APOE ε4 동형접합이 많아 (Acta Neuropathologica)",
+     "source": "Acta Neuropathologica",
+     "url": "https://doi.org/10.1007/s00401-026-03121-3",
+     "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "[후속] 한국에자이, 레켐비 건보 급여 검토 자료 제출 완료 — 국내 실사용 추적 PET 93명 중 10~12개월째 27.6%가 아밀로이드 음전, 1년 내 음전 확인 후 월 1회 유지요법 전환 사례도 (메디파나뉴스)",
+     "source": "메디파나뉴스",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=423113",
+     "section": "시장·투자",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "[RSNA 2026][후속] 뉴로핏 '아쿠아 AD' 보조 시 SWI 미세출혈 판독 민감도 88%→95%, 판독자 간 ICC 0.83→0.90 — 서울아산병원 등 2개 기관 판독자 6명 교차판독, MGB 레카네맙 적격성 MRI 224건에선 SWI가 GRE보다 부적합 판정 2배 이상 (메디칼타임즈)",
+     "source": "메디칼타임즈",
+     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172274",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "레켐비 출시 2년, 대학병원 외래 주사실 '베드 포화'로 유지요법이 개원가로 이동 — 초기 18개월(36회) 마친 환자 늘며 'ARIA 감시기는 대학병원·유지기는 1·2차' 분업 모델 논의 (메디칼타임즈)",
+     "source": "메디칼타임즈",
+     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172238",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "[RSNA 2026][후속] 뉴로핏, RSNA AI 시어터에서 항아밀로이드 치료 중 ARIA 모니터링 세션 — '뉴로핏 아쿠아 AD'로 ARIA 검출·정량·투약 단계별 추적, 발표자 서종현 교수 (비건뉴스)",
+     "source": "비건뉴스",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=413523",
+     "section": "경쟁사 동향",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "\"조기진단 문 열렸지만 정작 약 못 쓰는 현장 엇박자\" — 서울대병원 기억클리닉 1,005명 중 레카네맙 적격 24.6%(보정 점수 적용 시 38.4%), 아산병원은 투약 대기가 7주→20주로, 심평원은 아밀로이드 PET 급여 전환을 불수용 (메디칼타임즈)",
+     "source": "메디칼타임즈",
+     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172207",
+     "section": "주요 언론",
+     "importance": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 13,
    "keyword": "타우 PET",
    "count": 25,
    "prev_rank": 13,
@@ -5818,208 +6052,6 @@
      "source": "Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring",
      "url": "https://doi.org/10.1002/dad2.70528",
      "section": "진단·영상 연구",
-     "importance": "medium"
-    }
-   ]
-  },
-  {
-   "rank": 14,
-   "keyword": "ARIA",
-   "count": 24,
-   "prev_rank": 14,
-   "delta": 0,
-   "state": "same",
-   "items": [
-    {
-     "date": "2026-12-28",
-     "title": "대만 식약당국, 항아밀로이드 항체 투약 중 사망 2건 인과관계 조사 — 이상반응 의심 보고 키썬라 49건·레켐비 16건, 사망은 모두 키썬라 (Taipei Times)",
-     "source": "Taipei Times (CNA)",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870210",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-24",
-     "title": "릴리 '키썬라'(도나네맙) 12/23 식약처 허가, 국내 항아밀로이드 항체 2종 시대 — 4주 1회 투여·PET로 아밀로이드 감소 확인 시 투약 종료 가능, 뇌부종(ARIA-E) 24.0% vs 레켐비 12.6% (한국경제)",
-     "source": "한국경제",
-     "url": "https://www.hankyung.com/article/202612239095i",
-     "section": "규제·인허가·정책",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-24",
-     "title": "[후속] 한국릴리, '키썬라' 허가 내용 공개 — 이르면 2027년 1분기 출시 목표, 350→700→1,050→1,400mg 단계 증량·최대 투여 18개월, 76주에 24.1센틸로이드 미만 도달 82.8% (메디파나뉴스)",
-     "source": "메디파나뉴스",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=425049",
-     "section": "규제·인허가·정책",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "CRISPR로 내인성 쥐 APP에 Dutch/Iowa·Swedish 돌연변이를 넣은 뇌아밀로이드혈관병증(CAA) 쥐 모델 'CRAβDI' — 과발현 없이 모세혈관·소동맥 CAA와 미세출혈 재현 (Alzheimer's & Dementia: TRCI)",
-     "source": "Alzheimer's & Dementia: TRCI",
-     "url": "https://doi.org/10.1002/trc2.70363",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-21",
-     "title": "[후속] 레켐비 처방 병원의 뇌 MRI 비급여 비용 평균 약 74만원 — 흥국화재, ARIA 감시 MRI 검사비를 1회 50만원씩 최대 3회 주는 특약으로 배타적사용권 6개월 획득 (라온뉴스)",
-     "source": "라온뉴스",
-     "url": "https://www.raonnews.com/news/article.html?no=63637",
-     "section": "시장·투자",
-     "importance": null
-    },
-    {
-     "date": "2026-12-20",
-     "title": "레켐비·키순라가 연 AD 진단시장 분석 — 美 혈액검사 처방 18개월 새 10만명당 27건→180건(6.5배)인데 후속 아밀로이드 PET 약 5%·신규 항아밀로이드 투여 63명, 'ARIA 감시로 MRI 역할은 유지' (메디파나뉴스)",
-     "source": "메디파나뉴스",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=424606",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-20",
-     "title": "美 AHA/ASA '2026 자발성 뇌내출혈(ICH) 관리 지침' 발표 — 항아밀로이드 AD 치료제 복용 중 뇌출혈 땐 '혈액 검출용 특수 MRI' 권고 신설, 2022년판 대체 (Stroke/AHA 뉴스룸·Radiology Business)",
-     "source": "American Heart Association Newsroom / Radiology Business",
-     "url": "https://newsroom.heart.org/news/new-stroke-guideline-calls-for-faster-diagnosis-coordinated-treatment-of-bleeding-strokes",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-18",
-     "title": "뉴로핏 '아쿠아 AD 플러스' FDA 특별 510(k)(K262831) 12/2 허가 — 1월 최초 허가(K252496) 이후 제품 변경분, PCCP는 미포함·국내 보도 없음 (FDA)",
-     "source": "FDA 510(k) Database",
-     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262831",
-     "section": "경쟁사 동향",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-15",
-     "title": "출혈이 엽·심부에 섞인 환자에서 CAA를 MRI로 가려내는 잠정 기준 — 부검 대조 38명, 피질 표재성 혈철소침착(cSS) AUC 0.77·엽/심부 미세출혈 비 ≥4 AUC 0.75 (Neurology)",
-     "source": "Neurology",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43186200/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "title": "항아밀로이드 항체 1회 정맥주사가 APOE4 생쥐에서만 하루 만에 혈관 아밀로이드(CAA)를 늘리고 미세출혈 250% 증가 — ARIA 동물모델 (Journal of Clinical Investigation)",
-     "source": "Journal of Clinical Investigation",
-     "url": "https://doi.org/10.1172/JCI203517",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-15",
-     "title": "[후속] 한국릴리 '키썬라' 국내 출시 채비 — 지난해 11월 신경과학 사업부(BU) 신설, 5월 PM·10월 서울·경기 병원영업 인력 채용(BU 인력은 한 자릿수), '연내 허가 심사 결과 기대' (더바이오)",
-     "source": "더바이오",
-     "url": "https://www.thebionews.net/news/articleView.html?idxno=31384",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "제이엘케이, 알츠하이머 치료제 '투약 환자 선별·부작용(ARIA) 모니터링' AI 의료영상 국내 특허 등록 — 뇌졸중 중심에서 항아밀로이드 치료 관리 시장으로 확장, 뇌 MRI 정량 SW 'TRACEGENT-AD'와 결합 추진 (한국경제)",
-     "source": "한국경제",
-     "url": "https://www.hankyung.com/article/202612113477i",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "[후속] 국내 레켐비 레지스트리 JOY-ALZ 49개 기관 1,542명으로 확대 — 기저 MRI 표재성 철침착증 ARIA-E 위험 HR 7.45·미세출혈 1개당 1.69, 실제 투약군은 미세출혈 5개 이상 1.8%로 미투약군(14.9%)보다 적어 '기저 MRI가 치료 결정 좌우' (메디칼업저버)",
-     "source": "메디칼업저버",
-     "url": "https://www.monews.co.kr/news/articleView.html?idxno=415982",
-     "section": "주요 언론",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "브라질 첫 항아밀로이드 실사용 코호트 155명 — ARIA 12.0%(ARIA-E 7.5%)로 허가 임상보다 낮아, 도나네맙 변경 적정 시 ARIA-E 4.3% vs 표준 적정 2/5명, 기저 미세출혈이 유일한 위험인자(OR 5.86) (medRxiv 프리프린트)",
-     "source": "medRxiv",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369689v1",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "[HIF 2026] 치매학회·복지부·로슈진단 오픈토크 — \"레켐비 연 4,500만~5,000만원에 치료 전후 MRI도 비급여, MRI·상담부터 단계적 급여를\"; 로슈 혈액 pTau217 검사는 국내 '조만간 허가 신청' (조선비즈)",
-     "source": "조선비즈",
-     "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/XFMJQN35F5EQLIHLXNU4AJKCEM/",
-     "section": "주요 언론",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "항아밀로이드 치료 실사용 153명 ARIA 20.9% — APOE ε4 동형접합 66.7%(보정 OR 30.68), 이형접합 20.4%·비보유 9.1%, 사우스캐롤라이나의대 (Journal of Alzheimer's Disease)",
-     "source": "Journal of Alzheimer's Disease",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43129880/",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "레카네맙 실사용 468명 ARIA 전수 분석 — 전체 발생 25.2%(ARIA-H 22.4%·ARIA-E 12.2%), 두 유형 모두 후두엽 우세, 이완기 혈압·혈청 전해질이 ARIA-E의 새 위험인자 (Brain)",
-     "source": "Brain",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43123214/",
-     "section": "진단·영상 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "[후속] 레켐비 급여 신청 뒤 남은 숙제는 '상급종합병원 재편' — 전문진료질병군 비율 70.8% 체제에서 경도인지장애가 경증으로 분류돼 대학병원이 치매 진료·의료진 채용을 줄인다고 치매학회 이사장 지적 (청년의사)",
-     "source": "청년의사",
-     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045080",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "자발성 CAA 관련 염증(CAA-ri)은 항아밀로이드 항체 ARIA의 '자연 모델' — 뇌생검 84례, CD8+ T세포 혈관 염증·APOE ε4 동형접합이 많아 (Acta Neuropathologica)",
-     "source": "Acta Neuropathologica",
-     "url": "https://doi.org/10.1007/s00401-026-03121-3",
-     "section": "치매 전분야 연구",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "[후속] 한국에자이, 레켐비 건보 급여 검토 자료 제출 완료 — 국내 실사용 추적 PET 93명 중 10~12개월째 27.6%가 아밀로이드 음전, 1년 내 음전 확인 후 월 1회 유지요법 전환 사례도 (메디파나뉴스)",
-     "source": "메디파나뉴스",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=423113",
-     "section": "시장·투자",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-02",
-     "title": "[RSNA 2026][후속] 뉴로핏 '아쿠아 AD' 보조 시 SWI 미세출혈 판독 민감도 88%→95%, 판독자 간 ICC 0.83→0.90 — 서울아산병원 등 2개 기관 판독자 6명 교차판독, MGB 레카네맙 적격성 MRI 224건에선 SWI가 GRE보다 부적합 판정 2배 이상 (메디칼타임즈)",
-     "source": "메디칼타임즈",
-     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172274",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "레켐비 출시 2년, 대학병원 외래 주사실 '베드 포화'로 유지요법이 개원가로 이동 — 초기 18개월(36회) 마친 환자 늘며 'ARIA 감시기는 대학병원·유지기는 1·2차' 분업 모델 논의 (메디칼타임즈)",
-     "source": "메디칼타임즈",
-     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172238",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "[RSNA 2026][후속] 뉴로핏, RSNA AI 시어터에서 항아밀로이드 치료 중 ARIA 모니터링 세션 — '뉴로핏 아쿠아 AD'로 ARIA 검출·정량·투약 단계별 추적, 발표자 서종현 교수 (비건뉴스)",
-     "source": "비건뉴스",
-     "url": "https://www.vegannews.co.kr/news/article.html?no=413523",
-     "section": "경쟁사 동향",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-11-30",
-     "title": "\"조기진단 문 열렸지만 정작 약 못 쓰는 현장 엇박자\" — 서울대병원 기억클리닉 1,005명 중 레카네맙 적격 24.6%(보정 점수 적용 시 38.4%), 아산병원은 투약 대기가 7주→20주로, 심평원은 아밀로이드 PET 급여 전환을 불수용 (메디칼타임즈)",
-     "source": "메디칼타임즈",
-     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172207",
-     "section": "주요 언론",
      "importance": "medium"
     }
    ]
@@ -7360,6 +7392,64 @@
   },
   {
    "rank": 5,
+   "keyword": "Eisai",
+   "count": 6,
+   "prev_rank": 7,
+   "delta": 2,
+   "state": "up",
+   "items": [
+    {
+     "date": "2026-12-28",
+     "title": "에자이·바이오젠, 레켐비 피하주사 자가투여형(SC-AI)을 중국에서 치료 시작(initiation)용으로 출시 — 주 1회 500mg 재택 투여, 중국 조기 AD 환자 1,700만 명 추산 (Eisai)",
+     "source": "Eisai 보도자료",
+     "url": "https://www.eisai.com/news/2026/news202673.html",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-21",
+     "title": "영국 레켐비·키썬라 사비 투약 357명뿐 — NHS 미급여 속 연 최대 £80,000, 릴리 308명(12/18 기준)·에자이 49명; NHS England 가격협상 결과는 다음 달 예상 (Daily Mail)",
+     "source": "Daily Mail (Mail on Sunday)",
+     "url": "https://www.dailymail.com/news/article-16382081/Two-tier-dementia-care-hundreds-buys-drugs-privately.html",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-20",
+     "title": "한국에자이 '+DX 심포지엄' — 인지 선별·개선 스타트업 '건강지원기기 분류에 치매는 없다', 비현실적 수가 탓에 의료기기 대신 B2G 우선 진입 (메디게이트뉴스)",
+     "source": "메디게이트뉴스",
+     "url": "https://www.medigatenews.com/news/1092790371",
+     "section": "주요 언론",
+     "importance": null
+    },
+    {
+     "date": "2026-12-17",
+     "title": "에자이, 2027년 4월 나이토 하루오 CEO의 아들 나이토 게이스케 COO(38)가 CEO 승계 — 레켐비 3분기 매출 74% 증가한 322억엔 (pharmaphorum)",
+     "source": "pharmaphorum",
+     "url": "https://pharmaphorum.com/news/eisai-lines-ceo-naitos-son-its-heir-apparent",
+     "section": "시장·투자",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "에자이·바이오젠, 독일 공보험(GKV)과 레켐비 급여 가격 합의 — 허가 18개월여 만, 가격은 비공개로 2026년 3월 1일부터 소급 적용; G-BA '추가 이익 미입증' 판정에도 유럽 최대 시장 안정적 급여 확보 (Eisai)",
+     "source": "Eisai",
+     "url": "https://www.eisai.com/news/2026/news202668.html",
+     "section": "시장·투자",
+     "importance": "high"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "[후속] 한국에자이, 레켐비 건보 급여 검토 자료 제출 완료 — 국내 실사용 추적 PET 93명 중 10~12개월째 27.6%가 아밀로이드 음전, 1년 내 음전 확인 후 월 1회 유지요법 전환 사례도 (메디파나뉴스)",
+     "source": "메디파나뉴스",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=423113",
+     "section": "시장·투자",
+     "importance": "high"
+    }
+   ]
+  },
+  {
+   "rank": 5,
    "keyword": "Fujirebio",
    "count": 6,
    "prev_rank": 5,
@@ -7475,34 +7565,26 @@
    ]
   },
   {
-   "rank": 7,
-   "keyword": "Eisai",
-   "count": 5,
-   "prev_rank": 7,
-   "delta": 0,
-   "state": "same",
+   "rank": 8,
+   "keyword": "Biogen",
+   "count": 4,
+   "prev_rank": 10,
+   "delta": 2,
+   "state": "up",
    "items": [
     {
-     "date": "2026-12-21",
-     "title": "영국 레켐비·키썬라 사비 투약 357명뿐 — NHS 미급여 속 연 최대 £80,000, 릴리 308명(12/18 기준)·에자이 49명; NHS England 가격협상 결과는 다음 달 예상 (Daily Mail)",
-     "source": "Daily Mail (Mail on Sunday)",
-     "url": "https://www.dailymail.com/news/article-16382081/Two-tier-dementia-care-hundreds-buys-drugs-privately.html",
+     "date": "2026-12-28",
+     "title": "에자이·바이오젠, 레켐비 피하주사 자가투여형(SC-AI)을 중국에서 치료 시작(initiation)용으로 출시 — 주 1회 500mg 재택 투여, 중국 조기 AD 환자 1,700만 명 추산 (Eisai)",
+     "source": "Eisai 보도자료",
+     "url": "https://www.eisai.com/news/2026/news202673.html",
      "section": "시장·투자",
      "importance": "medium"
     },
     {
-     "date": "2026-12-20",
-     "title": "한국에자이 '+DX 심포지엄' — 인지 선별·개선 스타트업 '건강지원기기 분류에 치매는 없다', 비현실적 수가 탓에 의료기기 대신 B2G 우선 진입 (메디게이트뉴스)",
-     "source": "메디게이트뉴스",
-     "url": "https://www.medigatenews.com/news/1092790371",
-     "section": "주요 언론",
-     "importance": null
-    },
-    {
-     "date": "2026-12-17",
-     "title": "에자이, 2027년 4월 나이토 하루오 CEO의 아들 나이토 게이스케 COO(38)가 CEO 승계 — 레켐비 3분기 매출 74% 증가한 322억엔 (pharmaphorum)",
-     "source": "pharmaphorum",
-     "url": "https://pharmaphorum.com/news/eisai-lines-ceo-naitos-son-its-heir-apparent",
+     "date": "2026-12-18",
+     "title": "애브비, GAP의 혈액·디지털 AD 바이오마커 비교연구 'Bio-Hermes-002'에 자금 지원 파트너로 합류 — 바이오젠·릴리·로슈·사노피에 이어 다섯 번째 제약사, 진단 파트너는 후지레비오·퀀테릭스(Lucent)·지멘스·Linus Health 등 (GlobeNewswire)",
+     "source": "GlobeNewswire (Global Alzheimer's Platform Foundation 보도자료)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership.html",
      "section": "시장·투자",
      "importance": "medium"
     },
@@ -7515,12 +7597,12 @@
      "importance": "high"
     },
     {
-     "date": "2026-12-02",
-     "title": "[후속] 한국에자이, 레켐비 건보 급여 검토 자료 제출 완료 — 국내 실사용 추적 PET 93명 중 10~12개월째 27.6%가 아밀로이드 음전, 1년 내 음전 확인 후 월 1회 유지요법 전환 사례도 (메디파나뉴스)",
-     "source": "메디파나뉴스",
-     "url": "https://www.medipana.com/news/articleView.html?idxno=423113",
-     "section": "시장·투자",
-     "importance": "high"
+     "date": "2026-12-04",
+     "title": "[후속][CTAD 2026] 바이오젠 항타우 ASO 디라너센 CELIA 2상 세부 — 96주 용량별 CDR-SB 비보정 p값 0.01·0.07·0.06, 세 용량군 합산 시 0.77점 이득(p=0.012)이라는 외부 전문가 분석도 (Alzforum)",
+     "source": "Alzforum",
+     "url": "https://www.alzforum.org/news/conference-coverage/more-data-roll-out-biogens-diranersen",
+     "section": "주요 언론",
+     "importance": null
     }
    ]
   },
@@ -7605,40 +7687,6 @@
      "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172333",
      "section": "경쟁사 동향",
      "importance": "medium"
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "keyword": "Biogen",
-   "count": 3,
-   "prev_rank": 10,
-   "delta": 0,
-   "state": "same",
-   "items": [
-    {
-     "date": "2026-12-18",
-     "title": "애브비, GAP의 혈액·디지털 AD 바이오마커 비교연구 'Bio-Hermes-002'에 자금 지원 파트너로 합류 — 바이오젠·릴리·로슈·사노피에 이어 다섯 번째 제약사, 진단 파트너는 후지레비오·퀀테릭스(Lucent)·지멘스·Linus Health 등 (GlobeNewswire)",
-     "source": "GlobeNewswire (Global Alzheimer's Platform Foundation 보도자료)",
-     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership.html",
-     "section": "시장·투자",
-     "importance": "medium"
-    },
-    {
-     "date": "2026-12-09",
-     "title": "에자이·바이오젠, 독일 공보험(GKV)과 레켐비 급여 가격 합의 — 허가 18개월여 만, 가격은 비공개로 2026년 3월 1일부터 소급 적용; G-BA '추가 이익 미입증' 판정에도 유럽 최대 시장 안정적 급여 확보 (Eisai)",
-     "source": "Eisai",
-     "url": "https://www.eisai.com/news/2026/news202668.html",
-     "section": "시장·투자",
-     "importance": "high"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "[후속][CTAD 2026] 바이오젠 항타우 ASO 디라너센 CELIA 2상 세부 — 96주 용량별 CDR-SB 비보정 p값 0.01·0.07·0.06, 세 용량군 합산 시 0.77점 이득(p=0.012)이라는 외부 전문가 분석도 (Alzforum)",
-     "source": "Alzforum",
-     "url": "https://www.alzforum.org/news/conference-coverage/more-data-roll-out-biogens-diranersen",
-     "section": "주요 언론",
-     "importance": null
     }
    ]
   },
