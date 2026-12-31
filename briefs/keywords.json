@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:11:20+09:00",
+ "generated_at": "2026-12-31T14:10:34+09:00",
  "date": "2026-12-31",
  "prev_date": "2026-12-30",
  "window_days": 30,
@@ -7,7 +7,7 @@
   {
    "rank": 1,
    "keyword": "MRI",
-   "count": 132,
+   "count": 133,
    "prev_rank": 1,
    "delta": 0,
    "state": "same",
@@ -19,6 +19,14 @@
      "url": "https://doi.org/10.1002/dad2.70574",
      "section": "진단·영상 연구",
      "importance": "high"
+    },
+    {
+     "date": "2026-12-31",
+     "title": "구조 MRI 뇌 네트워크에서 진단에 필요한 핵심 부분그래프만 남기는 GNN 'PRISM' — ADNI·OASIS에서 NC/AD 정확도 92.78%, 노드 26.88%·엣지 4.74%만 사용 (arXiv 프리프린트)",
+     "source": "arXiv",
+     "url": "https://arxiv.org/abs/2612.47923",
+     "section": "진단·영상 연구",
+     "importance": "medium"
     },
     {
      "date": "2026-12-30",
@@ -1907,7 +1915,7 @@
   {
    "rank": 3,
    "keyword": "혈액 바이오마커",
-   "count": 77,
+   "count": 79,
    "prev_rank": 3,
    "delta": 0,
    "state": "same",
@@ -1919,6 +1927,22 @@
      "url": "https://doi.org/10.1002/dad2.70534",
      "section": "진단·영상 연구",
      "importance": "medium"
+    },
+    {
+     "date": "2026-12-31",
+     "title": "혈중 엽산·비타민 B12가 높을수록 혈장 p-tau181 낮아, p-tau217·NfL과는 무관 — 다인종 HABS-HD 2,534명, B12–p-tau181 연관은 흑인에서 더 뚜렷 (Neurobiology of Aging)",
+     "source": "Neurobiology of Aging",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43258331/",
+     "section": "진단·영상 연구",
+     "importance": null
+    },
+    {
+     "date": "2026-12-31",
+     "title": "타임X AI(구 피플바이오), 혈액 AD 검사 '알츠온' 출시 4주년 맞아 해외 현황 공개 — 11월 中 임상검사기업 킹메드(KingMed)와 공급계약·쿠웨이트 보건부 등록·판매 승인, 사우디·UAE·카타르 등 GCC로 확대 계획 (더바이오)",
+     "source": "더바이오",
+     "url": "https://www.thebionews.net/news/articleView.html?idxno=31898",
+     "section": "경쟁사 동향",
+     "importance": null
     },
     {
      "date": "2026-12-30",
@@ -2967,11 +2991,19 @@
   {
    "rank": 5,
    "keyword": "역학",
-   "count": 50,
+   "count": 51,
    "prev_rank": 5,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-31",
+     "title": "심방세동 환자 DOAC 복용, 와파린보다 치매 위험 18%·파킨슨병 위험 33% 낮아 — 대만 건강보험 성향점수 매칭 11만 7,303명 (Parkinsonism & Related Disorders)",
+     "source": "Parkinsonism & Related Disorders",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43258218/",
+     "section": "치매 전분야 연구",
+     "importance": null
+    },
     {
      "date": "2026-12-30",
      "title": "대상포진 백신 접종과 혈장 AD 바이오마커 — 미국 HRS 4,015명 전체에선 Aβ42/40·p-tau181·GFAP·NfL 모두 유의한 차이 없어, 남성에선 오히려 p-tau181 9.4%·GFAP 9.0% 높아 (Alzheimer's & Dementia: TRCI)",
@@ -3377,7 +3409,7 @@
   {
    "rank": 6,
    "keyword": "p-tau217",
-   "count": 46,
+   "count": 47,
    "prev_rank": 6,
    "delta": 0,
    "state": "same",
@@ -3405,6 +3437,14 @@
      "url": "https://doi.org/10.1002/dad2.70573",
      "section": "진단·영상 연구",
      "importance": "medium"
+    },
+    {
+     "date": "2026-12-31",
+     "title": "혈중 엽산·비타민 B12가 높을수록 혈장 p-tau181 낮아, p-tau217·NfL과는 무관 — 다인종 HABS-HD 2,534명, B12–p-tau181 연관은 흑인에서 더 뚜렷 (Neurobiology of Aging)",
+     "source": "Neurobiology of Aging",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43258331/",
+     "section": "진단·영상 연구",
+     "importance": null
     },
     {
      "date": "2026-12-30",
@@ -3753,12 +3793,12 @@
    ]
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "아밀로이드 PET",
    "count": 46,
    "prev_rank": 6,
-   "delta": 0,
-   "state": "same",
+   "delta": 1,
+   "state": "down",
    "items": [
     {
      "date": "2026-12-31",
@@ -4131,11 +4171,11 @@
    ]
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "위험인자",
    "count": 46,
    "prev_rank": 8,
-   "delta": 2,
+   "delta": 1,
    "state": "up",
    "items": [
     {
@@ -4511,7 +4551,7 @@
   {
    "rank": 9,
    "keyword": "정책",
-   "count": 41,
+   "count": 42,
    "prev_rank": 9,
    "delta": 0,
    "state": "same",
@@ -4522,6 +4562,14 @@
      "source": "Journal of Palliative Medicine",
      "url": "https://doi.org/10.1177/10966218261517481",
      "section": "치매 전분야 연구",
+     "importance": "medium"
+    },
+    {
+     "date": "2026-12-31",
+     "title": "복지부·보산진 「2026년 보건의료·산업 기술수준 평가」 — 한국 알츠하이머병 기술 수준 최고국(미국) 대비 75.0%로 5개국 중 4위, 의료 인공지능 82.4%로 중국(87.1%)에 뒤져 (보건복지부)",
+     "source": "보건복지부",
+     "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1493442",
+     "section": "규제·인허가·정책",
      "importance": "medium"
     },
     {
@@ -6245,11 +6293,19 @@
   {
    "rank": 16,
    "keyword": "NfL",
-   "count": 21,
+   "count": 22,
    "prev_rank": 16,
    "delta": 0,
    "state": "same",
    "items": [
+    {
+     "date": "2026-12-31",
+     "title": "혈중 엽산·비타민 B12가 높을수록 혈장 p-tau181 낮아, p-tau217·NfL과는 무관 — 다인종 HABS-HD 2,534명, B12–p-tau181 연관은 흑인에서 더 뚜렷 (Neurobiology of Aging)",
+     "source": "Neurobiology of Aging",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43258331/",
+     "section": "진단·영상 연구",
+     "importance": null
+    },
     {
      "date": "2026-12-30",
      "title": "대상포진 백신 접종과 혈장 AD 바이오마커 — 미국 HRS 4,015명 전체에선 Aβ42/40·p-tau181·GFAP·NfL 모두 유의한 차이 없어, 남성에선 오히려 p-tau181 9.4%·GFAP 9.0% 높아 (Alzheimer's & Dementia: TRCI)",
@@ -6421,11 +6477,11 @@
    ]
   },
   {
-   "rank": 16,
+   "rank": 17,
    "keyword": "PET",
    "count": 21,
    "prev_rank": 18,
-   "delta": 2,
+   "delta": 1,
    "state": "up",
    "items": [
     {
@@ -6599,11 +6655,11 @@
    ]
   },
   {
-   "rank": 16,
+   "rank": 17,
    "keyword": "예방",
    "count": 21,
    "prev_rank": 18,
-   "delta": 2,
+   "delta": 1,
    "state": "up",
    "items": [
     {
